@@ -1,7 +1,17 @@
 {
   "date": "2026-11-30",
-  "updated": "2026-11-30T09:07:01Z",
+  "updated": "2026-11-30T17:06:48Z",
   "items": [
+    {
+      "fmp": "SALME.OL",
+      "sym": "salme-no",
+      "name": "Salmon Evolution ASA",
+      "pct": -10,
+      "short": "Langus ~10%: tänast põhjust ei leidnud",
+      "text": "Salmon Evolution langes Oslos täna 10% hinnani 2,25 NOK, mis on aasta madalaima taseme (2,02) lähedal. Tänase kuupäevaga ettevõtte teadet ega analüütiku sammu ei leidnud, seega põhjus jääb kinnitamata.",
+      "sources": [],
+      "at": "2026-11-30T17:06:48Z"
+    },
     {
       "fmp": "2590.HK",
       "sym": "2590-hk",
@@ -9,6 +19,26 @@
       "pct": 9.5,
       "short": "Tõus ~9,5%: tänast põhjust ei leidnud",
       "text": "Geekplus tõusis täna u 9,5% hinnani 6,165 HKD, olles siiski aasta madalaimate tasemete lähedal. Tänase kuupäevaga ettevõttepõhist uudist ega analüütikute sammu ei leidnud, seega põhjus jääb kinnitamata. Tõenäoliselt on tegu tehnilise tagasipõrkega pärast pikka langust, kuid see on oletus.",
+      "sources": [],
+      "at": "2026-11-30T09:07:01Z"
+    },
+    {
+      "fmp": "COCO",
+      "sym": "coco",
+      "name": "Vita Coco Company, Inc.",
+      "pct": -6.42,
+      "short": "Langus ~6,4%: tänast põhjust ei leidnud",
+      "text": "Vita Coco langes täna u 6,4% hinnani 57,97 USD. Tänase kuupäevaga ettevõttepõhist uudist ega analüütikute sammu ei leidnud; leitud artiklid käsitlevad varasemaid languspäevi. Põhjus jääb kinnitamata.",
+      "sources": [],
+      "at": "2026-11-30T17:06:48Z"
+    },
+    {
+      "fmp": "VU.PA",
+      "sym": "vu-par",
+      "name": "VusionGroup S.A.",
+      "pct": -6.32,
+      "short": "Langus ~5,2%: tänast põhjust ei leidnud",
+      "text": "VusionGroup langes Pariisis täna u 5,2% hinnani 147 EUR (päeva madalaim 142,3). Tänase kuupäevaga ettevõttepõhist uudist ega analüütiku langetatud hinnangut ei leidnud, seega põhjus jääb teadmata. Kursi muutus võib olla kasumivõtmine, kuid seda allikad ei toeta.",
       "sources": [],
       "at": "2026-11-30T09:07:01Z"
     },
@@ -23,6 +53,26 @@
       "at": "2026-11-30T09:07:01Z"
     },
     {
+      "fmp": "NXR.L",
+      "sym": "nxr-lon",
+      "name": "Norcros plc",
+      "pct": -5.82,
+      "short": "Langus ~5,8%: tänast põhjust ei leidnud",
+      "text": "Norcros langes Londonis täna u 5,8% hinnani 275 penni, aasta madalaima (262) lähedal. Tänast börsiteadet ega uudist ei leidnud, seega põhjust ei saa usaldusväärselt tuvastada.",
+      "sources": [],
+      "at": "2026-11-30T17:06:48Z"
+    },
+    {
+      "fmp": "NVMI",
+      "sym": "nvmi",
+      "name": "Nova Ltd.",
+      "pct": 5.57,
+      "short": "Tõus ~5,6%: tänast põhjust ei leidnud",
+      "text": "Nova (pooljuhtide metroloogia) tõusis täna u 5,6% hinnani 323,94 USD. Ettevõttepõhist tänast uudist ei leidnud. Samal päeval tõusis ka Broadcom u 4,9%, mis viitab pooljuhtide sektori tugevusele, kuid seost ei õnnestunud allikaga kinnitada.",
+      "sources": [],
+      "at": "2026-11-30T17:06:48Z"
+    },
+    {
       "fmp": "ENVIP.OL",
       "sym": "envi-ams",
       "name": "Envipco Holding N.V.",
@@ -33,14 +83,29 @@
       "at": "2026-11-30T09:07:01Z"
     },
     {
-      "fmp": "VU.PA",
-      "sym": "vu-par",
-      "name": "VusionGroup S.A.",
-      "pct": -5.22,
-      "short": "Langus ~5,2%: tänast põhjust ei leidnud",
-      "text": "VusionGroup langes Pariisis täna u 5,2% hinnani 147 EUR (päeva madalaim 142,3). Tänase kuupäevaga ettevõttepõhist uudist ega analüütiku langetatud hinnangut ei leidnud, seega põhjus jääb teadmata. Kursi muutus võib olla kasumivõtmine, kuid seda allikad ei toeta.",
+      "fmp": "BFF.MI",
+      "sym": "bff-mil",
+      "name": "BFF Bank SpA",
+      "pct": -5.56,
+      "short": "Langus ~5,6%: tänast põhjust ei leidnud",
+      "text": "BFF Bank langes Milanos täna u 5,6% hinnani 1,173 EUR, aasta madalaima (1,116) lähedal. Leitud uudised käsitlevad varasemaid sündmusi (aasta algul kärbitud prognoosid ja kõrgemad eraldised), mitte tänast päeva. Tänast põhjust ei tuvastanud.",
       "sources": [],
-      "at": "2026-11-30T09:07:01Z"
+      "at": "2026-11-30T17:06:48Z"
+    },
+    {
+      "fmp": "TATT",
+      "sym": "tatt",
+      "name": "TAT Technologies Ltd.",
+      "pct": 5.46,
+      "short": "Tõus ~5,5%: tänast põhjust ei leidnud",
+      "text": "TAT Technologies tõusis täna u 5,5% hinnani 39,19 USD. Tänast ettevõtteteadet ei leidnud; viimane teade oli 25. novembri erakorraline paigutus Iisraeli institutsionaalsetele investoritele, mille seost tänase liikumisega ei saa kinnitada.",
+      "sources": [
+        {
+          "title": "TAT Technologies Announces Private Placement to Israeli Institutional Investors",
+          "url": "https://www.prnewswire.com/news-releases/tat-technologies-announces-private-placement-to-israeli-institutional-investors-302950515.html"
+        }
+      ],
+      "at": "2026-11-30T17:06:48Z"
     }
   ]
 }
