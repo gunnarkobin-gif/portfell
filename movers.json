@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated": "2026-11-30T17:06:48Z",
+  "updated": "2026-11-30T20:06:29Z",
   "items": [
     {
       "fmp": "SALME.OL",
@@ -37,10 +37,20 @@
       "sym": "vu-par",
       "name": "VusionGroup S.A.",
       "pct": -6.32,
-      "short": "Langus ~5,2%: tänast põhjust ei leidnud",
+      "short": "Langus ~6,3%: tänast põhjust ei leidnud",
       "text": "VusionGroup langes Pariisis täna u 5,2% hinnani 147 EUR (päeva madalaim 142,3). Tänase kuupäevaga ettevõttepõhist uudist ega analüütiku langetatud hinnangut ei leidnud, seega põhjus jääb teadmata. Kursi muutus võib olla kasumivõtmine, kuid seda allikad ei toeta.",
       "sources": [],
       "at": "2026-11-30T09:07:01Z"
+    },
+    {
+      "fmp": "GRGD.TO",
+      "sym": "grgd-ca",
+      "name": "Groupe Dynamite Inc.",
+      "pct": 6.07,
+      "short": "Tõus ~6,1%: tänast põhjust ei leidnud",
+      "text": "Groupe Dynamite tõusis Torontos täna u 6,1% hinnani 59,23 CAD. Tänase kuupäevaga ettevõtte teadet ega analüütiku sammu ei leidnud; leitud artiklid käsitlevad varasemaid sündmusi. Põhjus jääb kinnitamata.",
+      "sources": [],
+      "at": "2026-11-30T20:06:29Z"
     },
     {
       "fmp": "VLA.PA",
@@ -96,7 +106,7 @@
       "fmp": "TATT",
       "sym": "tatt",
       "name": "TAT Technologies Ltd.",
-      "pct": 5.46,
+      "pct": 5.38,
       "short": "Tõus ~5,5%: tänast põhjust ei leidnud",
       "text": "TAT Technologies tõusis täna u 5,5% hinnani 39,19 USD. Tänast ettevõtteteadet ei leidnud; viimane teade oli 25. novembri erakorraline paigutus Iisraeli institutsionaalsetele investoritele, mille seost tänase liikumisega ei saa kinnitada.",
       "sources": [
@@ -106,6 +116,26 @@
         }
       ],
       "at": "2026-11-30T17:06:48Z"
+    },
+    {
+      "fmp": "EYE",
+      "sym": "eye",
+      "name": "National Vision Holdings, Inc.",
+      "pct": -5.02,
+      "short": "Langus ~5%: tänast põhjust ei leidnud",
+      "text": "National Vision langes täna u 5% hinnani 16,35 USD. Tänase kuupäevaga uudist ei leidnud; leitud 3. kvartali tulemused ja prognoosi langetamine pärinevad varasemast ajast, seega seost tänase liikumisega ei saa kinnitada.",
+      "sources": [],
+      "at": "2026-11-30T20:06:29Z"
+    },
+    {
+      "fmp": "VITL",
+      "sym": "vitl",
+      "name": "Vital Farms, Inc.",
+      "pct": -5.0,
+      "short": "Langus ~5%: tänast põhjust ei leidnud",
+      "text": "Vital Farms langes täna 5% hinnani 8,36 USD, mis on aasta madalaima taseme (7,95) lähedal. Tänase kuupäevaga ettevõttepõhist uudist ega analüütiku sammu ei leidnud; leitud artiklid käsitlevad varasemaid prognoosilangetusi. Põhjus jääb kinnitamata.",
+      "sources": [],
+      "at": "2026-11-30T20:06:29Z"
     }
   ]
 }
