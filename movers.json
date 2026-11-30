@@ -1,351 +1,46 @@
 {
-  "date": "2026-11-27",
-  "updated": "2026-11-27T20:06:38Z",
+  "date": "2026-11-30",
+  "updated": "2026-11-30T09:07:01Z",
   "items": [
-    {
-      "fmp": "ENVIP.OL",
-      "sym": "envi-ams",
-      "name": "Envipco Holding N.V.",
-      "pct": -11.27,
-      "short": "Langus ~11%: tänast põhjust ei leidnud",
-      "text": "Envipco langes täna u 11,3% hinnani 25,2 NOK, mis on ühtlasi aasta madalaim tase. Täna kuupäevaga ettevõttepõhist uudist ei leidnud, seega põhjus on kinnitamata. Aktsia on aasta jooksul langenud tugevalt (aasta kõrgeim 66,2), mistõttu võib tegemist olla jätkuva müügisurvega, kuid see on oletus.",
-      "sources": [],
-      "at": "2026-11-27T17:07:15Z"
-    },
-    {
-      "fmp": "9698.HK",
-      "sym": "9698-hk",
-      "name": "GDS Holdings Ltd.",
-      "pct": 10.67,
-      "short": "Tõus ~11%: Hongkongi tehnoturu rallilt, firmauudist ei leidnud",
-      "text": "GDS tõusis täna u 10,7% hinnani 13,48. Hang Seng Tech indeks tõusis päeva lõpuks 6,45% ja Hang Sengi indeks 2,11%; tõusu vedasid tehnoloogia-, pooljuhi- ja tehisintellekti aktsiad pärast riiginõukogu kapitaliturgu toetavat signaali. Täna kuupäevaga ettevõttepõhist uudist ei leidnud, seega seos tururalliga on tõenäoline, kuid kinnitamata.",
-      "sources": [
-        {
-          "title": "Longbridge: HK Stocks Close (Nov 27)",
-          "url": "https://longbridge.com/en/news/306998352"
-        }
-      ],
-      "at": "2026-11-27T09:07:02Z"
-    },
-    {
-      "fmp": "MLCO",
-      "sym": "mlco",
-      "name": "Melco Resorts & Entertainment Ltd. Sponsored ADR",
-      "pct": 7.19,
-      "short": "Tõus ~10%: tõenäoliselt Hongkongi/Hiina tururallilt, kinnitamata",
-      "text": "Melco Resorts tõusis USA kauplemises u 10% hinnani 4,585 USD. Täna kuupäevaga ettevõttepõhist uudist ei leidnud, seega põhjus on kinnitamata. Samal päeval tõusid Hongkongi aktsiad järsult (Hang Seng Tech +6,45%), mis võis Hongkongi/Macau-seotud nime üles tõmmata, kuid otsest seost allikas ei kinnita.",
-      "sources": [
-        {
-          "title": "Longbridge: HK Stocks Close (Nov 27)",
-          "url": "https://longbridge.com/en/news/306998352"
-        }
-      ],
-      "at": "2026-11-27T17:07:15Z"
-    },
     {
       "fmp": "2590.HK",
       "sym": "2590-hk",
       "name": "Beijing Geekplus Technology Co., Ltd. Class H",
-      "pct": 9.75,
-      "short": "Tõus ~10%: Hongkongi tehnoturu ralli, firmauudist ei leidnud",
-      "text": "Geekplus tõusis täna u 9,7% hinnani 5,63. Hang Seng Tech indeks tõusis päeva lõpuks 6,45% ja Hang Sengi indeks 2,11%; tõusu vedasid tehnoloogia-, pooljuhi- ja tehisintellekti aktsiad pärast riiginõukogu kapitaliturgu toetavat signaali. Ettevõttepõhist tänast uudist ei leidnud; seos turuga on tõenäoline, kuid kinnitamata.",
-      "sources": [
-        {
-          "title": "Longbridge: HK Stocks Close (Nov 27)",
-          "url": "https://longbridge.com/en/news/306998352"
-        }
-      ],
-      "at": "2026-11-27T09:07:02Z"
-    },
-    {
-      "fmp": "VER.ST",
-      "sym": "ver-se",
-      "name": "Verve Group Media SE Class A",
-      "pct": 9.71,
-      "short": "Tõus ~11%: tänast põhjust ei kinnitanud",
-      "text": "Verve tõusis täna u 10,6% hinnani 7,74 (SEK). Tänast ettevõttepõhist uudist ei leidnud; leitud materjalid (Q3 aruanne, maaklerite sihthindade langetamine) on varasemad. Põhjus on kinnitamata, võib olla tehniline põrge pärast aasta madalaid hindu.",
+      "pct": 9.5,
+      "short": "Tõus ~9,5%: tänast põhjust ei leidnud",
+      "text": "Geekplus tõusis täna u 9,5% hinnani 6,165 HKD, olles siiski aasta madalaimate tasemete lähedal. Tänase kuupäevaga ettevõttepõhist uudist ega analüütikute sammu ei leidnud, seega põhjus jääb kinnitamata. Tõenäoliselt on tegu tehnilise tagasipõrkega pärast pikka langust, kuid see on oletus.",
       "sources": [],
-      "at": "2026-11-27T09:07:02Z"
+      "at": "2026-11-30T09:07:01Z"
     },
     {
-      "fmp": "1357.HK",
-      "sym": "1357-hk",
-      "name": "Meitu, Inc",
-      "pct": 9.25,
-      "short": "Tõus ~9%: Hongkongi tehnoturu ralli, firmauudist ei leidnud",
-      "text": "Meitu tõusis täna u 9,3% hinnani 3,66. Hang Seng Tech indeks tõusis päeva lõpuks 6,45% ja Hang Sengi indeks 2,11%; tõusu vedasid tehnoloogia-, pooljuhi- ja tehisintellekti aktsiad pärast riiginõukogu kapitaliturgu toetavat signaali. Tänast Meitu-spetsiifilist uudist ei leidnud; põhjus on tõenäoliselt turupõhine, kuid kinnitamata.",
-      "sources": [
-        {
-          "title": "Longbridge: HK Stocks Close (Nov 27)",
-          "url": "https://longbridge.com/en/news/306998352"
-        }
-      ],
-      "at": "2026-11-27T09:07:02Z"
-    },
-    {
-      "fmp": "9626.HK",
-      "sym": "9626-hk",
-      "name": "Bilibili Inc. Class Z",
-      "pct": 8.51,
-      "short": "Tõus ~8,5%: Hongkongi tehnoturu ralli, firmauudist ei leidnud",
-      "text": "Bilibili tõusis täna u 8,5% hinnani 95,6. Hang Seng Tech indeks tõusis päeva lõpuks 6,45% ja Hang Sengi indeks 2,11%; tõusu vedasid tehnoloogia-, pooljuhi- ja tehisintellekti aktsiad pärast riiginõukogu kapitaliturgu toetavat signaali. Ettevõttepõhist tänast uudist ei leidnud; seos tururalliga on tõenäoline, kuid kinnitamata.",
-      "sources": [
-        {
-          "title": "Longbridge: HK Stocks Close (Nov 27)",
-          "url": "https://longbridge.com/en/news/306998352"
-        }
-      ],
-      "at": "2026-11-27T09:07:02Z"
-    },
-    {
-      "fmp": "RERE",
-      "sym": "rere",
-      "name": "ATRenew Inc. Sponsored ADR",
-      "pct": 6.25,
-      "short": "Tõus ~7%: tõenäoliselt Hiina tehnoturu rallilt, kinnitamata",
-      "text": "ATRenew tõusis täna u 7,4% hinnani 4,295 USD. ATRenew esitas 3. kvartali tulemused 19. novembril, tänast ettevõttepõhist uudist ei leidnud. Hiina/Hongkongi tehnoaktsiad tõusid samal päeval tugevalt, mis võib olla taustaks, kuid seos on kinnitamata.",
-      "sources": [
-        {
-          "title": "Longbridge: HK Stocks Close (Nov 27)",
-          "url": "https://longbridge.com/en/news/306998352"
-        }
-      ],
-      "at": "2026-11-27T17:07:15Z"
-    },
-    {
-      "fmp": "BUR.L",
-      "sym": "bur-lon",
-      "name": "Burford Capital Limited",
-      "pct": 7.21,
-      "short": "Tõus ~7%: tänast põhjust ei kinnitanud",
-      "text": "Burford Capital tõusis Londonis täna u 7,2% hinnani 288,6 penni. Tänast uudist ei leidnud; leitud YPF-kohtuasja artiklid on varasemad. Põhjus on kinnitamata, aktsia on olnud aasta madalate hindade lähedal (aasta madalaim 215,6).",
+      "fmp": "VLA.PA",
+      "sym": "vla-par",
+      "name": "Valneva SE",
+      "pct": 5.9,
+      "short": "Tõus ~5,9%: tänast põhjust ei leidnud",
+      "text": "Valneva tõusis Pariisis täna u 5,9% hinnani 2,53 EUR. Tänase kuupäevaga ettevõttepõhist teadet ega uudist ei leidnud, seega põhjust ei saa usaldusväärselt tuvastada. Liikumine võib olla seotud väikese turuväärtusega biotehnoloogia sektori üldise kauplemisega, kuid seda allikad ei kinnita.",
       "sources": [],
-      "at": "2026-11-27T17:07:15Z"
+      "at": "2026-11-30T09:07:01Z"
     },
     {
-      "fmp": "9988.HK",
-      "sym": "9988-hkg",
-      "name": "Alibaba Group Holding Limited",
-      "pct": 7.03,
-      "short": "Tõus ~7%: Hongkongi tehnoralli; AI-kiipide teema",
-      "text": "Alibaba tõusis täna u 7,0% hinnani 88,3. Hang Seng Tech indeks tõusis päeva lõpuks 6,45% ja Hang Sengi indeks 2,11%; tõusu vedasid tehnoloogia-, pooljuhi- ja tehisintellekti aktsiad pärast riiginõukogu kapitaliturgu toetavat signaali. Artikli järgi plaanib MiniMax kasutusele võtta Huawei ja Alibaba AI-kiipe, et vähendada sõltuvust Nvidiast, mis võis toetada Alibaba sentimenti. Alibaba-spetsiifilist hinnaliikumise põhjust allikas ei nimeta, seos on tõenäoline, mitte kinnitatud.",
-      "sources": [
-        {
-          "title": "Longbridge: HK Stocks Close (Nov 27)",
-          "url": "https://longbridge.com/en/news/306998352"
-        }
-      ],
-      "at": "2026-11-27T09:07:02Z"
-    },
-    {
-      "fmp": "AXON",
-      "sym": "axon",
-      "name": "Axon Enterprise Inc",
-      "pct": 5.96,
-      "short": "Tõus ~6,7%: tänast põhjust ei kinnitanud",
-      "text": "Axon tõusis täna u 6,7% hinnani 366,03 USD. Tänast ettevõttepõhist uudist ei leidnud (leitud on vaid eilsed analüüsiartiklid Dedrone'i kohta). Aktsia on aasta kõrgeimast hinnast u 45% madalamal, seega võib olla tegu põrkega, kuid see on oletus.",
+      "fmp": "ENVIP.OL",
+      "sym": "envi-ams",
+      "name": "Envipco Holding N.V.",
+      "pct": 5.56,
+      "short": "Tõus ~5,6%: tänast põhjust ei leidnud",
+      "text": "Envipco tõusis Oslos täna u 5,6% hinnani 26,6 NOK, pärast eelmise nädala järsku langust ja aasta madalaima taseme (25,2 NOK) puudutamist. Tänast ettevõttepõhist uudist ei leidnud. Tegemist on tõenäoliselt languse järgse põrkega, kuid see ei ole allikatega kinnitatud.",
       "sources": [],
-      "at": "2026-11-27T17:07:15Z"
+      "at": "2026-11-30T09:07:01Z"
     },
     {
-      "fmp": "ADOC.PA",
-      "sym": "adoc-par",
-      "name": "Adocia SA",
-      "pct": 6.39,
-      "short": "Tõus ~5,7%: tänast põhjust ei kinnitanud",
-      "text": "Adocia tõusis täna u 5,7% hinnani 3,51. Tänast ettevõttepõhist uudist ei leidnud. Põhjus on kinnitamata; väikese kapitalisatsiooniga biotehnoloogia aktsia kõigub sageli ilma uudiseta.",
+      "fmp": "VU.PA",
+      "sym": "vu-par",
+      "name": "VusionGroup S.A.",
+      "pct": -5.22,
+      "short": "Langus ~5,2%: tänast põhjust ei leidnud",
+      "text": "VusionGroup langes Pariisis täna u 5,2% hinnani 147 EUR (päeva madalaim 142,3). Tänase kuupäevaga ettevõttepõhist uudist ega analüütiku langetatud hinnangut ei leidnud, seega põhjus jääb teadmata. Kursi muutus võib olla kasumivõtmine, kuid seda allikad ei toeta.",
       "sources": [],
-      "at": "2026-11-27T09:07:02Z"
-    },
-    {
-      "fmp": "NXT",
-      "sym": "nxt",
-      "name": "Nextpower Inc.",
-      "pct": 7.52,
-      "short": "Tõus ~6,3%: tänast põhjust ei kinnitanud",
-      "text": "Nextpower tõusis täna u 6,3% hinnani 73,36 USD. Tänast ettevõttepõhist uudist ei leidnud; Zacks märkis vaid, et aktsia on kasutajate seas enim otsitud. Põhjus on kinnitamata.",
-      "sources": [
-        {
-          "title": "Zacks: Nextpower (NXT) Is a Trending Stock",
-          "url": "https://www.zacks.com/stock/news/3036435/nextpower-inc-nxt-is-a-trending-stock-facts-to-know-before-betting-on-it"
-        }
-      ],
-      "at": "2026-11-27T17:07:15Z"
-    },
-    {
-      "fmp": "FLOC",
-      "sym": "floc",
-      "name": "Flowco Holdings Inc Class A",
-      "pct": 5.98,
-      "short": "Tõus ~6,3%: tänast põhjust ei leidnud",
-      "text": "Flowco Holdings tõusis täna u 6,3% hinnani 21,86 USD. Täna kuupäevaga ettevõttepõhist uudist ei leidnud, seega põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-11-27T17:07:15Z"
-    },
-    {
-      "fmp": "TATT",
-      "sym": "tatt",
-      "name": "TAT Technologies Ltd.",
-      "pct": 6.11,
-      "short": "Tõus ~6,2%: tänast põhjust ei kinnitanud",
-      "text": "TAT Technologies tõusis täna u 6,2% hinnani 37,21 USD. Tänast uudist ei leidnud; eile avaldas Zacks analüüsi, mille järgi analüütikute konsensuse sihthind viitab u 74% tõusupotentsiaalile. See võib toetada huvi, kuid seos tänase liikumisega on kinnitamata.",
-      "sources": [
-        {
-          "title": "Zacks: Wall Street Analysts See a 74.19% Upside in TAT Technologies",
-          "url": "https://www.zacks.com/stock/news/3035885/wall-street-analysts-see-a-74-19-upside-in-tat-technologies-tatt-can-the-stock-really-move-this-high"
-        }
-      ],
-      "at": "2026-11-27T17:07:15Z"
-    },
-    {
-      "fmp": "THEON.AS",
-      "sym": "theon-ams",
-      "name": "Theon International Plc",
-      "pct": 5.77,
-      "short": "Tõus ~6%: tänast põhjust ei kinnitanud",
-      "text": "Theon tõusis täna u 5,8% hinnani 28,96. Tänast ettevõttepõhist uudist ega kaitsesektori uudist, mis seda toetaks, ei leidnud. Põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-11-27T09:07:02Z"
-    },
-    {
-      "fmp": "2788.HK",
-      "sym": "2788-hk",
-      "name": "Chuangxin Industries Holdings Limited",
-      "pct": 5.72,
-      "short": "Tõus ~5,7%: põhjust ei leidnud, turg tõusis laiemalt",
-      "text": "Chuangxin tõusis täna u 5,7% hinnani 12,38. Hang Sengi indeks tõusis päeval 2,11%, kuid ettevõttepõhist uudist ei leidnud ning seost turuga ei saa kinnitada.",
-      "sources": [
-        {
-          "title": "Longbridge: HK Stocks Close (Nov 27)",
-          "url": "https://longbridge.com/en/news/306998352"
-        }
-      ],
-      "at": "2026-11-27T09:07:02Z"
-    },
-    {
-      "fmp": "FCT.MI",
-      "sym": "fct-mil",
-      "name": "Fincantieri S.p.A.",
-      "pct": 5.72,
-      "short": "Tõus ~5,7%: tänast põhjust ei kinnitanud",
-      "text": "Fincantieri tõusis Milanos täna u 5,7% hinnani 12,105 eurot. Tänast uudist ei leidnud; leitud Itaalia artiklid (tellimused, analüütikute hinnangud) on varasemad. Põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-11-27T17:07:15Z"
-    },
-    {
-      "fmp": "0189.HK",
-      "sym": "189-hk",
-      "name": "Dongyue Group Limited",
-      "pct": 5.65,
-      "short": "Tõus ~5,6%: põhjust ei leidnud, turg tõusis laiemalt",
-      "text": "Dongyue tõusis täna u 5,6% hinnani 8,79. Hang Sengi indeks tõusis päeval 2,11%, kuid ettevõttepõhist uudist ega keemiasektori põhjust ei leidnud; seos turuga on kinnitamata.",
-      "sources": [
-        {
-          "title": "Longbridge: HK Stocks Close (Nov 27)",
-          "url": "https://longbridge.com/en/news/306998352"
-        }
-      ],
-      "at": "2026-11-27T09:07:02Z"
-    },
-    {
-      "fmp": "RHM.DE",
-      "sym": "rhm-etr",
-      "name": "Rheinmetall AG",
-      "pct": 5.59,
-      "short": "Tõus ~5,6%: tänast põhjust ei kinnitanud",
-      "text": "Rheinmetall tõusis täna u 5,6% hinnani 808,5 pärast pikka langust (aasta kõrgeim ~1966). Tänast ettevõttepõhist uudist ega kinnitatud kaitsesektori põhjust ei leidnud. Põhjus on kinnitamata, võimalik on tehniline põrge.",
-      "sources": [],
-      "at": "2026-11-27T09:07:02Z"
-    },
-    {
-      "fmp": "9866.HK",
-      "sym": "9866-hk",
-      "name": "NIO Inc. Class A",
-      "pct": 5.35,
-      "short": "Tõus ~5,4%: Hongkongi tehnoturu rallilt, firmauudist ei leidnud",
-      "text": "NIO tõusis Hongkongis täna u 5,4% hinnani 22,44 HKD. Hang Seng Tech indeks tõusis päeva lõpuks 6,45%, tõusu vedasid tehnoloogia- ja tehisintellekti aktsiad. Ettevõttepõhist tänast uudist ei leidnud, seega seos tururalliga on tõenäoline, kuid kinnitamata.",
-      "sources": [
-        {
-          "title": "Longbridge: HK Stocks Close (Nov 27)",
-          "url": "https://longbridge.com/en/news/306998352"
-        }
-      ],
-      "at": "2026-11-27T17:07:15Z"
-    },
-    {
-      "fmp": "HLLY",
-      "sym": "hlly",
-      "name": "Holley Inc.",
-      "pct": 5,
-      "short": "Tõus ~5,2%: tänast põhjust ei leidnud",
-      "text": "Holley tõusis täna u 5,2% hinnani 2,525 USD. Täna kuupäevaga ettevõttepõhist uudist ei leidnud, seega põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-11-27T17:07:15Z"
-    },
-    {
-      "fmp": "ALLT",
-      "sym": "allt",
-      "name": "Allot Ltd.",
-      "pct": 5.01,
-      "short": "Tõus ~5,1%: tänast põhjust ei leidnud",
-      "text": "Allot tõusis täna u 5,1% hinnani 8,19 USD. Täna kuupäevaga ettevõttepõhist uudist ei leidnud, seega põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-11-27T17:07:15Z"
-    },
-    {
-      "fmp": "IPGP",
-      "sym": "ipgp",
-      "name": "IPG Photonics Corporation",
-      "pct": 5.19,
-      "short": "Aktsia tõusis +5,2% pärast värskeid 52 nädala madalaimaid hindu",
-      "text": "IPG Photonics tõusis täna u 5,2% hinnani 63,69 USD. Eelmisel nädalal (kolmapäeval) oli aktsia langenud uue 12 kuu madalaimani (u 57 USD), seega on tegu tõenäoliselt tehnilise taastumisega. Täna kuupäevaga ettevõttepõhist tõusu põhjust ei leidnud; seos on oletuslik.",
-      "sources": [
-        {
-          "title": "IPG Photonics Hits New 12-Month Low (Defense World)",
-          "url": "https://www.defenseworld.net/2026/11/27/ipg-photonics-nasdaqipgp-hits-new-12-month-low-time-to-sell.html"
-        }
-      ],
-      "at": "2026-11-27T20:06:38Z"
-    },
-    {
-      "fmp": "GRGD.TO",
-      "sym": "grgd-ca",
-      "name": "Groupe Dynamite Inc.",
-      "pct": 5.37,
-      "short": "Tõus ~5,4%: tänast põhjust ei leidnud",
-      "text": "Groupe Dynamite tõusis täna u 5,4% hinnani 55,35 CAD, jäädes siiski aasta kõrgeimast (98,9) kaugele. Täna kuupäevaga ettevõttepõhist uudist ei leidnud, seega põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-11-27T20:06:38Z"
-    },
-    {
-      "fmp": "MWH",
-      "sym": "mwh",
-      "name": "SOLV Energy Inc Class A",
-      "pct": 5.3,
-      "short": "Tõus ~5,3%: tänast põhjust ei leidnud",
-      "text": "SOLV Energy tõusis täna u 5,3% hinnani 27,21 USD. Tänaseid ettevõttepõhiseid uudiseid ei leidnud, mistõttu tõusu põhjus on kinnitamata. Aktsia on aasta kõrgeimast (48,4) siiski tugevalt madalamal.",
-      "sources": [],
-      "at": "2026-11-27T20:06:38Z"
-    },
-    {
-      "fmp": "VITL",
-      "sym": "vitl",
-      "name": "Vital Farms, Inc.",
-      "pct": 5.14,
-      "short": "Tõus ~5,1%: tänast põhjust ei leidnud",
-      "text": "Vital Farms tõusis täna u 5,1% hinnani 8,80 USD. Tänast uudist ei leidnud; aktsia on hiljutise tulemuste- ja juhiseelarve languse järel aasta madalate lähedal, mistõttu võib olla tegu tagasipõrkega, kuid see on oletus.",
-      "sources": [],
-      "at": "2026-11-27T20:06:38Z"
-    },
-    {
-      "fmp": "ENT.L",
-      "sym": "ent-lon",
-      "name": "Entain PLC",
-      "pct": 5.02,
-      "short": "Tõus ~5,0%: tänast põhjust ei leidnud",
-      "text": "Entain tõusis täna u 5,0% hinnani 477,2 pensi. Täna kuupäevaga uudist, mis tõusu selgitaks, ei leidnud, seega põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-11-27T20:06:38Z"
+      "at": "2026-11-30T09:07:01Z"
     }
   ]
 }
