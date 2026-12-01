@@ -108,6 +108,11 @@ select{font:inherit;font-size:.85rem;border:1px solid var(--line);background:var
 .muted{color:var(--muted)} .small{font-size:.8rem}
 details summary{cursor:pointer;color:var(--muted);font-size:.85rem}
 .skel{color:var(--muted)}
+.plist .pl,.plist .ups{font-family:var(--f-num);font-variant-numeric:tabular-nums;font-size:.76rem;color:var(--muted);white-space:nowrap}
+.plist .ups{text-align:right}
+.plist .pl b,.plist .ups b{font-weight:600}
+.pill.stale{background:none!important;padding:1px 2px}
+.sd{font-family:var(--f-num);font-size:.7rem;color:var(--muted);margin-right:4px}
 @media (prefers-reduced-motion:no-preference){.flash{animation:fl 1.2s ease-out}@keyframes fl{from{background:var(--warnbg)}to{background:transparent}}}
 </style>
 
@@ -134,9 +139,11 @@ details summary{cursor:pointer;color:var(--muted);font-size:.85rem}
 
   <section class="hero" aria-label="Kokkuvõte">
     <div><div class="k">Aktsiate väärtus</div><div class="big" id="totVal">—</div><div class="sub muted" id="totCount">positsioone laen…</div></div>
-    <div><div class="k">Päeva muutus</div><div class="big" id="totDay">—</div><div class="sub" id="totPct">—</div></div>
+    <div><div class="k" id="dayK">Päeva muutus</div><div class="big" id="totDay">—</div><div class="sub" id="totPct">—</div></div>
     <div class="wide"><div class="k">Tõusjad <span class="up num" id="nUp">0</span> · langejad <span class="down num" id="nDn">0</span></div>
       <div class="breadth" aria-hidden="true"><i id="bUp" style="background:var(--up);width:0"></i><i id="bFl" style="background:var(--line);width:100%"></i><i id="bDn" style="background:var(--down);width:0"></i></div></div>
+    <div><div class="k">Kasum / kahjum</div><div class="big" id="totPl">—</div><div class="sub" id="totPlPct">—</div></div>
+    <div><div class="k">Upside (100 p)</div><div class="big" id="totUp">—</div><div class="sub muted" id="totUpSub">—</div></div>
   </section>
 
   <section class="books" id="books" aria-label="Raamatud"></section>
@@ -173,13 +180,19 @@ details summary{cursor:pointer;color:var(--muted);font-size:.85rem}
         <option value="pct:-1">Päev % (tõus)</option>
         <option value="pct:1">Päev % (langus)</option>
         <option value="valEur:-1">Väärtus</option>
+        <option value="pl:-1">Kasum € (suurim)</option>
+        <option value="pl:1">Kahjum € (suurim)</option>
+        <option value="plPct:-1">Kasum % (suurim)</option>
+        <option value="plPct:1">Kahjum % (suurim)</option>
+        <option value="upside:-1">Upside (suurim)</option>
+        <option value="upside:1">Upside (väikseim)</option>
         <option value="name:1">Nimi A–Z</option>
       </select>
       <label class="tog"><input type="checkbox" id="big5"> ainult ±5%</label>
     </div>
     <ul class="plist" id="tb"><li class="skel">Laen positsioone…</li></ul>
     <details style="margin-top:10px"><summary id="missSum">Hinnata positsioonid</summary><p class="small muted" id="missList"></p></details>
-    <p class="small muted">Päeva tulemus näidatakse ainult börsidel, kus täna on kaubeldud. Enne avamist, nädalavahetusel ja pühadel on rida märgitud „suletud“ ja päevatulemusse see ei lähe. Eurodes muutus on valuutakursi muutuseta. Võlakirjade hinnad otsib Claude igal ööl pärast USA turu sulgemist veebist (kuupäev on hinna järel); päevatulemust neil ei näidata. Positsioonid uuenevad Google Drive'i PORTFELL sünkroonist iga tund. Üle ±5% liikujatele otsib Claude tööpäeviti iga 2 tunni järel kella 8-st 20-ni tänased uudised ja lisab selgituse rea alla. Viimase kontrolli aeg on „Suurimad liikujad“ all.</p>
+    <p class="small muted">Kui börs on täna veel avamata või suletud (öösel, nädalavahetusel, pühal), näitab rida viimase kauplemispäeva muutust koos kuupäevaga, nt „R 28.11“. Tänasesse päevatulemusse need ei lähe; kui täna pole veel üheski raamatus kaubeldud, näitab kokkuvõte viimast kauplemispäeva. Kasum/kahjum on positsiooni praegune väärtus eurodes miinus soetusmaksumus PORTFELL failist (sisaldab valuutakursi muutust). Upside on 100 päeva konsensuse hinnasihini, arvutatud jooksva hinnaga. Võlakirjadel soetusmaksumust sünkroonifailis pole. Eurodes muutus on valuutakursi muutuseta. Võlakirjade hinnad otsib Claude igal ööl pärast USA turu sulgemist veebist (kuupäev on hinna järel); päevatulemust neil ei näidata. Positsioonid uuenevad Google Drive'i PORTFELL sünkroonist iga tund. Üle ±5% liikujatele otsib Claude tööpäeviti iga 2 tunni järel kella 8-st 20-ni tänased uudised ja lisab selgituse rea alla. Viimase kontrolli aeg on „Suurimad liikujad“ all.</p>
     <button class="linkbtn" id="keyReset" type="button">Vaheta FMP võtit</button>
   </section>
 </div>
@@ -197,7 +210,7 @@ const FXCCY=["USD","GBP","SEK","NOK","DKK","CHF","PLN","CAD","AUD","HKD","MYR","
 const BOOKS=[["EU","Euroopa"],["US","USA / Kanada"],["ASIA","Aasia / Okeaania"],["BONDS","Võlakirjad"]];
 const $=id=>document.getElementById(id);
 
-let mcp=null, rows=[], quotes={}, fx={EUR:1}, fxAt=null, lastQuoteAt=null, syncTime=null, why={}, whyAt=null, whyErr="", bondPx={};
+let mcp=null, rows=[], quotes={}, fx={EUR:1}, fxAt=null, lastQuoteAt=null, syncTime=null, why={}, whyDate=null, whyAt=null, whyErr="", bondPx={};
 let watches=[], filt="ALL", sortK="dayEur", sortDir=-1, mMkt="ALL";
 try{const v=localStorage.getItem("pp_mmkt");if(v)mMkt=v;}catch(_){}
 const errs={};
@@ -234,6 +247,7 @@ function buildRows(text){
     const book=(r[ix("Book")]||"").trim().toUpperCase(), sym=(r[ix("Symbol")]||"").trim(), name=(r[ix("Name")]||"").trim();
     if(!book||!sym||name.startsWith("#")) continue;
     const o={book,sym,name,ccy:(r[ix("Currency")]||"").trim().toUpperCase(),qty:n(r[ix("Saldo_or_Nominal")]),last:n(r[ix("Last")]),syncPct:n(r[ix("Daily_pct")])};
+    o.cost=n(r[ix("Cost_EUR")]); o.plFile=n(r[ix("PL_EUR")]); o.up=n(r[ix("Upside_100D")]);
     if(book==="BONDS"){o.fmp=null;o.coupon=n(r[ix("Coupon_pct")]);o.ytm=n(r[ix("Yield_pct")]);o.mat=(r[ix("Maturity")]||"").trim();}
     else o.fmp=toFmp(sym);
     if(o.qty) out.push(o);
@@ -250,39 +264,57 @@ function tradedToday(fmp,q){
 }
 function fxRate(c){ if(c==="EUR")return 1; if(c==="GBp")return fx.GBP?fx.GBP*100:null; return fx[c]||null; }
 
+/* Kasum/kahjum: jooksev väärtus miinus soetus (nagu PORTFELL failis); hinnata real faili PL_EUR. */
+function finishPL(o){
+  if(o.priced&&o.valEur!=null&&o.cost>0) o.pl=o.valEur-o.cost; else if(o.plFile!=null) o.pl=o.plFile;
+  if(o.pl!=null&&o.cost>0) o.plPct=o.pl/o.cost*100;
+}
 function compute(){
   for(const o of rows){
     o.price=null;o.pct=null;o.valEur=null;o.dayEur=null;o.priced=false;o.traded=false;o.closed=false;
+    o.sess=null;o.lPct=null;o.lEur=null;o.pl=null;o.plPct=null;o.upside=o.up;
     if(o.book==="BONDS"){
       const r=fxRate(o.ccy||"USD"), bp=bondPx[o.sym.toUpperCase()], px=bp&&bp.price!=null?bp.price:o.last; o.pxDate=bp&&bp.price!=null?bp.priceDate:null; if(px!=null&&r){o.price=px;o.valEur=o.qty*px/100/r;o.priced=true;}
-      continue;
+      o.upside=null; finishPL(o); continue;
     }
     const q=o.fmp&&quotes[o.fmp];
     if(!q||!q.price){
       const xp=extraPx[o.sym.toLowerCase()];
       if(xp&&typeof xp.price==="number"){const c=xp.currency||o.ccy, px=c==="GBp"?xp.price/100:xp.price, r=fxRate(c==="GBp"?"GBP":c);
-        if(r){o.price=xp.price;o.valEur=o.qty*px/r;o.priced=true;o.closed=true;o.pxDate=xp.priceDate||null;o.xsrc=true;}continue;}
+        if(r){o.price=xp.price;o.valEur=o.qty*px/r;o.priced=true;o.closed=true;o.pxDate=xp.priceDate||null;o.xsrc=true;}finishPL(o);continue;}
       if(o.last!=null){const r=fxRate(o.ccy);if(r)o.valEur=o.qty*o.last/r;}
-      continue;
+      finishPL(o); continue;
     }
     o.price=q.price; const prev=q.price-(q.change||0);
     o.pct=prev>0?(q.change||0)/prev*100:0;
-    let px=q.price, ccy=o.ccy||SUFCCY[sufOf(o.fmp)];
+    let px=q.price, ccy=o.ccy||SUFCCY[sufOf(o.fmp)], same=false;
     const ratio=o.last?q.price/o.last:null;
-    if(ratio&&ratio>0.6&&ratio<1.6){ /* sama valuuta mis failis */ }
-    else if(ratio&&ratio>60&&ratio<160){ px=q.price/100; }
+    if(ratio&&ratio>0.6&&ratio<1.6){ same=true; /* sama valuuta mis failis */ }
+    else if(ratio&&ratio>60&&ratio<160){ px=q.price/100; same=true; }
     else { ccy=SUFCCY[sufOf(o.fmp)]||ccy; }
-    const r=fxRate(ccy); if(!r) continue;
+    const r=fxRate(ccy); if(!r){finishPL(o); continue;}
     o.valEur=o.qty*px/r; o.priced=true;
-    if(tradedToday(o.fmp,q)){o.dayEur=o.valEur*(q.change||0)/q.price;o.traded=true;}
-    else{o.pct=null;o.dayEur=null;o.closed=true;}
+    const sessEur=o.valEur*(q.change||0)/q.price;
+    if(q.timestamp) o.sess=dayIn(q.timestamp*1000,SUFTZ[sufOf(o.fmp)]||"Europe/Paris");
+    if(tradedToday(o.fmp,q)){o.dayEur=sessEur;o.traded=true;}
+    else{o.lPct=o.pct;o.lEur=sessEur;o.pct=null;o.dayEur=null;o.closed=true;}
+    /* hinnasiht = faili hind × (1 + upside); upside arvutatakse jooksva hinnaga */
+    if(o.up!=null&&same&&o.last>0&&px>0) o.upside=((1+o.up/100)*o.last/px-1)*100;
+    finishPL(o);
   }
+  /* d* = tänane muutus, kui täna kaubeldi, muidu viimase kauplemispäeva oma */
+  for(const o of rows){o.dPct=o.traded?o.pct:o.lPct; o.dEur=o.traded?o.dayEur:o.lEur; o.stale=!o.traded&&o.dPct!=null;}
 }
+const WD=["P","E","T","K","N","R","L"];
+const sessLabel=d=>{const m=String(d||"").match(/^(\d{4})-(\d{2})-(\d{2})/);if(!m)return "";return WD[new Date(Date.UTC(+m[1],m[2]-1,+m[3])).getUTCDay()]+" "+m[3]+"."+m[2];};
+const lastSess=list=>{const ds=[...new Set(list.map(o=>o.sess).filter(Boolean))].sort();return ds.length===1?sessLabel(ds[0]):ds.length?"viimased päevad":"";};
+const todayT=()=>new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Tallinn"}).format(new Date());
 
 const eur0=new Intl.NumberFormat("et-EE",{maximumFractionDigits:0});
 const fmtE=v=>v==null?"—":(v<0?"−":"")+eur0.format(Math.abs(Math.round(v)))+" €";
 const fmtSE=v=>v==null?"—":(v>0?"+":v<0?"−":"")+eur0.format(Math.abs(Math.round(v)))+" €";
 const fmtP=v=>v==null?"—":(v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(2).replace(".",",")+"%";
+const fmtP1=v=>v==null?"—":(v>0?"+":v<0?"−":"")+Math.abs(v).toFixed(1).replace(".",",")+"%";
 const fmtPx=v=>v==null?"—":v.toLocaleString("et-EE",{maximumFractionDigits:v<10?3:2});
 const cls=v=>v==null||Math.abs(v)<0.005?"flat":v>0?"up":"down";
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
@@ -293,62 +325,78 @@ function render(){
   const tot=rows.reduce((a,o)=>a+(o.valEur||0),0);
   const eqVal=eq.reduce((a,o)=>a+(o.valEur||0),0), eqDay=eq.reduce((a,o)=>a+(o.dayEur||0),0);
   for(const o of rows) o.w=tot?(o.valEur||0)/tot*100:0;
-  const priced=eq.filter(o=>o.traded);
+  const priced=eq.filter(o=>o.traded), stale=eq.filter(o=>o.stale);
   const valued=eq.filter(o=>o.priced);
+  const useLast=!priced.length&&stale.length>0, dayRows=useLast?stale:priced;
   $("totVal").textContent=rows.length?fmtE(eqVal):"—";
   const bonds=rows.filter(o=>o.book==="BONDS"), bVal=bonds.reduce((a,o)=>a+(o.valEur||0),0);
   $("totCount").textContent=rows.length?`${priced.length}/${eq.length} kaubeldud täna · võlakirjad ${fmtE(bVal)}`:"positsioone laen…";
-  $("totDay").textContent=priced.length?fmtSE(eqDay):"—"; $("totDay").className="big "+cls(eqDay);
-  const prevVal=eqVal-eqDay; const tp=prevVal?eqDay/prevVal*100:null;
-  $("totPct").textContent=priced.length?fmtP(tp)+" aktsiaraamatul":(valued.length?"turud on täna veel suletud":"—"); $("totPct").className="sub "+cls(tp);
-  const up=priced.filter(o=>o.pct>0.005).length, dn=priced.filter(o=>o.pct<-0.005).length, fl=priced.length-up-dn;
+  const dSum=dayRows.reduce((a,o)=>a+(o.dEur||0),0);
+  $("dayK").textContent=useLast?"Viimane kauplemispäev":"Päeva muutus";
+  $("totDay").textContent=dayRows.length?fmtSE(dSum):"—"; $("totDay").className="big "+cls(dSum);
+  const prevVal=eqVal-dSum; const tp=prevVal?dSum/prevVal*100:null;
+  $("totPct").textContent=useLast?fmtP(tp)+" · "+lastSess(stale):priced.length?fmtP(tp)+" aktsiaraamatul":(valued.length?"turud on täna veel suletud":"—"); $("totPct").className="sub "+cls(tp);
+  const up=dayRows.filter(o=>o.dPct>0.005).length, dn=dayRows.filter(o=>o.dPct<-0.005).length, fl=dayRows.length-up-dn;
   $("nUp").textContent=up;$("nDn").textContent=dn;
-  const tN=priced.length||1;$("bUp").style.width=up/tN*100+"%";$("bFl").style.width=(priced.length?fl/tN*100:100)+"%";$("bDn").style.width=dn/tN*100+"%";
+  const tN=dayRows.length||1;$("bUp").style.width=up/tN*100+"%";$("bFl").style.width=(dayRows.length?fl/tN*100:100)+"%";$("bDn").style.width=dn/tN*100+"%";
+  const plR=eq.filter(o=>o.pl!=null&&o.cost>0), plSum=plR.reduce((a,o)=>a+o.pl,0), plCost=plR.reduce((a,o)=>a+o.cost,0);
+  $("totPl").textContent=plR.length?fmtSE(plSum):"—"; $("totPl").className="big "+cls(plSum);
+  $("totPlPct").textContent=plR.length?fmtP(plCost?plSum/plCost*100:null)+" aktsiatel":"—"; $("totPlPct").className="sub "+cls(plSum);
+  const upR=eq.filter(o=>o.upside!=null&&o.valEur>0), upW=upR.reduce((a,o)=>a+o.valEur,0), upAvg=upW?upR.reduce((a,o)=>a+o.upside*o.valEur,0)/upW:null;
+  $("totUp").textContent=upAvg==null?"—":fmtP1(upAvg); $("totUp").className="big"+(upAvg!=null&&upAvg<0?" down":"");
+  $("totUpSub").textContent=upR.length?`kaalutud keskmine, ${upR.length} aktsiat`:"—";
 
   $("books").innerHTML=BOOKS.map(([k,lab])=>{
     const bs=rows.filter(o=>o.book===k); if(!bs.length) return "";
-    const v=bs.reduce((a,o)=>a+(o.valEur||0),0), d=bs.reduce((a,o)=>a+(o.dayEur||0),0), p=v-d?d/(v-d)*100:null;
-    const pr=bs.filter(o=>o.traded).length;
+    const pr=bs.filter(o=>o.traded).length, st=bs.filter(o=>o.stale), useL=!pr&&st.length>0;
+    const v=bs.reduce((a,o)=>a+(o.valEur||0),0), d=bs.reduce((a,o)=>a+((useL?o.lEur:o.dayEur)||0),0), p=v-d?d/(v-d)*100:null;
     const bd=k==="BONDS"?bs.map(o=>o.pxDate).filter(Boolean).sort().pop():null;
-    const note=k==="BONDS"?(bd?"hinnad "+fmtD(bd)+" seisuga":"hinnad failist"):(pr?`${pr}/${bs.length} kaubeldud täna`:"turg täna suletud");
+    const note=k==="BONDS"?(bd?"hinnad "+fmtD(bd)+" seisuga":"hinnad failist"):(pr?`${pr}/${bs.length} kaubeldud täna`:useL?"viimane päev "+lastSess(st):"turg täna suletud");
+    const plB=bs.filter(o=>o.pl!=null&&o.cost>0), pl=plB.reduce((a,o)=>a+o.pl,0), plc=plB.reduce((a,o)=>a+o.cost,0);
+    const plRow=plB.length?`<div class="row"><span class="note">${pl<0?"kahjum":"kasum"} <span class="num ${cls(pl)}">${fmtSE(pl)}</span></span><span class="num ${cls(pl)} small">${fmtP1(plc?pl/plc*100:null)}</span></div>`:"";
     return `<div class="book"><div class="row"><h3>${lab}</h3><span class="num muted small">${bs.length} rida</span></div>
       <div class="row"><span class="num">${fmtE(v)}</span><span class="num ${cls(d)}">${fmtSE(d)}</span></div>
-      <div class="row"><span class="note">${note}</span><span class="num ${cls(p)} small">${fmtP(p)}</span></div></div>`;
+      <div class="row"><span class="note">${note}</span><span class="num ${cls(p)} small">${fmtP(p)}</span></div>${plRow}</div>`;
   }).join("");
 
-  const li=(o,val,c)=>{const w=o.fmp&&why[o.fmp];
+  const li=(o,val,c)=>{const w=whyFor(o);
     const src=w?(w.sources||[]).map(s=>{const u=safeUrl(s.url);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.title||new URL(u).hostname)}</a>`:"";}).filter(Boolean).join(" · "):"";
     const det=w?`<details class="why"><summary>${esc(w.short||"Selgitus")}</summary><p>${esc(w.text||"")}</p>${src?`<p class="src">${src}</p>`:""}</details>`
-      :(o.pct!=null&&Math.abs(o.pct)>=5?`<span class="whyshort">selgitus tuleb järgmisel uudiste kontrollil</span>`:"");
+      :(o.traded&&o.pct!=null&&Math.abs(o.pct)>=5?`<span class="whyshort">selgitus tuleb järgmisel uudiste kontrollil</span>`:"");
     return `<li><span class="nm" style="white-space:normal">${esc(o.name)}<span class="tk">${esc(o.sym)}</span>${det}</span><span class="num ${c}">${val}</span></li>`;};
   const MK=[["EU","Euroopa"],["US","USA / Kanada"],["ASIA","Aasia / Okeaania"]];
   const lists=src=>({
-    mUp:[...src].filter(o=>o.pct>0).sort((a,b)=>b.pct-a.pct),
-    mDn:[...src].filter(o=>o.pct<0).sort((a,b)=>a.pct-b.pct),
-    mEur:[...src].filter(o=>o.dayEur).sort((a,b)=>Math.abs(b.dayEur)-Math.abs(a.dayEur))});
-  const val={mUp:o=>li(o,fmtP(o.pct),"up"),mDn:o=>li(o,fmtP(o.pct),"down"),mEur:o=>li(o,fmtSE(o.dayEur),cls(o.dayEur))};
-  const empty={mUp:"tõusjaid pole",mDn:"langejaid pole",mEur:"täna kaubeldud aktsiaid pole"};
+    mUp:[...src].filter(o=>o.dPct>0).sort((a,b)=>b.dPct-a.dPct),
+    mDn:[...src].filter(o=>o.dPct<0).sort((a,b)=>a.dPct-b.dPct),
+    mEur:[...src].filter(o=>o.dEur).sort((a,b)=>Math.abs(b.dEur)-Math.abs(a.dEur))});
+  const val={mUp:o=>li(o,fmtP(o.dPct),"up"),mDn:o=>li(o,fmtP(o.dPct),"down"),mEur:o=>li(o,fmtSE(o.dEur),cls(o.dEur))};
+  const empty={mUp:"tõusjaid pole",mDn:"langejaid pole",mEur:"kaubeldud aktsiaid pole"};
+  /* turu kaupa: tänased liikujad, kui seal täna kaubeldi, muidu viimase kauplemispäeva omad */
+  const mktSrc=k=>{const g=eq.filter(o=>o.book===k), t=g.filter(o=>o.traded); if(t.length) return {L:t,d:""}; const st=g.filter(o=>o.stale); return {L:st,d:lastSess(st)};};
   for(const id of ["mUp","mDn","mEur"]){
     let html="";
     if(mMkt==="ALL"){
-      for(const [k,lab] of MK){const L=lists(priced.filter(o=>o.book===k))[id].slice(0,5); if(L.length) html+=`<li class="grp">${lab}</li>`+L.map(val[id]).join("");}
-    } else html=lists(priced.filter(o=>o.book===mMkt))[id].slice(0,10).map(val[id]).join("");
+      for(const [k,lab] of MK){const m=mktSrc(k), L=lists(m.L)[id].slice(0,5); if(L.length) html+=`<li class="grp">${lab}${m.d?" · viimane päev "+m.d:""}</li>`+L.map(val[id]).join("");}
+    } else {const m=mktSrc(mMkt), L=lists(m.L)[id].slice(0,10); html=(L.length&&m.d?`<li class="grp">viimane päev ${m.d}</li>`:"")+L.map(val[id]).join("");}
     $(id).innerHTML=html||`<li class="skel">${empty[id]}</li>`;
   }
 
   renderTable();
   const miss=eq.filter(o=>!o.priced);
-  const nWhy=Object.keys(why).length;
-  $("whyStatus").textContent=whyErr?("Uudiste kontroll ebaõnnestus: "+whyErr)
-    :whyAt?`Uudised kontrollitud ${new Date(whyAt).toLocaleTimeString("et-EE",{hour:"2-digit",minute:"2-digit"})} · ${nWhy?nWhy+" selgitust":"üle ±5% liikujaid polnud"}`
+  const nWhy=Object.keys(why).length, isToday=whyDate===todayT();
+  $("whyStatus").textContent=isToday&&whyErr?("Uudiste kontroll ebaõnnestus: "+whyErr)
+    :isToday&&whyAt?`Uudised kontrollitud ${new Date(whyAt).toLocaleTimeString("et-EE",{hour:"2-digit",minute:"2-digit"})} · ${nWhy?nWhy+" selgitust":"üle ±5% liikujaid polnud"}`
+    :whyDate&&nWhy?`Täna pole uudiseid veel kontrollitud · näha on ${sessLabel(whyDate)} selgitused`
     :"Uudiste selgitusi täna veel pole.";
   $("missSum").textContent=`Hinnata positsioonid (${miss.length})`;
   $("missList").textContent=miss.length?miss.map(o=>`${o.name} (${o.sym} → ${o.fmp||"tundmatu börs"})`).join("; "):"Kõik aktsiad said hinna.";
 }
 
 const safeUrl=u=>/^https?:\/\//i.test(String(u||""))?String(u):null;
+/* selgitus kehtib päeval, mille liikumist rida näitab (täna või viimane kauplemispäev) */
+function whyFor(o){const w=o.fmp&&why[o.fmp]; if(!w||!whyDate) return null; const d=o.traded?todayT():o.sess; return d===whyDate?w:null;}
 function whyBlock(o){
-  const w=o.fmp&&why[o.fmp]; if(!w) return "";
+  const w=whyFor(o); if(!w) return "";
   const src=(w.sources||[]).map(s=>{const u=safeUrl(s.url);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.title||new URL(u).hostname)}</a>`:"";}).filter(Boolean).join(" · ");
   const t=w.at?new Date(w.at).toLocaleTimeString("et-EE",{hour:"2-digit",minute:"2-digit"}):"";
   return `<details class="why"><summary>Miks ${w.pct!=null?fmtP(w.pct):""}?</summary><p>${esc(w.text||w.short||"")}</p>${src||t?`<p class="src">${src}${src&&t?" · ":""}${t?"selgitus "+t:""}</p>`:""}</details>`;
@@ -397,24 +445,34 @@ async function loadBonds(){
 async function loadMovers(){
   try{
     const r=await fetch("movers.json?t="+Date.now(),{cache:"no-store"}); if(!r.ok) return;
-    const m=await r.json(), today=new Intl.DateTimeFormat("en-CA",{timeZone:"Europe/Tallinn"}).format(new Date());
-    const nw={}; if(m&&m.date===today&&Array.isArray(m.items)) m.items.forEach(it=>{if(it&&it.fmp)nw[it.fmp]=it;});
-    why=nw; whyAt=m&&m.date===today&&m.updated?Date.parse(m.updated):null; whyErr=m&&m.date===today&&m.error?String(m.error):"";
+    const m=await r.json(), ok=m&&/^\d{4}-\d{2}-\d{2}$/.test(String(m.date||""));
+    const nw={}; if(ok&&Array.isArray(m.items)) m.items.forEach(it=>{if(it&&it.fmp)nw[it.fmp]=it;});
+    why=nw; whyDate=ok?m.date:null; whyAt=ok&&m.updated?Date.parse(m.updated):null; whyErr=ok&&m.error?String(m.error):"";
   }catch(_){}
 }
 function renderTable(){
   const q=$("q").value.trim().toLowerCase(), only5=$("big5").checked;
-  let list=rows.filter(o=>(filt==="ALL"||o.book===filt)&&(!q||o.name.toLowerCase().includes(q)||o.sym.toLowerCase().includes(q))&&(!only5||(o.pct!=null&&Math.abs(o.pct)>=5)));
-  list.sort((a,b)=>{const x=a[sortK],y=b[sortK];if(sortK==="name")return String(x).localeCompare(String(y),"et")*sortDir;const xn=x==null,yn=y==null;if(xn||yn)return xn===yn?a.name.localeCompare(b.name,"et"):xn?1:-1;return (x-y)*sortDir;});
+  let list=rows.filter(o=>(filt==="ALL"||o.book===filt)&&(!q||o.name.toLowerCase().includes(q)||o.sym.toLowerCase().includes(q))&&(!only5||(o.dPct!=null&&Math.abs(o.dPct)>=5)));
+  /* päeva järgi sorteerides: tänased read ees, siis viimase kauplemispäeva omad, siis hinnata */
+  const key={dayEur:"dEur",pct:"dPct"}[sortK]||sortK, grp=key!==sortK;
+  const rank=o=>o[key]==null?2:(grp&&o.stale?1:0);
+  list.sort((a,b)=>{if(sortK==="name")return String(a.name).localeCompare(String(b.name),"et")*sortDir;
+    const ra=rank(a), rb=rank(b); if(ra!==rb) return ra-rb; if(ra===2) return a.name.localeCompare(b.name,"et");
+    return (a[key]-b[key])*sortDir||a.name.localeCompare(b.name,"et");});
   sortUI();
   const bl={EU:"EU",US:"US",ASIA:"Aasia",BONDS:"Võlak."};
   $("tb").innerHTML=list.length?list.map(o=>{
-    const flag=o.pct!=null&&Math.abs(o.pct)>=5?'<span class="flag">±5</span>':"";
-    const pill=o.closed?'<span class="flag" style="background:var(--line);color:var(--muted)">suletud</span>':o.pct==null?'<span class="muted num">—</span>':`<span class="pill ${cls(o.pct)}">${fmtP(o.pct)}</span>`;
+    const flag=o.dPct!=null&&Math.abs(o.dPct)>=5?'<span class="flag">±5</span>':"";
+    const pill=o.traded?`<span class="pill ${cls(o.pct)}">${fmtP(o.pct)}</span>`
+      :o.stale?`<span class="sd">${sessLabel(o.sess)}</span><span class="pill stale ${cls(o.dPct)}">${fmtP(o.dPct)}</span>`
+      :o.closed?'<span class="flag" style="background:var(--line);color:var(--muted)">suletud</span>':'<span class="muted num">—</span>';
+    const plTxt=o.pl!=null?`<span class="pl">${o.pl<0?"kahjum":"kasum"} <b class="${cls(o.pl)}">${fmtSE(o.pl)}${o.plPct!=null?" ("+fmtP1(o.plPct)+")":""}</b></span>`:"";
+    const upTxt=o.book!=="BONDS"?`<span class="ups">upside <b class="${o.upside!=null&&o.upside<0?"down":""}">${fmtP1(o.upside)}</b></span>`:"";
+    const r3=plTxt||upTxt?(plTxt||'<span class="pl"></span>')+(upTxt||'<span class="ups"></span>'):"";
     const w=o.w?" · "+o.w.toFixed(1).replace(".",",")+"%":"";
     return `<li><span class="nm">${esc(o.name)}${flag}</span><span class="r1">${pill}</span>
       <span class="meta">${esc(o.sym)} · ${bl[o.book]||o.book} · ${fmtPx(o.price)}${o.book==="BONDS"?(o.pxDate?" ("+fmtD(o.pxDate)+")":" (fail)"):(o.xsrc?" (sulg. "+(o.pxDate?fmtD(o.pxDate):"?")+")":"")}</span>
-      <span class="r2"><span class="${cls(o.dayEur)}">${fmtSE(o.dayEur)}</span> <span class="muted">/ ${fmtE(o.valEur)}${w}</span></span>${whyBlock(o)}</li>`;
+      <span class="r2"><span class="${cls(o.dEur)}">${fmtSE(o.dEur)}</span> <span class="muted">/ ${fmtE(o.valEur)}${w}</span></span>${r3}${whyBlock(o)}</li>`;
   }).join(""):`<li class="skel">${rows.length?"Filtrile vastavaid ridu pole.":"Positsioone pole veel laaditud."}</li>`;
 }
 
@@ -509,7 +567,7 @@ async function refreshQuotes(){
     else if(e instanceof TypeError) setErr("fmp","FMP-ga ei saanud ühendust (võrk puudub?). Proovin uuesti.");
     else setErr("fmp","FMP andis vea"+(e.detail?": "+e.detail:" ("+e.message+")")+".");
   } else setErr("fmp",null);
-  if(anyOk){ lastQuoteAt=Date.now(); setTimeout(resolveMissing,0); }
+  if(anyOk){ lastQuoteAt=Date.now(); status(); setTimeout(resolveMissing,0); }
   busy=false; render();
 }
 let timer=null, posTimer=null;
