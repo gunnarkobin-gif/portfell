@@ -108,9 +108,13 @@ select{font:inherit;font-size:.85rem;border:1px solid var(--line);background:var
 .muted{color:var(--muted)} .small{font-size:.8rem}
 details summary{cursor:pointer;color:var(--muted);font-size:.85rem}
 .skel{color:var(--muted)}
-.plist .pl,.plist .ups{font-family:var(--f-num);font-variant-numeric:tabular-nums;font-size:.76rem;color:var(--muted);white-space:nowrap}
-.plist .ups{text-align:right}
-.plist .pl b,.plist .ups b{font-weight:600}
+/* Kõik positsioonid: nimi | päev % | P&L % | upside % */
+.plist li.ph,.plist li.pr{grid-template-columns:minmax(0,1fr) 68px 58px 60px;gap:2px 6px;align-items:center}
+.plist li.ph{position:sticky;top:0;z-index:1;background:var(--surface);border-radius:8px 8px 0 0;padding:7px 12px;font-size:.64rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.plist .c{text-align:right;font-family:var(--f-num);font-variant-numeric:tabular-nums;font-size:.8rem;white-space:nowrap}
+.plist .c .pill{padding:1px 5px}
+.plist .c .sd{display:block;margin:1px 0 0;font-size:.62rem}
+.plist .nm2{font-weight:500;min-width:0;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;line-height:1.3}
 .pill.stale{background:none!important;padding:1px 2px}
 .sd{font-family:var(--f-num);font-size:.7rem;color:var(--muted);margin-right:4px}
 @media (prefers-reduced-motion:no-preference){.flash{animation:fl 1.2s ease-out}@keyframes fl{from{background:var(--warnbg)}to{background:transparent}}}
@@ -175,15 +179,10 @@ details summary{cursor:pointer;color:var(--muted);font-size:.85rem}
       <div role="group" aria-label="Raamat" id="chips" style="display:flex;gap:6px;flex-wrap:wrap"></div>
       <input type="search" id="q" placeholder="Otsi nime või tickerit" aria-label="Otsi" style="max-width:none">
       <select id="sortSel" aria-label="Järjestus">
-        <option value="dayEur:-1">Päev € (suurim)</option>
-        <option value="dayEur:1">Päev € (väikseim)</option>
         <option value="pct:-1">Päev % (tõus)</option>
         <option value="pct:1">Päev % (langus)</option>
-        <option value="valEur:-1">Väärtus</option>
-        <option value="pl:-1">Kasum € (suurim)</option>
-        <option value="pl:1">Kahjum € (suurim)</option>
-        <option value="plPct:-1">Kasum % (suurim)</option>
-        <option value="plPct:1">Kahjum % (suurim)</option>
+        <option value="plPct:-1">P&amp;L % (suurim)</option>
+        <option value="plPct:1">P&amp;L % (väikseim)</option>
         <option value="upside:-1">Upside (suurim)</option>
         <option value="upside:1">Upside (väikseim)</option>
         <option value="name:1">Nimi A–Z</option>
@@ -211,7 +210,7 @@ const BOOKS=[["EU","Euroopa"],["US","USA / Kanada"],["ASIA","Aasia / Okeaania"],
 const $=id=>document.getElementById(id);
 
 let mcp=null, rows=[], quotes={}, fx={EUR:1}, fxAt=null, lastQuoteAt=null, syncTime=null, why={}, whyDate=null, whyAt=null, whyErr="", bondPx={};
-let watches=[], filt="ALL", sortK="dayEur", sortDir=-1, mMkt="ALL";
+let watches=[], filt="ALL", sortK="pct", sortDir=-1, mMkt="ALL";
 try{const v=localStorage.getItem("pp_mmkt");if(v)mMkt=v;}catch(_){}
 const errs={};
 
@@ -460,19 +459,13 @@ function renderTable(){
     const ra=rank(a), rb=rank(b); if(ra!==rb) return ra-rb; if(ra===2) return a.name.localeCompare(b.name,"et");
     return (a[key]-b[key])*sortDir||a.name.localeCompare(b.name,"et");});
   sortUI();
-  const bl={EU:"EU",US:"US",ASIA:"Aasia",BONDS:"Võlak."};
-  $("tb").innerHTML=list.length?list.map(o=>{
-    const flag=o.dPct!=null&&Math.abs(o.dPct)>=5?'<span class="flag">±5</span>':"";
-    const pill=o.traded?`<span class="pill ${cls(o.pct)}">${fmtP(o.pct)}</span>`
-      :o.stale?`<span class="sd">${sessLabel(o.sess)}</span><span class="pill stale ${cls(o.dPct)}">${fmtP(o.dPct)}</span>`
-      :o.closed?'<span class="flag" style="background:var(--line);color:var(--muted)">suletud</span>':'<span class="muted num">—</span>';
-    const plTxt=o.pl!=null?`<span class="pl">${o.pl<0?"kahjum":"kasum"} <b class="${cls(o.pl)}">${fmtSE(o.pl)}${o.plPct!=null?" ("+fmtP1(o.plPct)+")":""}</b></span>`:"";
-    const upTxt=o.book!=="BONDS"?`<span class="ups">upside <b class="${o.upside!=null&&o.upside<0?"down":""}">${fmtP1(o.upside)}</b></span>`:"";
-    const r3=plTxt||upTxt?(plTxt||'<span class="pl"></span>')+(upTxt||'<span class="ups"></span>'):"";
-    const w=o.w?" · "+o.w.toFixed(1).replace(".",",")+"%":"";
-    return `<li><span class="nm">${esc(o.name)}${flag}</span><span class="r1">${pill}</span>
-      <span class="meta">${esc(o.sym)} · ${bl[o.book]||o.book} · ${fmtPx(o.price)}${o.book==="BONDS"?(o.pxDate?" ("+fmtD(o.pxDate)+")":" (fail)"):(o.xsrc?" (sulg. "+(o.pxDate?fmtD(o.pxDate):"?")+")":"")}</span>
-      <span class="r2"><span class="${cls(o.dEur)}">${fmtSE(o.dEur)}</span> <span class="muted">/ ${fmtE(o.valEur)}${w}</span></span>${r3}${whyBlock(o)}</li>`;
+  const head='<li class="ph" aria-hidden="true"><span>Nimi</span><span class="c">Päev</span><span class="c">P&amp;L</span><span class="c">Upside</span></li>';
+  $("tb").innerHTML=list.length?head+list.map(o=>{
+    const day=o.traded?`<span class="pill ${cls(o.pct)}">${fmtP(o.pct)}</span>`
+      :o.stale?`<span class="pill stale ${cls(o.dPct)}">${fmtP(o.dPct)}</span><span class="sd">${sessLabel(o.sess)}</span>`
+      :'<span class="muted">—</span>';
+    const up=o.book==="BONDS"?null:o.upside;
+    return `<li class="pr"><span class="nm2">${esc(o.name)}</span><span class="c">${day}</span><span class="c ${cls(o.plPct)}">${fmtP1(o.plPct)}</span><span class="c${up!=null&&up<0?" down":""}">${fmtP1(up)}</span>${whyBlock(o)}</li>`;
   }).join(""):`<li class="skel">${rows.length?"Filtrile vastavaid ridu pole.":"Positsioone pole veel laaditud."}</li>`;
 }
 
@@ -484,7 +477,7 @@ $("chips").addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(
 function sortUI(){const el=$("sortSel");if(el)el.value=sortK+":"+sortDir;}
 $("sortSel").addEventListener("change",e=>{const [k,d]=e.target.value.split(":");sortK=k;sortDir=+d;
   try{localStorage.setItem("pp_sort",sortK+":"+sortDir);}catch(_){} renderTable();});
-try{const v=localStorage.getItem("pp_sort");if(v){const [k,d]=v.split(":");if(k&&d){sortK=k;sortDir=+d;}}}catch(_){}
+try{const v=localStorage.getItem("pp_sort");if(v&&[...$("sortSel").options].some(o=>o.value===v)){const [k,d]=v.split(":");sortK=k;sortDir=+d;}}catch(_){}
 document.querySelector(".mtabs").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b)return;
   document.querySelectorAll(".mtabs [data-m]").forEach(x=>{x.setAttribute("aria-pressed",x===b);$(x.dataset.m).hidden=x!==b;});});
 function mktUI(){document.querySelectorAll("#mMkt [data-k]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===mMkt));}
