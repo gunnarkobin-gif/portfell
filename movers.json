@@ -1,141 +1,35 @@
 {
-  "date": "2026-11-30",
-  "updated": "2026-11-30T20:06:29Z",
+  "date": "2026-12-01",
+  "updated": "2026-12-01T09:07:49Z",
   "items": [
     {
-      "fmp": "SALME.OL",
-      "sym": "salme-no",
-      "name": "Salmon Evolution ASA",
-      "pct": -10,
-      "short": "Langus ~10%: tänast põhjust ei leidnud",
-      "text": "Salmon Evolution langes Oslos täna 10% hinnani 2,25 NOK, mis on aasta madalaima taseme (2,02) lähedal. Tänase kuupäevaga ettevõtte teadet ega analüütiku sammu ei leidnud, seega põhjus jääb kinnitamata.",
-      "sources": [],
-      "at": "2026-11-30T17:06:48Z"
-    },
-    {
-      "fmp": "2590.HK",
-      "sym": "2590-hk",
-      "name": "Beijing Geekplus Technology Co., Ltd. Class H",
-      "pct": 9.5,
-      "short": "Tõus ~9,5%: tänast põhjust ei leidnud",
-      "text": "Geekplus tõusis täna u 9,5% hinnani 6,165 HKD, olles siiski aasta madalaimate tasemete lähedal. Tänase kuupäevaga ettevõttepõhist uudist ega analüütikute sammu ei leidnud, seega põhjus jääb kinnitamata. Tõenäoliselt on tegu tehnilise tagasipõrkega pärast pikka langust, kuid see on oletus.",
-      "sources": [],
-      "at": "2026-11-30T09:07:01Z"
-    },
-    {
-      "fmp": "COCO",
-      "sym": "coco",
-      "name": "Vita Coco Company, Inc.",
-      "pct": -6.42,
-      "short": "Langus ~6,4%: tänast põhjust ei leidnud",
-      "text": "Vita Coco langes täna u 6,4% hinnani 57,97 USD. Tänase kuupäevaga ettevõttepõhist uudist ega analüütikute sammu ei leidnud; leitud artiklid käsitlevad varasemaid languspäevi. Põhjus jääb kinnitamata.",
-      "sources": [],
-      "at": "2026-11-30T17:06:48Z"
-    },
-    {
-      "fmp": "VU.PA",
-      "sym": "vu-par",
-      "name": "VusionGroup S.A.",
-      "pct": -6.32,
-      "short": "Langus ~6,3%: tänast põhjust ei leidnud",
-      "text": "VusionGroup langes Pariisis täna u 5,2% hinnani 147 EUR (päeva madalaim 142,3). Tänase kuupäevaga ettevõttepõhist uudist ega analüütiku langetatud hinnangut ei leidnud, seega põhjus jääb teadmata. Kursi muutus võib olla kasumivõtmine, kuid seda allikad ei toeta.",
-      "sources": [],
-      "at": "2026-11-30T09:07:01Z"
-    },
-    {
-      "fmp": "GRGD.TO",
-      "sym": "grgd-ca",
-      "name": "Groupe Dynamite Inc.",
-      "pct": 6.07,
-      "short": "Tõus ~6,1%: tänast põhjust ei leidnud",
-      "text": "Groupe Dynamite tõusis Torontos täna u 6,1% hinnani 59,23 CAD. Tänase kuupäevaga ettevõtte teadet ega analüütiku sammu ei leidnud; leitud artiklid käsitlevad varasemaid sündmusi. Põhjus jääb kinnitamata.",
-      "sources": [],
-      "at": "2026-11-30T20:06:29Z"
-    },
-    {
-      "fmp": "VLA.PA",
-      "sym": "vla-par",
-      "name": "Valneva SE",
-      "pct": 5.9,
-      "short": "Tõus ~5,9%: tänast põhjust ei leidnud",
-      "text": "Valneva tõusis Pariisis täna u 5,9% hinnani 2,53 EUR. Tänase kuupäevaga ettevõttepõhist teadet ega uudist ei leidnud, seega põhjust ei saa usaldusväärselt tuvastada. Liikumine võib olla seotud väikese turuväärtusega biotehnoloogia sektori üldise kauplemisega, kuid seda allikad ei kinnita.",
-      "sources": [],
-      "at": "2026-11-30T09:07:01Z"
-    },
-    {
-      "fmp": "NXR.L",
-      "sym": "nxr-lon",
-      "name": "Norcros plc",
-      "pct": -5.82,
-      "short": "Langus ~5,8%: tänast põhjust ei leidnud",
-      "text": "Norcros langes Londonis täna u 5,8% hinnani 275 penni, aasta madalaima (262) lähedal. Tänast börsiteadet ega uudist ei leidnud, seega põhjust ei saa usaldusväärselt tuvastada.",
-      "sources": [],
-      "at": "2026-11-30T17:06:48Z"
-    },
-    {
-      "fmp": "NVMI",
-      "sym": "nvmi",
-      "name": "Nova Ltd.",
-      "pct": 5.57,
-      "short": "Tõus ~5,6%: tänast põhjust ei leidnud",
-      "text": "Nova (pooljuhtide metroloogia) tõusis täna u 5,6% hinnani 323,94 USD. Ettevõttepõhist tänast uudist ei leidnud. Samal päeval tõusis ka Broadcom u 4,9%, mis viitab pooljuhtide sektori tugevusele, kuid seost ei õnnestunud allikaga kinnitada.",
-      "sources": [],
-      "at": "2026-11-30T17:06:48Z"
-    },
-    {
-      "fmp": "ENVIP.OL",
-      "sym": "envi-ams",
-      "name": "Envipco Holding N.V.",
-      "pct": 5.56,
-      "short": "Tõus ~5,6%: tänast põhjust ei leidnud",
-      "text": "Envipco tõusis Oslos täna u 5,6% hinnani 26,6 NOK, pärast eelmise nädala järsku langust ja aasta madalaima taseme (25,2 NOK) puudutamist. Tänast ettevõttepõhist uudist ei leidnud. Tegemist on tõenäoliselt languse järgse põrkega, kuid see ei ole allikatega kinnitatud.",
-      "sources": [],
-      "at": "2026-11-30T09:07:01Z"
-    },
-    {
-      "fmp": "BFF.MI",
-      "sym": "bff-mil",
-      "name": "BFF Bank SpA",
-      "pct": -5.56,
-      "short": "Langus ~5,6%: tänast põhjust ei leidnud",
-      "text": "BFF Bank langes Milanos täna u 5,6% hinnani 1,173 EUR, aasta madalaima (1,116) lähedal. Leitud uudised käsitlevad varasemaid sündmusi (aasta algul kärbitud prognoosid ja kõrgemad eraldised), mitte tänast päeva. Tänast põhjust ei tuvastanud.",
-      "sources": [],
-      "at": "2026-11-30T17:06:48Z"
-    },
-    {
-      "fmp": "TATT",
-      "sym": "tatt",
-      "name": "TAT Technologies Ltd.",
-      "pct": 5.38,
-      "short": "Tõus ~5,5%: tänast põhjust ei leidnud",
-      "text": "TAT Technologies tõusis täna u 5,5% hinnani 39,19 USD. Tänast ettevõtteteadet ei leidnud; viimane teade oli 25. novembri erakorraline paigutus Iisraeli institutsionaalsetele investoritele, mille seost tänase liikumisega ei saa kinnitada.",
+      "fmp": "OTB.L",
+      "sym": "otb-lon",
+      "name": "On The Beach Group PLC",
+      "pct": 13.32,
+      "short": "Tõus ~13%: tõenäoliselt aastatulemused, kuupäev kinnitamata",
+      "text": "On the Beach tõusis Londonis täna u 13% hinnani 171,8 penni. Otsingus on ettevõtte 30.09.2026 lõppenud aasta lõpptulemuste teade, kuid selle avaldamise kuupäeva ega sisu ei õnnestunud kinnitada, seega seos on tõenäoline, mitte tõestatud. Septembri eelteates (24.09) oli ettevõte juhtinud kasumi (£22–23 mln) juhise ülemisse ossa ja kinnitanud u £60 mln raha, mis on taust.",
       "sources": [
         {
-          "title": "TAT Technologies Announces Private Placement to Israeli Institutional Investors",
-          "url": "https://www.prnewswire.com/news-releases/tat-technologies-announces-private-placement-to-israeli-institutional-investors-302950515.html"
+          "title": "On the Beach Group PLC Final Results for Year Ended 30 September 2026 (ADVFN)",
+          "url": "https://uk.advfn.com/stock-market/london/on-the-beach-OTB/share-news/On-the-Beach-Group-PLC-Final-Results-for-Year-Ende/99809107"
+        },
+        {
+          "title": "AJ Bell: On the Beach says profit in upper guidance range",
+          "url": "https://www.ajbell.co.uk/news/articles/beach-says-profit-upper-guidance-range-after-booking-growth"
         }
       ],
-      "at": "2026-11-30T17:06:48Z"
+      "at": "2026-12-01T09:07:49Z"
     },
     {
-      "fmp": "EYE",
-      "sym": "eye",
-      "name": "National Vision Holdings, Inc.",
-      "pct": -5.02,
-      "short": "Langus ~5%: tänast põhjust ei leidnud",
-      "text": "National Vision langes täna u 5% hinnani 16,35 USD. Tänase kuupäevaga uudist ei leidnud; leitud 3. kvartali tulemused ja prognoosi langetamine pärinevad varasemast ajast, seega seost tänase liikumisega ei saa kinnitada.",
+      "fmp": "EVT.DE",
+      "sym": "evt-etr",
+      "name": "Evotec SE",
+      "pct": 6.43,
+      "short": "Tõus ~6,4%: tänast põhjust ei leidnud",
+      "text": "Evotec tõusis Xetras täna u 6,4% hinnani 2,746 EUR, olles siiski aasta madalaima taseme (2,41) lähedal. Tänase kuupäevaga ettevõtteuudist ega analüütiku sammu ei leidnud, seega põhjus jääb kinnitamata. Võimalik on tehniline tagasipõrge pärast pikka langust, kuid see on oletus.",
       "sources": [],
-      "at": "2026-11-30T20:06:29Z"
-    },
-    {
-      "fmp": "VITL",
-      "sym": "vitl",
-      "name": "Vital Farms, Inc.",
-      "pct": -5.0,
-      "short": "Langus ~5%: tänast põhjust ei leidnud",
-      "text": "Vital Farms langes täna 5% hinnani 8,36 USD, mis on aasta madalaima taseme (7,95) lähedal. Tänase kuupäevaga ettevõttepõhist uudist ega analüütiku sammu ei leidnud; leitud artiklid käsitlevad varasemaid prognoosilangetusi. Põhjus jääb kinnitamata.",
-      "sources": [],
-      "at": "2026-11-30T20:06:29Z"
+      "at": "2026-12-01T09:07:49Z"
     }
   ]
 }
