@@ -52,7 +52,9 @@ button{font:inherit;cursor:pointer}
 .sub{font-family:var(--f-num);font-size:.8rem;margin-top:2px}
 .breadth{display:flex;height:6px;border-radius:3px;overflow:hidden;background:var(--line);margin-top:6px}
 .breadth i{display:block;height:100%}
-.books{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.books{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.book .bigb{font-size:1.02rem;font-weight:600;letter-spacing:-.02em;white-space:nowrap}
+.books .book{align-content:start;padding:9px 10px;gap:2px}.books .book h3{font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .book{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 11px;display:grid;gap:3px;min-width:0}
 .book .row{display:flex;justify-content:space-between;gap:6px;align-items:baseline;flex-wrap:wrap}
 .book h3{margin:0;font-family:var(--f-display);font-weight:700;font-size:.88rem}
@@ -146,8 +148,6 @@ details summary{cursor:pointer;color:var(--muted);font-size:.85rem}
     <div><div class="k" id="dayK">Päeva muutus</div><div class="big" id="totDay">—</div><div class="sub" id="totPct">—</div></div>
     <div class="wide"><div class="k">Tõusjad <span class="up num" id="nUp">0</span> · langejad <span class="down num" id="nDn">0</span></div>
       <div class="breadth" aria-hidden="true"><i id="bUp" style="background:var(--up);width:0"></i><i id="bFl" style="background:var(--line);width:100%"></i><i id="bDn" style="background:var(--down);width:0"></i></div></div>
-    <div><div class="k">Kasum / kahjum</div><div class="big" id="totPl">—</div><div class="sub" id="totPlPct">—</div></div>
-    <div><div class="k">Upside (100 p)</div><div class="big" id="totUp">—</div><div class="sub muted" id="totUpSub">—</div></div>
   </section>
 
   <section class="books" id="books" aria-label="Raamatud"></section>
@@ -338,24 +338,14 @@ function render(){
   const up=dayRows.filter(o=>o.dPct>0.005).length, dn=dayRows.filter(o=>o.dPct<-0.005).length, fl=dayRows.length-up-dn;
   $("nUp").textContent=up;$("nDn").textContent=dn;
   const tN=dayRows.length||1;$("bUp").style.width=up/tN*100+"%";$("bFl").style.width=(dayRows.length?fl/tN*100:100)+"%";$("bDn").style.width=dn/tN*100+"%";
-  const plR=eq.filter(o=>o.pl!=null&&o.cost>0), plSum=plR.reduce((a,o)=>a+o.pl,0), plCost=plR.reduce((a,o)=>a+o.cost,0);
-  $("totPl").textContent=plR.length?fmtSE(plSum):"—"; $("totPl").className="big "+cls(plSum);
-  $("totPlPct").textContent=plR.length?fmtP(plCost?plSum/plCost*100:null)+" aktsiatel":"—"; $("totPlPct").className="sub "+cls(plSum);
-  const upR=eq.filter(o=>o.upside!=null&&o.valEur>0), upW=upR.reduce((a,o)=>a+o.valEur,0), upAvg=upW?upR.reduce((a,o)=>a+o.upside*o.valEur,0)/upW:null;
-  $("totUp").textContent=upAvg==null?"—":fmtP1(upAvg); $("totUp").className="big"+(upAvg!=null&&upAvg<0?" down":"");
-  $("totUpSub").textContent=upR.length?`kaalutud keskmine, ${upR.length} aktsiat`:"—";
 
-  $("books").innerHTML=BOOKS.map(([k,lab])=>{
-    const bs=rows.filter(o=>o.book===k); if(!bs.length) return "";
-    const pr=bs.filter(o=>o.traded).length, st=bs.filter(o=>o.stale), useL=!pr&&st.length>0;
-    const v=bs.reduce((a,o)=>a+(o.valEur||0),0), d=bs.reduce((a,o)=>a+((useL?o.lEur:o.dayEur)||0),0), p=v-d?d/(v-d)*100:null;
-    const bd=k==="BONDS"?bs.map(o=>o.pxDate).filter(Boolean).sort().pop():null;
-    const note=k==="BONDS"?(bd?"hinnad "+fmtD(bd)+" seisuga":"hinnad failist"):(pr?`${pr}/${bs.length} kaubeldud täna`:useL?"viimane päev "+lastSess(st):"turg täna suletud");
-    const plB=bs.filter(o=>o.pl!=null&&o.cost>0), pl=plB.reduce((a,o)=>a+o.pl,0), plc=plB.reduce((a,o)=>a+o.cost,0);
-    const plRow=plB.length?`<div class="row"><span class="note">${pl<0?"kahjum":"kasum"} <span class="num ${cls(pl)}">${fmtSE(pl)}</span></span><span class="num ${cls(pl)} small">${fmtP1(plc?pl/plc*100:null)}</span></div>`:"";
-    return `<div class="book"><div class="row"><h3>${lab}</h3><span class="num muted small">${bs.length} rida</span></div>
-      <div class="row"><span class="num">${fmtE(v)}</span><span class="num ${cls(d)}">${fmtSE(d)}</span></div>
-      <div class="row"><span class="note">${note}</span><span class="num ${cls(p)} small">${fmtP(p)}</span></div>${plRow}</div>`;
+  /* turu kaart: ainult selle turu aktsiate päeva liikumine eurodes (kui täna pole kaubeldud, viimase kauplemispäeva oma koos kuupäevaga) */
+  const BK=[["EU","Euroopa"],["US","USA / Kanada"],["ASIA","Aasia"]];
+  $("books").innerHTML=BK.map(([k,lab])=>{
+    const bs=eq.filter(o=>o.book===k); if(!bs.length) return "";
+    const tr=bs.filter(o=>o.traded), st=bs.filter(o=>o.stale), useL=!tr.length&&st.length>0, src=useL?st:tr;
+    const d=src.reduce((a,o)=>a+(o.dEur||0),0);
+    return `<div class="book"><h3>${lab}</h3><span class="num bigb ${src.length?cls(d):"flat"}">${src.length?fmtSE(d):"—"}</span>${useL?`<span class="note">${lastSess(st)}</span>`:""}</div>`;
   }).join("");
 
   const li=(o,val,c)=>{const w=whyFor(o);
