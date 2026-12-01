@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T00:22:19Z",
+  "updated": "2026-12-01T00:23:14Z",
   "items": [
     {
       "isin": "USU45709AB58",
@@ -9,7 +9,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-11-28: FactSet/IBKR pole saadaval; cbonds (fetch-viga), bondblox/Deutsche Börse (luba ei tulnud), veebiotsing"
+      "note": "uut hinda ei leitud 2026-12-01: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; veebiotsing/lehed ei andnud selle ISINi hinda (stockevents/cbonds/TradingView lukus või vale võlakiri)"
     },
     {
       "isin": "USU6203KAE48",
@@ -19,7 +19,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-11-28: FactSet/IBKR pole saadaval; TradingView (hind lukus), cbonds (fetch-viga), veebiotsing"
+      "note": "uut hinda ei leitud 2026-12-01: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; veebiotsing/lehed ei andnud selle ISINi hinda (stockevents/cbonds/TradingView lukus või vale võlakiri)"
     },
     {
       "isin": "USU37027AB27",
@@ -29,17 +29,17 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-11-28: FactSet/IBKR pole saadaval; TradingView (hind lukus), veebiotsing"
+      "note": "uut hinda ei leitud 2026-12-01: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; veebiotsing/lehed ei andnud selle ISINi hinda (stockevents/cbonds/TradingView lukus või vale võlakiri)"
     },
     {
       "isin": "USU98401AE97",
       "name": "Xerox Holdings Corporation 8.875% 30-NOV-2029",
       "price": 10.0,
-      "priceDate": "2026-11-23",
-      "prevPrice": 18.11,
-      "source": "finanzen.net (Frankfurt FSE bid 10.00; hõre turg)",
+      "priceDate": "2026-11-30",
+      "prevPrice": 10.0,
+      "source": "finanzen.net (Frankfurt FSE 10,00; hõre turg)",
       "url": "https://www.finanzen.net/anleihen/a3lv8v-xerox-holdings-anleihe",
-      "note": "finanzen.net Frankfurt bid 10.00 (23.11.2026), uuemat noteeringut ei ole; FactSet/IBKR pole saadaval"
+      "note": "finanzen.net FSE 10,00 (30.11.2026); teistel börsidel kõrgemad noteeringud (Baader ~47, ZKB ~42,75, kokkuvõttest, kontrollimata); FactSet/IBKR pole saadaval"
     },
     {
       "isin": "USP46214AJ49",
@@ -49,7 +49,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-11-28: FactSet/IBKR pole saadaval; veebiotsing (sobivat lehte ei leitud)"
+      "note": "uut hinda ei leitud 2026-12-01: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; veebiotsing/lehed ei andnud selle ISINi hinda (stockevents/cbonds/TradingView lukus või vale võlakiri)"
     }
   ]
 }
