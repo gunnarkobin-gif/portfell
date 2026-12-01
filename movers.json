@@ -1,12 +1,12 @@
 {
   "date": "2026-12-01",
-  "updated": "2026-12-01T17:07:21Z",
+  "updated": "2026-12-01T20:07:20Z",
   "items": [
     {
       "fmp": "NYXH",
       "sym": "nyxh-be",
       "name": "Nyxoah SA",
-      "pct": 12.91,
+      "pct": 14.25,
       "short": "Tõus ~13%: tänast põhjust ei leidnud",
       "text": "Nyxoah tõusis täna u 13% hinnani 0,78 USD. Tänase kuupäevaga ettevõttespetsiifilist uudist ega analüütiku sammu ei leidnud (viimane leitud aruanne on 2026. aasta III kvartali tulemused). Aktsia on väga odav ja volatiilne (aasta madalaim 0,65 USD), seega võib tegu olla tehnilise põrkega, kuid seda allikad ei kinnita.",
       "sources": [
@@ -16,6 +16,40 @@
         }
       ],
       "at": "2026-12-01T17:07:21Z"
+    },
+    {
+      "fmp": "MTZ",
+      "sym": "mtz",
+      "name": "MasTec, Inc.",
+      "pct": 11.26,
+      "short": "Tõus ~11%: tänast põhjust ei leidnud, eile hinnati 1,5 mld USD võlakirjad",
+      "text": "MasTec tõusis täna u 11,3% hinnani 177,6 USD, mis on varasemast ~5% liikumisest oluliselt tugevam. Tänase kuupäevaga ettevõttespetsiifilist uudist ega analüütiku sammu ei leidnud; viimane leitud sündmus on eile hinnastatud 1,5 mld USD seenior-võlakirjad (2030 ja 2034). Hinnaliikumise põhjus on kinnitamata.",
+      "sources": [
+        {
+          "title": "MasTec Announces Pricing of $1,500,000,000 of Senior Notes",
+          "url": "https://www.businesswire.com/news/home/20261130730470/en/MasTec-Announces-Pricing-of-1500000000-of-Senior-Notes/"
+        },
+        {
+          "title": "MasTec vs. Quanta (Zacks)",
+          "url": "https://www.zacks.com/stock/news/3037353/mastec-vs-quanta-which-infrastructure-stock-is-the-better-buy-now"
+        }
+      ],
+      "at": "2026-12-01T20:07:20Z"
+    },
+    {
+      "fmp": "AMRC",
+      "sym": "amrc",
+      "name": "Ameresco, Inc. Class A",
+      "pct": 8.78,
+      "short": "Tõus ~8,8%: tänast ettevõttespetsiifilist põhjust ei leidnud",
+      "text": "Ameresco tõusis täna u 8,8% hinnani 23,9 USD. Tänase kuupäevaga uudist ega analüütiku sammu ei leidnud; eilne Zacksi ülevaade viitas analüütikute keskmise sihthinna põhjal 81,6% tõusuruumile, kuid see ei seleta päevast liikumist. Põhjus kinnitamata.",
+      "sources": [
+        {
+          "title": "Wall Street Analysts Believe Ameresco Could Rally 81.6% (Zacks)",
+          "url": "https://www.zacks.com/stock/news/3037334/wall-street-analysts-believe-ameresco-amrc-could-rally-81-6-here-s-is-how-to-trade"
+        }
+      ],
+      "at": "2026-12-01T20:07:20Z"
     },
     {
       "fmp": "EVT.DE",
@@ -46,7 +80,7 @@
       "fmp": "IPGP",
       "sym": "ipgp",
       "name": "IPG Photonics Corporation",
-      "pct": 6.8,
+      "pct": 7.63,
       "short": "Tõus ~6,8%: täna teatati investoripäevast, põhjus kinnitamata",
       "text": "IPG Photonics tõusis täna u 6,8% hinnani 70,7 USD. Ettevõte teatas täna hommikul, et korraldab 2. märtsil 2027 New Yorgis investoripäeva; see üksi on tavaliselt nõrk hinnaliikumise põhjus. Laiem kontekst: pooljuhtide sektor põrkas täna pärast järsku novembrilangust, kuid seost IPG liikumisega allikad otse ei kinnita.",
       "sources": [
@@ -62,25 +96,20 @@
       "at": "2026-12-01T17:07:21Z"
     },
     {
-      "fmp": "RDC.DE",
-      "sym": "rdc-etr",
-      "name": "Redcare Pharmacy N.V.",
-      "pct": -6.01,
-      "short": "Langus ~6%: tänast põhjust ei leidnud",
-      "text": "Redcare Pharmacy langes täna Xetras u 6% hinnani 60,2 eurot. Tänase kuupäevaga uudist langemise kohta ei leidnud; leitud artiklid on varasemad (nt aasta alguse tulemuste ja väljavaate pettumus ning retseptisüsteemi riskid). Põhjus jääb kinnitamata.",
-      "sources": [
-        {
-          "title": "Redcare enttäuscht auf ganzer Linie (dpa-AFX)",
-          "url": "https://www.boerse-online.de/dpa-afx/roundup-redcare-enttaeuscht-auf-ganzer-linie-aktie-im-sinkflug-506836.html"
-        }
-      ],
-      "at": "2026-12-01T17:07:21Z"
+      "fmp": "NXT",
+      "sym": "nxt",
+      "name": "Nextpower Inc.",
+      "pct": 7.04,
+      "short": "Tõus ~7%: tänast põhjust ei leidnud",
+      "text": "Nextpower tõusis täna u 7,0% hinnani 78,4 USD. Tänase kuupäevaga ettevõttespetsiifilist uudist ega analüütiku sammu ei leidnud ning ka otsingud ei andnud tänast kinnitatud põhjust. Põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-01T20:07:20Z"
     },
     {
       "fmp": "AVGO",
       "sym": "avgo",
       "name": "Broadcom Inc.",
-      "pct": 5.6,
+      "pct": 6.34,
       "short": "Tõus ~5,6%: kiipide põrge + Morgan Stanley lemmikvalik, tulemused 9.12",
       "text": "Broadcom tõusis täna u 5,6% hinnani 342,5 USD. Pooljuhtide sektor põrkas täna pärast novembri järsku langust (Nvidia u +4%), ja Morgan Stanley nimetas Broadcomi eile Nvidia asemel oma peamiseks kiibivalikuks. Lähenev kvartaliaruanne 9. detsembril toetab ootusi. Seos hinnaga on tõenäoline, kuid täpset osakaalu ei saa mõõta.",
       "sources": [
@@ -100,19 +129,83 @@
       "at": "2026-12-01T17:07:21Z"
     },
     {
-      "fmp": "AMRC",
-      "sym": "amrc",
-      "name": "Ameresco, Inc. Class A",
-      "pct": 5.43,
-      "short": "Tõus ~5,4%: tänast ettevõttespetsiifilist põhjust ei leidnud",
-      "text": "Ameresco tõusis täna u 5,4% hinnani 23,2 USD. Tänase kuupäevaga uudist ei leidnud; eile avaldas Zacks ülevaate, et analüütikute keskmine sihthind vihjab 81,6% tõusuruumile, kuid see ei seleta päevast liikumist. Põhjus kinnitamata.",
+      "fmp": "GFS",
+      "sym": "gfs",
+      "name": "GlobalFoundries Inc.",
+      "pct": 6.28,
+      "short": "Tõus ~6,3%: pooljuhtide põrge, firmaspetsiifilist uudist ei leidnud",
+      "text": "GlobalFoundries tõusis täna u 6,3% hinnani 40,5 USD. Tänase kuupäevaga ettevõttespetsiifilist uudist ei leidnud. Võimalik taust on pooljuhtide sektori põrge pärast novembri järsku langust (kiibiaktsiad langesid kaks kuud järjest üle 10%), kuid allikad ei seosta seda otse GlobalFoundriesiga.",
       "sources": [
         {
-          "title": "Wall Street Analysts Believe Ameresco Could Rally 81.6% (Zacks)",
-          "url": "https://www.zacks.com/stock/news/3037334/wall-street-analysts-believe-ameresco-amrc-could-rally-81-6-here-s-is-how-to-trade"
+          "title": "Chip Stocks Just Fell More Than 10% for a Second Straight Month (24/7 Wall St)",
+          "url": "https://247wallst.com/investing/2026/12/01/chip-stocks-just-fell-more-than-10-for-a-second-straight-month-a-first-since-2008/"
+        }
+      ],
+      "at": "2026-12-01T20:07:20Z"
+    },
+    {
+      "fmp": "RDC.DE",
+      "sym": "rdc-etr",
+      "name": "Redcare Pharmacy N.V.",
+      "pct": -6.01,
+      "short": "Langus ~6%: tänast põhjust ei leidnud",
+      "text": "Redcare Pharmacy langes täna Xetras u 6% hinnani 60,2 eurot. Tänase kuupäevaga uudist langemise kohta ei leidnud; leitud artiklid on varasemad (nt aasta alguse tulemuste ja väljavaate pettumus ning retseptisüsteemi riskid). Põhjus jääb kinnitamata.",
+      "sources": [
+        {
+          "title": "Redcare enttäuscht auf ganzer Linie (dpa-AFX)",
+          "url": "https://www.boerse-online.de/dpa-afx/roundup-redcare-enttaeuscht-auf-ganzer-linie-aktie-im-sinkflug-506836.html"
         }
       ],
       "at": "2026-12-01T17:07:21Z"
+    },
+    {
+      "fmp": "NVMI",
+      "sym": "nvmi",
+      "name": "Nova Ltd.",
+      "pct": 5.61,
+      "short": "Tõus ~5,6%: Zacks tõstis Rank #1-le, pooljuhtide põrge",
+      "text": "Nova tõusis täna u 5,6% hinnani 339,8 USD. Zacks tõstis aktsia täna reitingule Rank #1 (Strong Buy), viidates paranevatele kasumiootustele. Lisaks põrkas pooljuhtide sektor pärast novembri langust; kumbki tegur võis liikumist toetada, täpset osakaalu ei saa mõõta.",
+      "sources": [
+        {
+          "title": "What Makes Nova Ltd. (NVMI) a New Strong Buy Stock (Zacks)",
+          "url": "https://www.zacks.com/stock/news/3038159/what-makes-nova-ltd-nvmi-a-new-strong-buy-stock"
+        },
+        {
+          "title": "Chip Stocks Just Fell More Than 10% for a Second Straight Month (24/7 Wall St)",
+          "url": "https://247wallst.com/investing/2026/12/01/chip-stocks-just-fell-more-than-10-for-a-second-straight-month-a-first-since-2008/"
+        }
+      ],
+      "at": "2026-12-01T20:07:20Z"
+    },
+    {
+      "fmp": "ECG",
+      "sym": "ecg",
+      "name": "Everus Construction Group, Inc.",
+      "pct": 5.34,
+      "short": "Tõus ~5,3%: tänast põhjust ei leidnud",
+      "text": "Everus tõusis täna u 5,3% hinnani 87,5 USD. Tänase kuupäevaga ettevõttespetsiifilist uudist ei leidnud; leitud materjalid (fondi kvartaliülevaade, 13F-teade) ei seleta päevast liikumist. Põhjus kinnitamata, võimalik on seos infrastruktuuri- ja ehitusaktsiate üldise tõusuga, kuid seda allikad ei kinnita.",
+      "sources": [
+        {
+          "title": "Harbor Small Cap Value Fund Q3 2026 Portfolio Update (Seeking Alpha)",
+          "url": "https://seekingalpha.com/article/4973501-harbor-small-cap-value-fund-q3-2026-portfolio-update"
+        }
+      ],
+      "at": "2026-12-01T20:07:20Z"
+    },
+    {
+      "fmp": "OMCL",
+      "sym": "omcl",
+      "name": "Omnicell, Inc.",
+      "pct": -5.25,
+      "short": "Langus ~5,2%: tänast põhjust ei leidnud",
+      "text": "Omnicell langes täna u 5,2% hinnani 33,9 USD. Tänase kuupäevaga ettevõttespetsiifilist uudist, aruannet ega analüütiku sammu ei leidnud (leitud vaid institutsionaalse omaniku 13F-teade). Põhjus kinnitamata.",
+      "sources": [
+        {
+          "title": "Omnicell shares purchased by Empowered Funds LLC (Defense World)",
+          "url": "https://www.defenseworld.net/2026/12/01/omnicell-inc-omcl-shares-purchased-by-empowered-funds-llc.html"
+        }
+      ],
+      "at": "2026-12-01T20:07:20Z"
     },
     {
       "fmp": "EKT.DE",
@@ -125,25 +218,6 @@
         {
           "title": "Energiekontor Aktie (wallstreet-online)",
           "url": "https://www.wallstreet-online.de/aktien/energiekontor-aktie"
-        }
-      ],
-      "at": "2026-12-01T17:07:21Z"
-    },
-    {
-      "fmp": "MTZ",
-      "sym": "mtz",
-      "name": "MasTec, Inc.",
-      "pct": 5.18,
-      "short": "Tõus ~5,2%: eile hinnati 1,5 mld USD võlakirjad, seos ebaselge",
-      "text": "MasTec tõusis täna u 5,2% hinnani 167,9 USD. Ettevõte teatas eile õhtul 1,5 mld USD seenior-võlakirjade hinnastamisest (2030 ja 2034, 5,875% 2030. a võlakirjal). Tänast hinnatõusu otsest põhjust allikad ei kinnita; sektori taustaks on infrastruktuuri- ja elektrinõudluse positiivne meeleolu.",
-      "sources": [
-        {
-          "title": "MasTec Announces Pricing of $1,500,000,000 of Senior Notes",
-          "url": "https://www.businesswire.com/news/home/20261130730470/en/MasTec-Announces-Pricing-of-1500000000-of-Senior-Notes/"
-        },
-        {
-          "title": "MasTec vs. Quanta (Zacks)",
-          "url": "https://www.zacks.com/stock/news/3037353/mastec-vs-quanta-which-infrastructure-stock-is-the-better-buy-now"
         }
       ],
       "at": "2026-12-01T17:07:21Z"
