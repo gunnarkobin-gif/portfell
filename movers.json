@@ -1,226 +1,76 @@
 {
-  "date": "2026-12-01",
-  "updated": "2026-12-01T20:07:20Z",
+  "date": "2026-12-02",
+  "updated": "2026-12-02T09:07:19Z",
   "items": [
     {
-      "fmp": "NYXH",
-      "sym": "nyxh-be",
-      "name": "Nyxoah SA",
-      "pct": 14.25,
-      "short": "Tõus ~13%: tänast põhjust ei leidnud",
-      "text": "Nyxoah tõusis täna u 13% hinnani 0,78 USD. Tänase kuupäevaga ettevõttespetsiifilist uudist ega analüütiku sammu ei leidnud (viimane leitud aruanne on 2026. aasta III kvartali tulemused). Aktsia on väga odav ja volatiilne (aasta madalaim 0,65 USD), seega võib tegu olla tehnilise põrkega, kuid seda allikad ei kinnita.",
+      "fmp": "JSG.L",
+      "sym": "jsg-lon",
+      "name": "Johnson Service Group PLC",
+      "pct": -18.29,
+      "short": "Languse 2027. a kasumiprognoos ~10% alla konsensuse: võõrustussektor nõrk",
+      "text": "Johnson Service teatas, et 2027. a korrigeeritud ärikasum jääb u 10% allapoole turukonsensust (£79,3 mln). 2026. a kasum jääb £76–77,5 mln vahemiku madalamasse ossa. Põhjusena toodi Suurbritannia ja Iirimaa hotelli- ja toitlustussektori nõrkust, kõrgeid tööjõu- ja energiakulusid; kaks tehast on sulgemise kaalumisel. Seos hinnalangusega on selge.",
       "sources": [
         {
-          "title": "Nyxoah reports third quarter 2026 results",
-          "url": "https://finviz.com/news/417696/nyxoah-reports-third-quarter-2026-financial-and-operating-results"
+          "title": "Investing.com: Johnson Service Group shares sink on disappointing 2027 profit outlook",
+          "url": "https://au.investing.com/news/earnings/johnson-service-group-shares-sink-20-on-disappointing-2027-profit-outlook-4806658"
         }
       ],
-      "at": "2026-12-01T17:07:21Z"
+      "at": "2026-12-02T09:07:19Z"
     },
     {
-      "fmp": "MTZ",
-      "sym": "mtz",
-      "name": "MasTec, Inc.",
-      "pct": 11.26,
-      "short": "Tõus ~11%: tänast põhjust ei leidnud, eile hinnati 1,5 mld USD võlakirjad",
-      "text": "MasTec tõusis täna u 11,3% hinnani 177,6 USD, mis on varasemast ~5% liikumisest oluliselt tugevam. Tänase kuupäevaga ettevõttespetsiifilist uudist ega analüütiku sammu ei leidnud; viimane leitud sündmus on eile hinnastatud 1,5 mld USD seenior-võlakirjad (2030 ja 2034). Hinnaliikumise põhjus on kinnitamata.",
+      "fmp": "THEON.AS",
+      "sym": "theon-ams",
+      "name": "Theon International Plc",
+      "pct": 17.68,
+      "short": "Tõus Bloombergi teate peale: Safran võib Theoni osta",
+      "text": "Bloombergi andmetel peab Prantsuse kaitsekontsern Safran läbirääkimisi Theoni ülevõtmiseks ja tehing võib selguda mõne päeva jooksul. Hollandi meedia kirjutas Theoni tõusust kui ülevõtmisspekulatsioonist. Tegu on allikatepõhise kuulujutuga, ametlikku kinnitust ei leidnud.",
       "sources": [
         {
-          "title": "MasTec Announces Pricing of $1,500,000,000 of Senior Notes",
-          "url": "https://www.businesswire.com/news/home/20261130730470/en/MasTec-Announces-Pricing-of-1500000000-of-Senior-Notes/"
-        },
-        {
-          "title": "MasTec vs. Quanta (Zacks)",
-          "url": "https://www.zacks.com/stock/news/3037353/mastec-vs-quanta-which-infrastructure-stock-is-the-better-buy-now"
+          "title": "Welingelichte Kringen: Theon flink hoger op beurs na overnamespeculatie",
+          "url": "https://www.welingelichtekringen.nl/economie/nachtkijkermaker-theon-flink-hoger-op-beurs-na-overnamespeculatie"
         }
       ],
-      "at": "2026-12-01T20:07:20Z"
+      "at": "2026-12-02T09:07:19Z"
     },
     {
-      "fmp": "AMRC",
-      "sym": "amrc",
-      "name": "Ameresco, Inc. Class A",
-      "pct": 8.78,
-      "short": "Tõus ~8,8%: tänast ettevõttespetsiifilist põhjust ei leidnud",
-      "text": "Ameresco tõusis täna u 8,8% hinnani 23,9 USD. Tänase kuupäevaga uudist ega analüütiku sammu ei leidnud; eilne Zacksi ülevaade viitas analüütikute keskmise sihthinna põhjal 81,6% tõusuruumile, kuid see ei seleta päevast liikumist. Põhjus kinnitamata.",
+      "fmp": "9866.HK",
+      "sym": "9866-hk",
+      "name": "NIO Inc. Class A",
+      "pct": -8.5,
+      "short": "Langus pärast nõrku novembri tarneid (−5,4% a/a)",
+      "text": "NIO tarnis novembris 34 323 autot, mis on 5,4% vähem kui aasta tagasi (teine järjestikune a/a langus); ONVO tarned langesid 34%, NIO põhimarg 12%. Tarned teatati 1. detsembril, seega on seos tänase languse ja nende vahel tõenäoline, kuid allikad seda otse ei kinnita.",
       "sources": [
         {
-          "title": "Wall Street Analysts Believe Ameresco Could Rally 81.6% (Zacks)",
-          "url": "https://www.zacks.com/stock/news/3037334/wall-street-analysts-believe-ameresco-amrc-could-rally-81-6-here-s-is-how-to-trade"
+          "title": "Investing.com: NIO novembri tarned",
+          "url": "https://hk.investing.com/news/stock-market-news/article-1783450"
         }
       ],
-      "at": "2026-12-01T20:07:20Z"
+      "at": "2026-12-02T09:07:19Z"
     },
     {
-      "fmp": "EVT.DE",
-      "sym": "evt-etr",
-      "name": "Evotec SE",
-      "pct": 8.29,
-      "short": "Tõus ~6,4%: tänast põhjust ei leidnud",
-      "text": "Evotec tõusis Xetras täna u 6,4% hinnani 2,746 EUR, olles siiski aasta madalaima taseme (2,41) lähedal. Tänase kuupäevaga ettevõtteuudist ega analüütiku sammu ei leidnud, seega põhjus jääb kinnitamata. Võimalik on tehniline tagasipõrge pärast pikka langust, kuid see on oletus.",
+      "fmp": "SPZ.AX",
+      "sym": "spz-aus",
+      "name": "Smart Parking Limited",
+      "pct": -5.74,
+      "short": "Langus ~5,7%: tänast põhjust ei leidnud",
+      "text": "Smart Parkingu aktsia langes 0,575 AUD-ni, mis on aasta madalaim tase. Tänase kuupäevaga ettevõttespetsiifilist teadet ega uudist ei leidnud, seega põhjus pole teada. Tegu on väga väikese ja volatiilse aktsiaga.",
       "sources": [],
-      "at": "2026-12-01T09:07:49Z"
+      "at": "2026-12-02T09:07:19Z"
     },
     {
-      "fmp": "OTB.L",
-      "sym": "otb-lon",
-      "name": "On The Beach Group PLC",
-      "pct": 8.18,
-      "short": "Tõus ~8%: põhjus kinnitamata (varem ~13%)",
-      "text": "On the Beach tõusis täna Londonis u 8% hinnani 164 penni (päeva jooksul oli tõus ~13%). Tänase kuupäevaga ettevõtte uudist ei leidnud; eelmisel aastal avaldati aastatulemused 2. detsembril, seega võib tulemuste/uuenduse teade olla lähedal, kuid seda ei saa kinnitada. Seos hinnaga jääb kinnitamata.",
+      "fmp": "3918.HK",
+      "sym": "3918-hk",
+      "name": "NagaCorp Ltd.",
+      "pct": -5.68,
+      "short": "Langus ~5,7% uuele madalseisule: tänast põhjust ei leidnud",
+      "text": "NagaCorp langes 1,745 HKD-ni (aasta madalaim). Tänast ettevõttespetsiifilist uudist ei leidnud. Taustaks: 9 kuu brutomängutulu langes 21,5% VIP-segmendi nõrkuse tõttu, kuid see on varasem info ega seleta tänast liikumist kindlalt.",
       "sources": [
         {
-          "title": "On the Beach 2026 Pre-Close Trading Update",
-          "url": "https://www.investegate.co.uk/announcement/rns/on-the-beach-group--otb/2026-pre-close-trading-update/9787942"
+          "title": "Focus Gaming News: NagaCorp nine-month GGR falls 21.5%",
+          "url": "https://focusgn.com/asia-pacific/nagacorp-nine-month-ggr-falls-21-5-amid-vip-weakness"
         }
       ],
-      "at": "2026-12-01T17:07:21Z"
-    },
-    {
-      "fmp": "IPGP",
-      "sym": "ipgp",
-      "name": "IPG Photonics Corporation",
-      "pct": 7.63,
-      "short": "Tõus ~6,8%: täna teatati investoripäevast, põhjus kinnitamata",
-      "text": "IPG Photonics tõusis täna u 6,8% hinnani 70,7 USD. Ettevõte teatas täna hommikul, et korraldab 2. märtsil 2027 New Yorgis investoripäeva; see üksi on tavaliselt nõrk hinnaliikumise põhjus. Laiem kontekst: pooljuhtide sektor põrkas täna pärast järsku novembrilangust, kuid seost IPG liikumisega allikad otse ei kinnita.",
-      "sources": [
-        {
-          "title": "IPG Photonics to Host 2027 Investor Day",
-          "url": "https://www.globenewswire.com/news-release/2026/12/01/3412850/0/en/ipg-photonics-to-host-2027-investor-day.html"
-        },
-        {
-          "title": "Chip Stocks Just Fell More Than 10% for a Second Straight Month",
-          "url": "https://247wallst.com/investing/2026/12/01/chip-stocks-just-fell-more-than-10-for-a-second-straight-month-a-first-since-2008/"
-        }
-      ],
-      "at": "2026-12-01T17:07:21Z"
-    },
-    {
-      "fmp": "NXT",
-      "sym": "nxt",
-      "name": "Nextpower Inc.",
-      "pct": 7.04,
-      "short": "Tõus ~7%: tänast põhjust ei leidnud",
-      "text": "Nextpower tõusis täna u 7,0% hinnani 78,4 USD. Tänase kuupäevaga ettevõttespetsiifilist uudist ega analüütiku sammu ei leidnud ning ka otsingud ei andnud tänast kinnitatud põhjust. Põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-12-01T20:07:20Z"
-    },
-    {
-      "fmp": "AVGO",
-      "sym": "avgo",
-      "name": "Broadcom Inc.",
-      "pct": 6.34,
-      "short": "Tõus ~5,6%: kiipide põrge + Morgan Stanley lemmikvalik, tulemused 9.12",
-      "text": "Broadcom tõusis täna u 5,6% hinnani 342,5 USD. Pooljuhtide sektor põrkas täna pärast novembri järsku langust (Nvidia u +4%), ja Morgan Stanley nimetas Broadcomi eile Nvidia asemel oma peamiseks kiibivalikuks. Lähenev kvartaliaruanne 9. detsembril toetab ootusi. Seos hinnaga on tõenäoline, kuid täpset osakaalu ei saa mõõta.",
-      "sources": [
-        {
-          "title": "NVIDIA Rises 4%... Broadcom Advances (24/7 Wall Street)",
-          "url": "https://247wallst.com/investing/2026/12/01/nvidia-rises-4-despite-michael-burrys-warning-on-falling-ai-chip-rental-prices-amd-gains-3-broadcom-advances-2/"
-        },
-        {
-          "title": "Broadcom stock jumps 5% as Morgan Stanley names it top chip pick (Invezz)",
-          "url": "https://invezz.com/news/2026/11/30/broadcom-stock-jumps-5-as-morgan-stanley-names-it-top-chip-stock-pick/"
-        },
-        {
-          "title": "Should You Buy Broadcom Before Dec. 9? (Motley Fool)",
-          "url": "https://www.fool.com/investing/2026/12/01/should-buy-broadcom-stock-before-dec-9-answer-surprise-you/"
-        }
-      ],
-      "at": "2026-12-01T17:07:21Z"
-    },
-    {
-      "fmp": "GFS",
-      "sym": "gfs",
-      "name": "GlobalFoundries Inc.",
-      "pct": 6.28,
-      "short": "Tõus ~6,3%: pooljuhtide põrge, firmaspetsiifilist uudist ei leidnud",
-      "text": "GlobalFoundries tõusis täna u 6,3% hinnani 40,5 USD. Tänase kuupäevaga ettevõttespetsiifilist uudist ei leidnud. Võimalik taust on pooljuhtide sektori põrge pärast novembri järsku langust (kiibiaktsiad langesid kaks kuud järjest üle 10%), kuid allikad ei seosta seda otse GlobalFoundriesiga.",
-      "sources": [
-        {
-          "title": "Chip Stocks Just Fell More Than 10% for a Second Straight Month (24/7 Wall St)",
-          "url": "https://247wallst.com/investing/2026/12/01/chip-stocks-just-fell-more-than-10-for-a-second-straight-month-a-first-since-2008/"
-        }
-      ],
-      "at": "2026-12-01T20:07:20Z"
-    },
-    {
-      "fmp": "RDC.DE",
-      "sym": "rdc-etr",
-      "name": "Redcare Pharmacy N.V.",
-      "pct": -6.01,
-      "short": "Langus ~6%: tänast põhjust ei leidnud",
-      "text": "Redcare Pharmacy langes täna Xetras u 6% hinnani 60,2 eurot. Tänase kuupäevaga uudist langemise kohta ei leidnud; leitud artiklid on varasemad (nt aasta alguse tulemuste ja väljavaate pettumus ning retseptisüsteemi riskid). Põhjus jääb kinnitamata.",
-      "sources": [
-        {
-          "title": "Redcare enttäuscht auf ganzer Linie (dpa-AFX)",
-          "url": "https://www.boerse-online.de/dpa-afx/roundup-redcare-enttaeuscht-auf-ganzer-linie-aktie-im-sinkflug-506836.html"
-        }
-      ],
-      "at": "2026-12-01T17:07:21Z"
-    },
-    {
-      "fmp": "NVMI",
-      "sym": "nvmi",
-      "name": "Nova Ltd.",
-      "pct": 5.61,
-      "short": "Tõus ~5,6%: Zacks tõstis Rank #1-le, pooljuhtide põrge",
-      "text": "Nova tõusis täna u 5,6% hinnani 339,8 USD. Zacks tõstis aktsia täna reitingule Rank #1 (Strong Buy), viidates paranevatele kasumiootustele. Lisaks põrkas pooljuhtide sektor pärast novembri langust; kumbki tegur võis liikumist toetada, täpset osakaalu ei saa mõõta.",
-      "sources": [
-        {
-          "title": "What Makes Nova Ltd. (NVMI) a New Strong Buy Stock (Zacks)",
-          "url": "https://www.zacks.com/stock/news/3038159/what-makes-nova-ltd-nvmi-a-new-strong-buy-stock"
-        },
-        {
-          "title": "Chip Stocks Just Fell More Than 10% for a Second Straight Month (24/7 Wall St)",
-          "url": "https://247wallst.com/investing/2026/12/01/chip-stocks-just-fell-more-than-10-for-a-second-straight-month-a-first-since-2008/"
-        }
-      ],
-      "at": "2026-12-01T20:07:20Z"
-    },
-    {
-      "fmp": "ECG",
-      "sym": "ecg",
-      "name": "Everus Construction Group, Inc.",
-      "pct": 5.34,
-      "short": "Tõus ~5,3%: tänast põhjust ei leidnud",
-      "text": "Everus tõusis täna u 5,3% hinnani 87,5 USD. Tänase kuupäevaga ettevõttespetsiifilist uudist ei leidnud; leitud materjalid (fondi kvartaliülevaade, 13F-teade) ei seleta päevast liikumist. Põhjus kinnitamata, võimalik on seos infrastruktuuri- ja ehitusaktsiate üldise tõusuga, kuid seda allikad ei kinnita.",
-      "sources": [
-        {
-          "title": "Harbor Small Cap Value Fund Q3 2026 Portfolio Update (Seeking Alpha)",
-          "url": "https://seekingalpha.com/article/4973501-harbor-small-cap-value-fund-q3-2026-portfolio-update"
-        }
-      ],
-      "at": "2026-12-01T20:07:20Z"
-    },
-    {
-      "fmp": "OMCL",
-      "sym": "omcl",
-      "name": "Omnicell, Inc.",
-      "pct": -5.25,
-      "short": "Langus ~5,2%: tänast põhjust ei leidnud",
-      "text": "Omnicell langes täna u 5,2% hinnani 33,9 USD. Tänase kuupäevaga ettevõttespetsiifilist uudist, aruannet ega analüütiku sammu ei leidnud (leitud vaid institutsionaalse omaniku 13F-teade). Põhjus kinnitamata.",
-      "sources": [
-        {
-          "title": "Omnicell shares purchased by Empowered Funds LLC (Defense World)",
-          "url": "https://www.defenseworld.net/2026/12/01/omnicell-inc-omcl-shares-purchased-by-empowered-funds-llc.html"
-        }
-      ],
-      "at": "2026-12-01T20:07:20Z"
-    },
-    {
-      "fmp": "EKT.DE",
-      "sym": "ekt-etr",
-      "name": "EnergieKontor AG",
-      "pct": 5.23,
-      "short": "Tõus ~5,2%: tänast põhjust ei leidnud",
-      "text": "Energiekontor tõusis täna u 5,2% hinnani 18,92 eurot. Tänase kuupäevaga uudist ei leidnud. Aktsia on lähedal aasta madalaimale tasemele (17,24 eurot), seega võib olla tegu põrkega, kuid seda allikad ei kinnita.",
-      "sources": [
-        {
-          "title": "Energiekontor Aktie (wallstreet-online)",
-          "url": "https://www.wallstreet-online.de/aktien/energiekontor-aktie"
-        }
-      ],
-      "at": "2026-12-01T17:07:21Z"
+      "at": "2026-12-02T09:07:19Z"
     }
   ]
 }
