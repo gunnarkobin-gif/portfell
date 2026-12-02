@@ -1,36 +1,79 @@
 {
   "date": "2026-12-02",
-  "updated": "2026-12-02T09:07:19Z",
+  "updated": "2026-12-02T17:07:10Z",
   "items": [
+    {
+      "fmp": "THEON.AS",
+      "sym": "theon-ams",
+      "name": "Theon International Plc",
+      "pct": 43.66,
+      "short": "Tõus ~44%: Bloomberg – Safran peab Theoni ostu läbirääkimisi (~3,7 mld €)",
+      "text": "Bloombergi teatel peab Prantsuse Safran läbirääkimisi Theoni enamusosaluse omandamiseks, ettevõtte väärtus u 3,7 mld €. Teadet kajastasid ka teised väljaanded, kuid ametlikku kinnitust ei leidnud. Samal päeval teatas Theon ka HGH ülevõtmise lõpuleviimisest. Seos hinnatõusuga on tõenäoline.",
+      "sources": [
+        {
+          "title": "Bloomberg: Safran in Talks to Buy Night Vision Goggle Maker Theon",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-02/safran-in-talks-to-acquire-night-vision-firm-theon"
+        },
+        {
+          "title": "NL Times: Safran in talks to acquire majority stake in Theon",
+          "url": "https://nltimes.nl/2026/12/02/french-group-safran-talks-acquire-majority-stake-dutch-listed-theon"
+        },
+        {
+          "title": "Theon completes HGH acquisition",
+          "url": "https://globenewswire.com/news-release/2026/12/02/3414180/0/en/theon-completes-hgh-acquisition.html"
+        }
+      ],
+      "at": "2026-12-02T17:07:10Z"
+    },
     {
       "fmp": "JSG.L",
       "sym": "jsg-lon",
       "name": "Johnson Service Group PLC",
-      "pct": -18.29,
+      "pct": -14.55,
       "short": "Languse 2027. a kasumiprognoos ~10% alla konsensuse: võõrustussektor nõrk",
-      "text": "Johnson Service teatas, et 2027. a korrigeeritud ärikasum jääb u 10% allapoole turukonsensust (£79,3 mln). 2026. a kasum jääb £76–77,5 mln vahemiku madalamasse ossa. Põhjusena toodi Suurbritannia ja Iirimaa hotelli- ja toitlustussektori nõrkust, kõrgeid tööjõu- ja energiakulusid; kaks tehast on sulgemise kaalumisel. Seos hinnalangusega on selge.",
+      "text": "Johnson Service teatas, et 2027. a korrigeeritud ärikasum jääb u 10% allapoole turukonsensust (£79,3 mln). 2026. a kasum jääb £76–77,5 mln vahemiku madalamasse ossa. Põhjusena toodi Suurbritannia ja Iirimaa hotelli- ja toitlustussektori nõrkust, kõrgeid tööjõu- ja energiakulusid; kaks tehast on sulgemise kaalumisel. Seos hinnalangusega on selge. Päeva jooksul langus kitsenes (kell ~19 Tallinna aja järgi −14,6%).",
       "sources": [
         {
           "title": "Investing.com: Johnson Service Group shares sink on disappointing 2027 profit outlook",
           "url": "https://au.investing.com/news/earnings/johnson-service-group-shares-sink-20-on-disappointing-2027-profit-outlook-4806658"
         }
       ],
-      "at": "2026-12-02T09:07:19Z"
+      "at": "2026-12-02T17:07:10Z"
     },
     {
-      "fmp": "THEON.AS",
-      "sym": "theon-ams",
-      "name": "Theon International Plc",
-      "pct": 17.68,
-      "short": "Tõus Bloombergi teate peale: Safran võib Theoni osta",
-      "text": "Bloombergi andmetel peab Prantsuse kaitsekontsern Safran läbirääkimisi Theoni ülevõtmiseks ja tehing võib selguda mõne päeva jooksul. Hollandi meedia kirjutas Theoni tõusust kui ülevõtmisspekulatsioonist. Tegu on allikatepõhise kuulujutuga, ametlikku kinnitust ei leidnud.",
+      "fmp": "ENVIP.OL",
+      "sym": "envi-ams",
+      "name": "Envipco Holding N.V.",
+      "pct": 13.22,
+      "short": "Tõus ~13%: põhjust ei leidnud",
+      "text": "Täna ei leidnud ettevõttespetsiifilist uudist, mis liikumist selgitaks; põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-02T17:07:10Z"
+    },
+    {
+      "fmp": "FUTR.L",
+      "sym": "futr-lon",
+      "name": "Future plc",
+      "pct": 10.25,
+      "short": "Tõus ~10%: tänast põhjust ei leidnud (tulemused oodatud 3. detsembril)",
+      "text": "Future'i aktsia tõusis täna u 10%, kuid tänast ettevõttespetsiifilist uudist ei leidnud. Ettevõte avaldab 2026. majandusaasta tulemused ja B2B strateegilise ülevaate allikate järgi 3. detsembril, mistõttu võib tõus olla ootusepõhine. Seos on kinnitamata.",
       "sources": [
         {
-          "title": "Welingelichte Kringen: Theon flink hoger op beurs na overnamespeculatie",
-          "url": "https://www.welingelichtekringen.nl/economie/nachtkijkermaker-theon-flink-hoger-op-beurs-na-overnamespeculatie"
+          "title": "Kalkine: What awaits Future plc 3 December FY26 results",
+          "url": "https://kalkine.co.uk/news/technology/what-awaits-future-plc-lsefutr-3-december-fy26-results-b2b-strategic-review-at-2640p"
         }
       ],
-      "at": "2026-12-02T09:07:19Z"
+      "at": "2026-12-02T17:07:10Z"
+    },
+    {
+      "fmp": "NYXH",
+      "sym": "nyxh-be",
+      "name": "Nyxoah SA",
+      "pct": 9.73,
+      "short": "Tõus ~10%: põhjust ei leidnud",
+      "text": "Täna ei leidnud ettevõttespetsiifilist uudist, mis liikumist selgitaks; põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-02T17:07:10Z"
     },
     {
       "fmp": "9866.HK",
@@ -46,6 +89,86 @@
         }
       ],
       "at": "2026-12-02T09:07:19Z"
+    },
+    {
+      "fmp": "VITL",
+      "sym": "vitl",
+      "name": "Vital Farms, Inc.",
+      "pct": 8.31,
+      "short": "Tõus ~8%: põhjust ei leidnud",
+      "text": "Täna ei leidnud ettevõttespetsiifilist uudist, mis liikumist selgitaks; põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-02T17:07:10Z"
+    },
+    {
+      "fmp": "EVT.DE",
+      "sym": "evt-etr",
+      "name": "Evotec SE",
+      "pct": 8.3,
+      "short": "Tõus ~8%: põhjust ei leidnud",
+      "text": "Täna ei leidnud ettevõttespetsiifilist uudist, mis liikumist selgitaks; põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-02T17:07:10Z"
+    },
+    {
+      "fmp": "MWH",
+      "sym": "mwh",
+      "name": "SOLV Energy Inc Class A",
+      "pct": 8.3,
+      "short": "Tõus ~8%: põhjust ei leidnud",
+      "text": "Täna ei leidnud ettevõttespetsiifilist uudist, mis liikumist selgitaks; põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-02T17:07:10Z"
+    },
+    {
+      "fmp": "AERO.SW",
+      "sym": "aero-swx",
+      "name": "Montana Aerospace AG",
+      "pct": 7.21,
+      "short": "Tõus ~7%: põhjust ei leidnud",
+      "text": "Täna ei leidnud ettevõttespetsiifilist uudist, mis liikumist selgitaks; põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-02T17:07:10Z"
+    },
+    {
+      "fmp": "WELL.TO",
+      "sym": "well-ca",
+      "name": "WELL Health Technologies Corp.",
+      "pct": 6.99,
+      "short": "Tõus ~7%: põhjust ei leidnud",
+      "text": "Täna ei leidnud ettevõttespetsiifilist uudist, mis liikumist selgitaks; põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-02T17:07:10Z"
+    },
+    {
+      "fmp": "EYE",
+      "sym": "eye",
+      "name": "National Vision Holdings, Inc.",
+      "pct": 6.55,
+      "short": "Tõus ~7%: põhjust ei leidnud",
+      "text": "Täna ei leidnud ettevõttespetsiifilist uudist, mis liikumist selgitaks; põhjus on kinnitamata. Ettevõte teatas 1. detsembril, et korraldab 15. detsembril investorisündmuse EYEOn: Unified Commerce; seos tõusuga on ebaselge.",
+      "sources": [
+        {
+          "title": "National Vision to Host EYEOn: Unified Commerce Event",
+          "url": "https://www.businesswire.com/news/home/20261201244150/en/National-Vision-Holdings-Inc.-to-Host-EYEOn-Unified-Commerce-Event-December-15-2026/"
+        }
+      ],
+      "at": "2026-12-02T17:07:10Z"
+    },
+    {
+      "fmp": "MTZ",
+      "sym": "mtz",
+      "name": "MasTec, Inc.",
+      "pct": 5.98,
+      "short": "Tõus ~6%: põhjust ei leidnud",
+      "text": "Täna ei leidnud ettevõttespetsiifilist uudist, mis liikumist selgitaks; põhjus on kinnitamata. MasTec esines 1. detsembril UBS-i konverentsil, kuid selle seos tänase liikumisega on kinnitamata.",
+      "sources": [
+        {
+          "title": "MasTec presents at UBS Global Industrials Conference",
+          "url": "https://seekingalpha.com/article/4973691-mastec-inc-mtz-presents-at-ubs-global-industrials-and-transportation-conference-2026"
+        }
+      ],
+      "at": "2026-12-02T17:07:10Z"
     },
     {
       "fmp": "SPZ.AX",
