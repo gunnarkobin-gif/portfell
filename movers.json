@@ -1,14 +1,14 @@
 {
   "date": "2026-12-04",
-  "updated": "2026-12-04T17:07:30Z",
+  "updated": "2026-12-04T20:12:09Z",
   "items": [
     {
       "fmp": "AVGO",
       "sym": "avgo",
       "name": "Broadcom Inc.",
-      "pct": -7.4,
+      "pct": -8.47,
       "short": "AI-aktsiate mahamüük: OpenAI tulukasv jäi eesmärgist maha",
-      "text": "Broadcom langes täna umbes 7,4%, kuna AI-ga seotud aktsiad olid laiemalt müügisurve all. Wall Street Journali teatel oli OpenAI novembri lõpuks aastastatud tulu ligikaudu 50 mld USD ehk oma neljanda kvartali eesmärgist ligi 20% madalam; Broadcom müüb OpenAI-le otse. Langus algas juba eelturul (-4,4%). Seos on tõenäoline, kuna sama põhjus tõmbas alla ka Oracle'i, AMD, Nvidia ja Micronit. Broadcomi kvartalitulemused on ootel 9. detsembril.",
+      "text": "Broadcom langes täna umbes 8,5%, kuna AI-ga seotud aktsiad olid laiemalt müügisurve all. Wall Street Journali teatel oli OpenAI novembri lõpuks aastastatud tulu ligikaudu 50 mld USD ehk oma neljanda kvartali eesmärgist ligi 20% madalam; Broadcom müüb OpenAI-le otse. Langus algas juba eelturul (-4,4%). Seos on tõenäoline, kuna sama põhjus tõmbas alla ka Oracle'i, AMD, Nvidia ja Micronit. Broadcomi kvartalitulemused on ootel 9. detsembril.",
       "sources": [
         {
           "title": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today – Motley Fool",
@@ -22,20 +22,10 @@
       "at": "2026-12-04T17:07:30Z"
     },
     {
-      "fmp": "RDC.DE",
-      "sym": "rdc-etr",
-      "name": "Redcare Pharmacy N.V.",
-      "pct": 6.68,
-      "short": "Ettevõtte uudist ei leitud; tõus vastu eelmisi languspäevi",
-      "text": "Tänase kuupäevaga ettevõttespetsiifilist uudist ega analüütiku sammu ei leitud. Aktsia on 50 päeva keskmisest allpool, seega võib tegu olla tehnilise tagasipõrkega, kuid seda allikad ei kinnita. Põhjus on teadmata.",
-      "sources": [],
-      "at": "2026-12-04T17:07:30Z"
-    },
-    {
       "fmp": "AAON",
       "sym": "aaon",
       "name": "AAON, Inc.",
-      "pct": -6.51,
+      "pct": -7.81,
       "short": "Täna kinnitatud põhjust ei leitud; AI/andmekeskuste sektor nõrk",
       "text": "Tänase kuupäevaga AAON-i kohta uudist ei leitud. Samal päeval müüdi laiemalt AI-taristuga seotud aktsiaid (OpenAI tulukasvu mure), ja AAON-i müüki mõjutavad andmekeskuste investeeringud, kuid allikas seost otse ei kinnita. Seos on vaid võimalik sektorisentimendi mõju.",
       "sources": [
@@ -47,10 +37,79 @@
       "at": "2026-12-04T17:07:30Z"
     },
     {
+      "fmp": "GFS",
+      "sym": "gfs",
+      "name": "GlobalFoundries Inc.",
+      "pct": -6.98,
+      "short": "Ettevõtte uudist ei leitud; kiibisektori/AI-aktsiate müük võimalik taust",
+      "text": "GlobalFoundries langes täna ligikaudu 7%. Tänase kuupäevaga ettevõttespetsiifilist põhjust ei leitud (3. detsembril teatas ettevõte vaid uutest BCD-tehnoloogiatest, mis ei selgita langust). Samal päeval müüdi laiemalt AI- ja kiibiaktsiaid (Nvidia, AMD, Micron, Broadcom), seega võib tegu olla sektorimõjuga, kuid otsest seost allikas ei kinnita.",
+      "sources": [
+        {
+          "title": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today – Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/"
+        },
+        {
+          "title": "GlobalFoundries expands industry-leading BCD portfolio – GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/03/3414712/0/en/globalfoundries-expands-industry-leading-bcd-portfolio-with-new-high-density-high-efficiency-platforms-for-intelligent-power-and-mixed-signal-systems.html"
+        }
+      ],
+      "at": "2026-12-04T20:12:09Z"
+    },
+    {
+      "fmp": "NYXH",
+      "sym": "nyxh-be",
+      "name": "Nyxoah SA",
+      "pct": -6.98,
+      "short": "Täna kinnitatud põhjust ei leitud",
+      "text": "Nyxoah langes täna ligikaudu 7%. Tänase kuupäevaga ettevõttespetsiifilist uudist ega analüütiku sammu ei leitud ning sektori- või turuseost ei toeta ükski allikas. Aktsia kaubeldakse alla 1 USD ja on aasta madalate lähedal. Põhjus on teadmata.",
+      "sources": [],
+      "at": "2026-12-04T20:12:09Z"
+    },
+    {
+      "fmp": "MTZ",
+      "sym": "mtz",
+      "name": "MasTec, Inc.",
+      "pct": -6.72,
+      "short": "Täna kinnitatud põhjust ei leitud; AI-taristu müük võimalik taust",
+      "text": "MasTec langes täna ligikaudu 6,7%. Tänast ettevõttespetsiifilist uudist ei leitud. Samal päeval müüdi laiemalt AI-ga seotud aktsiaid (OpenAI tulukasvu mure), ja MasTeci projektid on osaliselt seotud andmekeskuste ja energiataristuga, kuid allikas seost otse ei kinnita. Seos on vaid võimalik sektorisentimendi mõju.",
+      "sources": [
+        {
+          "title": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today – Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/"
+        }
+      ],
+      "at": "2026-12-04T20:12:09Z"
+    },
+    {
+      "fmp": "RDC.DE",
+      "sym": "rdc-etr",
+      "name": "Redcare Pharmacy N.V.",
+      "pct": 6.68,
+      "short": "Ettevõtte uudist ei leitud; tõus vastu eelmisi languspäevi",
+      "text": "Tänase kuupäevaga ettevõttespetsiifilist uudist ega analüütiku sammu ei leitud. Aktsia on 50 päeva keskmisest allpool, seega võib tegu olla tehnilise tagasipõrkega, kuid seda allikad ei kinnita. Põhjus on teadmata.",
+      "sources": [],
+      "at": "2026-12-04T17:07:30Z"
+    },
+    {
+      "fmp": "AMBA",
+      "sym": "amba",
+      "name": "Ambarella, Inc.",
+      "pct": -6.6,
+      "short": "Ettevõtte uudist ei leitud; kiibisektori/AI-aktsiate müük võimalik taust",
+      "text": "Ambarella langes täna ligikaudu 6,6%. Tänase kuupäevaga ettevõttespetsiifilist põhjust ei leitud (otsingutulemustes olnud tulemuste- ja allahindlusuudised pärinevad varasemast ajast). Samal päeval olid kiibi- ja AI-aktsiad laiemalt surve all, seega võib tegu olla sektorimõjuga, kuid seost allikas otse ei kinnita.",
+      "sources": [
+        {
+          "title": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today – Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/"
+        }
+      ],
+      "at": "2026-12-04T20:12:09Z"
+    },
+    {
       "fmp": "ECG",
       "sym": "ecg",
       "name": "Everus Construction Group, Inc.",
-      "pct": -6.44,
+      "pct": -6.31,
       "short": "Täna kinnitatud põhjust ei leitud; AI-taristu müük võimalik taust",
       "text": "Everuse kohta tänast ettevõttespetsiifilist uudist ei leitud; eile avaldati vaid analüütikute hinnasihtide ja hinnangute ülevaateid. Aktsia on tundlik andmekeskuste/AI-taristu teemale ning täna oli see sektor surve all, kuid allikas seost otse ei kinnita.",
       "sources": [
@@ -75,6 +134,25 @@
         }
       ],
       "at": "2026-12-04T17:07:30Z"
+    },
+    {
+      "fmp": "IPGP",
+      "sym": "ipgp",
+      "name": "IPG Photonics Corporation",
+      "pct": -5.92,
+      "short": "Ettevõtte uudist ei leitud; eelneva nädala tõusu tagasipööre, AI-aktsiad nõrgad",
+      "text": "IPG Photonics langes täna ligikaudu 5,9%, pärast eilset 3,4% tõusu 72,59 USD-ni ja ligi 20% nädalatõusu (GuruFocus). Tänast ettevõttespetsiifilist uudist ei leitud, seega võib tegu olla kasumivõtuga, mida allikad otse ei kinnita. Samal päeval müüdi laiemalt AI- ja kiibiaktsiaid, mis võis mõju avaldada.",
+      "sources": [
+        {
+          "title": "IPG Photonics Corp (IPGP) Stock Up 3.4% and Still Undervalued – GuruFocus",
+          "url": "https://www.gurufocus.com/news/9239154/ipg-photonics-corp-ipgp-stock-up-34-and-still-undervalued-gf-score-76100"
+        },
+        {
+          "title": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today – Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/"
+        }
+      ],
+      "at": "2026-12-04T20:12:09Z"
     },
     {
       "fmp": "CRW.L",
@@ -120,6 +198,16 @@
         }
       ],
       "at": "2026-12-04T09:06:55Z"
+    },
+    {
+      "fmp": "ALGT",
+      "sym": "algt",
+      "name": "Allegiant Travel Company",
+      "pct": -5.18,
+      "short": "Täna kinnitatud põhjust ei leitud",
+      "text": "Allegiant Travel langes täna ligikaudu 5,2%. Tänase kuupäevaga ettevõttespetsiifilist uudist, analüütiku sammu ega kinnitatud sektoripõhjust ei leitud. Põhjus on teadmata.",
+      "sources": [],
+      "at": "2026-12-04T20:12:09Z"
     },
     {
       "fmp": "2788.HK",
