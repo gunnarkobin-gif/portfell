@@ -1,217 +1,66 @@
 {
-  "date": "2026-12-03",
-  "updated": "2026-12-03T20:07:06Z",
+  "date": "2026-12-04",
+  "updated": "2026-12-04T09:06:55Z",
   "items": [
     {
-      "fmp": "FUTR.L",
-      "sym": "futr-lon",
-      "name": "Future plc",
-      "pct": -9.44,
-      "short": "Langus ~8%: täna aastatulemused (FY26) ja B2B-üksuse müügi teade",
-      "text": "Future plc avaldas täna oma 2026. majandusaasta tulemused ning eraldi börsiteate B2B-üksuse müügi kohta (ADVFN pealkirjad; Kalkine eelvaade viitas B2B strateegilisele ülevaatusele). Tulemuste numbreid ega müügitehingu tingimusi ei õnnestunud lehtedelt kätte saada, seega ei saa öelda, mis täpselt hinnalanguse põhjustas. Seos tulemuste/müügiteatega on tõenäoline, kuid kinnitamata.",
+      "fmp": "1357.HK",
+      "sym": "1357-hk",
+      "name": "Meitu, Inc",
+      "pct": -5.61,
+      "short": "Ettevõtte uudist ei leitud; Hongkongi turg langes, AI-riistvara nõrk",
+      "text": "Ettevõttespetsiifilist uudist tänaseks ei leitud. Hongkongi turg sulgus täna languses ning AI-riistvara ja tehnoloogiasektor olid nõrgad (teadete järgi mureks OpenAI tulukasvu mahajäämus sihtidest). Meitu mainimist selles ülevaates polnud, seega seos on vaid võimalik sektori- ja turusentimendi mõju. Aktsia on aasta madalaimal tasemel.",
       "sources": [
         {
-          "title": "Future PLC Sale of Future B2B – ADVFN",
-          "url": "https://uk.advfn.com/stock-market/london/future-FUTR/share-news/Future-PLC-Sale-of-Future-B2B/99830579"
-        },
-        {
-          "title": "Future PLC 2026 Full Year Results – ADVFN",
-          "url": "https://uk.advfn.com/stock-market/london/future-FUTR/share-news/Future-PLC-2026-Full-Year-Results/99830410"
-        },
-        {
-          "title": "Kalkine: FY26 results & B2B strategic review",
-          "url": "https://kalkine.co.uk/news/technology/what-awaits-future-plc-lsefutr-3-december-fy26-results-b2b-strategic-review-at-2640p"
+          "title": "HK Stocks Closing Review (Dec 4) – Longbridge",
+          "url": "https://longbridge.com/en/news/307724616"
         }
       ],
-      "at": "2026-12-03T09:07:06Z"
+      "at": "2026-12-04T09:06:55Z"
     },
     {
-      "fmp": "WAVE.PA",
-      "sym": "wave-par",
-      "name": "Wavestone SA",
-      "pct": -6.06,
-      "short": "Langus ~6%: täna ettevõttespetsiifilist põhjust ei leitud",
-      "text": "Wavestone'i aktsia langes täna umbes 6%. Tänaste allikate seast ei leitud ettevõtte teadet, tulemusi, prognoosimuutust ega analüütiku soovitust, mis langust selgitaks. Põhjust ei saa kinnitada; võimalik on sektori- või turusentiment, kuid seda ei toeta ükski leitud allikas.",
-      "sources": [],
-      "at": "2026-12-03T09:07:06Z"
-    },
-    {
-      "fmp": "CSCO",
-      "sym": "csco",
-      "name": "Cisco Systems, Inc.",
-      "pct": 8.55,
-      "short": "Tõus ~9%: NSA kvantkrüpto-hoiatus ja Thales Alenia orbitaal-AI partnerlus",
-      "text": "Allikate järgi toetasid Cisco aktsiat NSA 2. detsembri nõuanne kiirendada üleminekut kvantkindlale krüptole (oodatav riist- ja tarkvara uuenduste tsükkel) ning Cisco ja Thales Alenia Space'i teade orbitaalse AI-arvutustaristu partnerluse kohta. Tulemused (müük 18,52 mld USD, prognoos tõstetud) olid juba varem hinnas. GuruFocus märkis enne turuavamist, et ettevõtte enda uudist ei olnud, ja põhiallikas on tehisaru-koondatud, seega seos on tõenäoline, kuid mitte kindel.",
+      "fmp": "0189.HK",
+      "sym": "189-hk",
+      "name": "Dongyue Group Limited",
+      "pct": -5.5,
+      "short": "Ettevõtte uudist ei leitud; laiem turu langus Hongkongis",
+      "text": "Ettevõttespetsiifilist uudist tänaseks ei leitud. Hongkongi indeksid olid täna languses, nõrgad olid ka mitmed tsüklilised ja metallisektorid (värvilised metallid, vask). Dongyue kohta konkreetset põhjust allikad ei toonud, seega on seos turu- ja sektorisentimendiga vaid oletatav. Aktsia on 52 nädala madalaimal tasemel.",
       "sources": [
         {
-          "title": "Cisco Jumps 7.3% on NSA Quantum Order and Space AI Pact – GazeWire",
-          "url": "https://gazewire.com/economy/capital-markets/cisco-shares-jump-7-3-on-nsa-quantum-directive-and-space-ai-deal"
-        },
-        {
-          "title": "Cisco (CSCO) Stock Jumps 5.1% Premarket: No Company News – GuruFocus",
-          "url": "https://www.gurufocus.com/news/9237661/cisco-csco-stock-jumps-51-premarket-no-company-news"
-        },
-        {
-          "title": "Thales Alenia Space, Cisco announce orbit AI partnership – Reuters",
-          "url": "https://www.reuters.com/business/media-telecom/thales-alenia-space-cisco-announce-orbit-ai-partnership-2026-12-02/"
+          "title": "HK Stocks Closing Review (Dec 4) – Longbridge",
+          "url": "https://longbridge.com/en/news/307724616"
         }
       ],
-      "at": "2026-12-03T17:12:49Z"
+      "at": "2026-12-04T09:06:55Z"
     },
     {
-      "fmp": "ALLT",
-      "sym": "allt",
-      "name": "Allot Ltd.",
-      "pct": 6.27,
-      "short": "Tõus ~7%: tänast põhjust ei leitud",
-      "text": "Allot aktsia tõusis täna ~7%, kuid tänaseid ettevõttespetsiifilisi uudiseid, analüütikute otsuseid ega sektoriuudiseid, mis liikumist selgitaksid, ei leitud. Põhjust ei saa usaldusväärselt öelda.",
-      "sources": [],
-      "at": "2026-12-03T17:12:49Z"
-    },
-    {
-      "fmp": "NXPI",
-      "sym": "nxpi",
-      "name": "NXP Semiconductors NV",
-      "pct": 7.53,
-      "short": "Tõus ~7% vaatamata Goldmani alandamisele; põhjus ebaselge",
-      "text": "Goldman Sachs langetas täna NXP soovituse Buy'lt Neutral'ile (hinnasiht 325 -> 300 USD), kuid aktsia tõusis ometi. Allikad ei anna selge ettevõttespetsiifilise põhjuse, nimetavad vaid sektoriliikumist ja väärtusostjaid; ka GlobalFoundries tõusis täna ~4%. Seos on kinnitamata.",
+      "fmp": "2788.HK",
+      "sym": "2788-hk",
+      "name": "Chuangxin Industries Holdings Limited",
+      "pct": -5.15,
+      "short": "Ettevõtte uudist ei leitud; turg ja metallisektor langesid",
+      "text": "Ettevõttespetsiifilist uudist tänaseks ei leitud. Hongkongi turg ja metallide/kaevanduste aktsiad langesid täna. Chuangxini kohta konkreetseid teateid ei leitud, seega ei saa põhjust kinnitada; seos laiema turulangusega on vaid võimalik.",
       "sources": [
         {
-          "title": "NXP Semiconductors downgraded by Goldman Sachs to Neutral – MarketBeat",
-          "url": "https://www.marketbeat.com/instant-alerts/analyst-nxp-semiconductors-nasdaq-nxpi-downgraded-by-the-goldman-sachs-group-to-neutral-2026-12-03/"
-        },
-        {
-          "title": "NXP Semiconductors Surges 3.35% Defying Goldman Downgrade – Finexus",
-          "url": "https://api.finexus.net/api/news/earnings/132462/html"
+          "title": "HK Stocks Closing Review (Dec 4) – Longbridge",
+          "url": "https://longbridge.com/en/news/307724616"
         }
       ],
-      "at": "2026-12-03T17:12:49Z"
+      "at": "2026-12-04T09:06:55Z"
     },
     {
-      "fmp": "GRGD.TO",
-      "sym": "grgd-ca",
-      "name": "Groupe Dynamite Inc.",
-      "pct": -8.53,
-      "short": "Langus ~6%: tänast põhjust ei leitud",
-      "text": "Groupe Dynamite aktsia langes täna ~6%, kuid tänast ettevõtte uudist, analüütikute otsust ega sektoriteadet, mis langust selgitaks, ei leitud. Põhjust ei saa kinnitada.",
-      "sources": [],
-      "at": "2026-12-03T17:12:49Z"
-    },
-    {
-      "fmp": "TATT",
-      "sym": "tatt",
-      "name": "TAT Technologies Ltd.",
-      "pct": 5.64,
-      "short": "Tõus ~6%: tänast põhjust ei leitud",
-      "text": "TAT Technologies tõusis täna ~6%, kuid tänaseid uudiseid, mis liikumist selgitaksid, ei leitud. Põhjust ei saa kinnitada.",
-      "sources": [],
-      "at": "2026-12-03T17:12:49Z"
-    },
-    {
-      "fmp": "AVAV",
-      "sym": "avav",
-      "name": "AeroVironment, Inc.",
-      "pct": 5.72,
-      "short": "Tõus ~6%: kaitselepingud ja eelseisvad Q2 tulemused, otsest katalüsaatorit ei leitud",
-      "text": "AeroVironment on viimase nädalaga tõusnud ~15% (24/7 Wall St, 2. dets). Eile teatati 99,8 mln USD USA õhujõudude lepingust ja täna kirjutas Zacks 315 mln USD tellimusest ning eelseisvatest Q2 tulemustest. Täna avaldatud ühtki selget hinnaliikumise põhjust ei leitud, seos nende uudistega on tõenäoline, kuid kinnitamata.",
+      "fmp": "DIE.BR",
+      "sym": "die-be",
+      "name": "D'Ieteren Group SA/NV",
+      "pct": -5.15,
+      "short": "Täna ei leitud kinnitatud põhjust; Belroni börsileminek on püsiv teema",
+      "text": "Ettevõttespetsiifilist uudist tänaseks ei leitud. D'Ieterenit mõjutab pidevalt tütarettevõtte Belroni plaanitav börsileminek ja autoturu nõrkus, kuid tänase languse kohta ei leitud ühtegi seda toetavat allikat. Põhjus jääb kinnitamata.",
       "sources": [
         {
-          "title": "AV Awarded $99.8 Million U.S. Air Force Contract – Business Wire",
-          "url": "https://www.businesswire.com/news/home/20261202860823/en/AV-Awarded-99.8-Million-U.S.-Air-Force-Contract-to-Advance-Space-Technologies/"
-        },
-        {
-          "title": "Can AVAV's $315M Award Strengthen Its Defense Production Business? – Zacks",
-          "url": "https://www.zacks.com/stock/news/3039472/can-avav-s-315m-award-strengthen-its-defense-production-business"
-        },
-        {
-          "title": "AeroVironment Just Gained 15% in a Week – 24/7 Wall St",
-          "url": "https://247wallst.com/investing/2026/12/02/aerovironment-just-gained-15-in-a-week-is-100-the-final-floor-for-avav-stock/"
+          "title": "Belron IPO plans – newmobility.news",
+          "url": "https://newmobility.news/en/2026/01/19/belron-ipo-plans-put-dieterens-crown-jewel-back-in-the-spotlight/"
         }
       ],
-      "at": "2026-12-03T17:12:49Z"
-    },
-    {
-      "fmp": "VYX",
-      "sym": "vyx",
-      "name": "NCR Voyix Corporation",
-      "pct": -6.18,
-      "short": "Langus ~6%: tänast põhjust ei leitud",
-      "text": "NCR Voyix langes täna ~5,7%, kuid tänast ettevõtte uudist ega analüütiku otsust, mis langust selgitaks, ei leitud. Põhjust ei saa kinnitada.",
-      "sources": [],
-      "at": "2026-12-03T17:12:49Z"
-    },
-    {
-      "fmp": "CE",
-      "sym": "ce",
-      "name": "Celanese Corporation",
-      "pct": 5.19,
-      "short": "Tõus ~5%: UBS tõstis soovituse Buy'le, hinnasiht 76 USD",
-      "text": "UBS tõstis Celanese'i soovituse Buy'le ja hinnasihi 58-lt 76 USD-le, põhjendades seda vaba rahavoo ja võlakoormuse vähendamise väljavaatega. Seos tänase hinnatõusuga on tõenäoline.",
-      "sources": [
-        {
-          "title": "UBS Upgrades Celanese (CE) to Buy, Raises PT to $76 from $58 – GuruFocus",
-          "url": "https://www.gurufocus.com/news/9237976/ubs-upgrades-celanese-ce-to-buy-raises-price-target-to-76-from-58"
-        },
-        {
-          "title": "Celanese stock upgraded to Buy by UBS on FCF and deleveraging outlook – Investing.com",
-          "url": "https://www.investing.com/news/analyst-ratings/celanese-stock-rating-upgraded-to-buy-by-ubs-on-fcf-and-deleveraging-outlook-93CH-5063291"
-        }
-      ],
-      "at": "2026-12-03T17:12:49Z"
-    },
-    {
-      "fmp": "ORA",
-      "sym": "ora",
-      "name": "Ormat Technologies, Inc.",
-      "pct": 5.7,
-      "short": "Tõus ~5%: tänast põhjust ei leitud",
-      "text": "Ormat tõusis täna ~5%, kuid tänaseid uudiseid ega analüütikute otsuseid, mis liikumist selgitaksid, ei leitud. Põhjust ei saa kinnitada.",
-      "sources": [],
-      "at": "2026-12-03T17:12:49Z"
-    },
-    {
-      "fmp": "NVMI",
-      "sym": "nvmi",
-      "name": "Nova Ltd.",
-      "pct": 5.15,
-      "short": "Tõus ~5%: ettevõtte uudist ei leitud, pooljuhid tõusid laiemalt",
-      "text": "Nova tõusu kohta ei leitud tänast ettevõttespetsiifilist uudist. Samal päeval tõusid ka teised pooljuhid (NXP, GlobalFoundries), mis viitab sektoriliikumisele, kuid allikas seda otseselt ei kinnita.",
-      "sources": [],
-      "at": "2026-12-03T17:12:49Z"
-    },
-    {
-      "fmp": "ALNY",
-      "sym": "alny",
-      "name": "Alnylam Pharmaceuticals, Inc",
-      "pct": 6.47,
-      "short": "Tõus ~5%: selget ettevõtte uudist ei leitud, juhtkonnamuutus",
-      "text": "GuruFocus märkis, et Alnylam tõusis täna ilma selge ettevõtte uudiseta. Täna teatati vaid uue kaubandusdirektori (Alisha Alaimo, alates 14. dets) nimetamisest, mida peetakse ebatõenäoliseks põhjuseks. Põhjus on kinnitamata.",
-      "sources": [
-        {
-          "title": "Alnylam (ALNY) Stock Is Up 7.1% Today Without Clear Company News – GuruFocus",
-          "url": "https://www.gurufocus.com/news/9237953/alnylam-alny-stock-is-up-71-today-without-clear-company-news"
-        },
-        {
-          "title": "Alnylam Appoints Alisha Alaimo as Chief Commercialization Officer – Business Wire",
-          "url": "https://www.businesswire.com/news/home/20261202424937/en/Alnylam-Appoints-Alisha-Alaimo-as-Chief-Commercialization-Officer/"
-        }
-      ],
-      "at": "2026-12-03T17:12:49Z"
-    },
-    {
-      "fmp": "VITL",
-      "sym": "vitl",
-      "name": "Vital Farms, Inc.",
-      "pct": 10.64,
-      "short": "Tõus ~11%: tänaseks põhjust ei leitud",
-      "text": "Vital Farmsi aktsia tõusis täna umbes 10,6% (hind 9,67 USD). Tänaseid ettevõttespetsiifilisi uudiseid (tulemused, ostusoovitus, tehingud) ei õnnestunud allikatest leida, FMP uudisvoog oli tühi. Viimane leitud sündmus on Craig-Halluma tõstmine 'hold'-lt 'buy'-le (sihthind 12 USD) 4. novembril, mis täna toimunud liikumist ei selgita. Põhjus on seega kinnitamata.",
-      "sources": [
-        {
-          "title": "MarketScreener: Vital Farms Shares Rise After Craig-Hallum Upgrade (4. nov 2026)",
-          "url": "https://www.marketscreener.com/news/vital-farms-shares-rise-after-craig-hallum-upgrade-ce785fdfde8cf521"
-        }
-      ],
-      "at": "2026-12-03T20:07:06Z"
+      "at": "2026-12-04T09:06:55Z"
     }
   ]
 }
