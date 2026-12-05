@@ -112,7 +112,13 @@ details summary{cursor:pointer;color:var(--muted);font-size:.85rem}
 .skel{color:var(--muted)}
 /* Kõik positsioonid: nimi | päev % | P&L % | upside % */
 .plist li.ph,.plist li.pr{grid-template-columns:minmax(0,1fr) 68px 58px 60px;gap:2px 6px;align-items:center}
-.plist li.ph{position:sticky;top:0;z-index:1;background:var(--surface);border-radius:8px 8px 0 0;padding:7px 12px;font-size:.64rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.plist li.ph{position:sticky;top:0;z-index:1;background:var(--surface);border-radius:8px 8px 0 0;padding:1px 12px;font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.plist .sh{all:unset;box-sizing:border-box;cursor:pointer;display:block;padding:10px 0;font:inherit;letter-spacing:inherit;text-transform:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+.plist .c .sh{text-align:right;width:100%}
+.plist li.ph .c{font-family:inherit;font-size:inherit}
+.plist .sh[aria-pressed="true"]{color:var(--accent)}
+.plist .sh:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:3px}
+.plist .sh .ar{display:inline-block;width:.9em;text-align:center}
 .plist .c{text-align:right;font-family:var(--f-num);font-variant-numeric:tabular-nums;font-size:.8rem;white-space:nowrap}
 .plist .c .pill{padding:1px 5px}
 .plist .c .sd{display:block;margin:1px 0 0;font-size:.62rem}
@@ -178,15 +184,6 @@ details summary{cursor:pointer;color:var(--muted);font-size:.85rem}
     <div class="tools">
       <div role="group" aria-label="Raamat" id="chips" style="display:flex;gap:6px;flex-wrap:wrap"></div>
       <input type="search" id="q" placeholder="Otsi nime või tickerit" aria-label="Otsi" style="max-width:none">
-      <select id="sortSel" aria-label="Järjestus">
-        <option value="pct:-1">Päev % (tõus)</option>
-        <option value="pct:1">Päev % (langus)</option>
-        <option value="plPct:-1">P&amp;L % (suurim)</option>
-        <option value="plPct:1">P&amp;L % (väikseim)</option>
-        <option value="upside:-1">Upside (suurim)</option>
-        <option value="upside:1">Upside (väikseim)</option>
-        <option value="name:1">Nimi A–Z</option>
-      </select>
       <label class="tog"><input type="checkbox" id="big5"> ainult ±5%</label>
     </div>
     <ul class="plist" id="tb"><li class="skel">Laen positsioone…</li></ul>
@@ -448,8 +445,8 @@ function renderTable(){
   list.sort((a,b)=>{if(sortK==="name")return String(a.name).localeCompare(String(b.name),"et")*sortDir;
     const ra=rank(a), rb=rank(b); if(ra!==rb) return ra-rb; if(ra===2) return a.name.localeCompare(b.name,"et");
     return (a[key]-b[key])*sortDir||a.name.localeCompare(b.name,"et");});
-  sortUI();
-  const head='<li class="ph" aria-hidden="true"><span>Nimi</span><span class="c">Päev</span><span class="c">P&amp;L</span><span class="c">Upside</span></li>';
+  const sh=(k,lab)=>{const on=sortK===k;return `<button type="button" class="sh" data-s="${k}" aria-pressed="${on}" aria-label="Sorteeri: ${lab}">${lab}<span class="ar" aria-hidden="true">${on?(sortDir<0?"▼":"▲"):""}</span></button>`;};
+  const head=`<li class="ph"><span>${sh("name","Nimi")}</span><span class="c">${sh("pct","Päev")}</span><span class="c">${sh("plPct","P&amp;L")}</span><span class="c">${sh("upside","Upside")}</span></li>`;
   $("tb").innerHTML=list.length?head+list.map(o=>{
     const day=o.traded?`<span class="pill ${cls(o.pct)}">${fmtP(o.pct)}</span>`
       :o.stale?`<span class="pill stale ${cls(o.dPct)}">${fmtP(o.dPct)}</span><span class="sd">${sessLabel(o.sess)}</span>`
@@ -464,10 +461,13 @@ function chips(){
   $("chips").innerHTML=opts.map(([k,l])=>`<button class="chip" type="button" data-f="${k}" aria-pressed="${k===filt}">${l}</button>`).join("");
 }
 $("chips").addEventListener("click",e=>{const b=e.target.closest("[data-f]");if(!b)return;filt=b.dataset.f;try{localStorage.setItem("pp_filt",filt);}catch(_){}chips();renderTable();});
-function sortUI(){const el=$("sortSel");if(el)el.value=sortK+":"+sortDir;}
-$("sortSel").addEventListener("change",e=>{const [k,d]=e.target.value.split(":");sortK=k;sortDir=+d;
-  try{localStorage.setItem("pp_sort",sortK+":"+sortDir);}catch(_){} renderTable();});
-try{const v=localStorage.getItem("pp_sort");if(v&&[...$("sortSel").options].some(o=>o.value===v)){const [k,d]=v.split(":");sortK=k;sortDir=+d;}}catch(_){}
+/* sortimine veerupäistest: sama veerg uuesti = vastupidi; uus veerg = suurimad ees (nimi A–Z) */
+const SORTK=["name","pct","plPct","upside"];
+$("tb").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)return;const k=b.dataset.s;
+  if(k===sortK) sortDir=-sortDir; else {sortK=k; sortDir=k==="name"?1:-1;}
+  try{localStorage.setItem("pp_sort",sortK+":"+sortDir);}catch(_){} renderTable();
+  const nb=$("tb").querySelector(`[data-s="${k}"]`); if(nb) nb.focus({preventScroll:true});});
+try{const v=localStorage.getItem("pp_sort");if(v){const [k,d]=v.split(":");if(SORTK.includes(k)&&(d==="1"||d==="-1")){sortK=k;sortDir=+d;}}}catch(_){}
 document.querySelector(".mtabs").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b)return;
   document.querySelectorAll(".mtabs [data-m]").forEach(x=>{x.setAttribute("aria-pressed",x===b);$(x.dataset.m).hidden=x!==b;});});
 function mktUI(){document.querySelectorAll("#mMkt [data-k]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===mMkt));}
