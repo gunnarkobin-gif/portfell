@@ -188,13 +188,17 @@ details summary{cursor:pointer;color:var(--muted);font-size:.85rem}
     </div>
     <ul class="plist" id="tb"><li class="skel">Laen positsioone…</li></ul>
     <details style="margin-top:10px"><summary id="missSum">Hinnata positsioonid</summary><p class="small muted" id="missList"></p></details>
-    <p class="small muted">Kui börs on täna veel avamata või suletud (öösel, nädalavahetusel, pühal), näitab rida viimase kauplemispäeva muutust koos kuupäevaga, nt „R 28.11“. Tänasesse päevatulemusse need ei lähe; kui täna pole veel üheski raamatus kaubeldud, näitab kokkuvõte viimast kauplemispäeva. Kasum/kahjum on positsiooni praegune väärtus eurodes miinus soetusmaksumus PORTFELL failist (sisaldab valuutakursi muutust). Upside on 100 päeva konsensuse hinnasihini, arvutatud jooksva hinnaga. Võlakirjadel soetusmaksumust sünkroonifailis pole. Eurodes muutus on valuutakursi muutuseta. Võlakirjade hinnad otsib Claude igal ööl pärast USA turu sulgemist veebist (kuupäev on hinna järel); päevatulemust neil ei näidata. Positsioonid uuenevad Google Drive'i PORTFELL sünkroonist iga tund. Üle ±5% liikujatele otsib Claude tööpäeviti iga 2 tunni järel kella 8-st 20-ni tänased uudised ja lisab selgituse rea alla. Viimase kontrolli aeg on „Suurimad liikujad“ all.</p>
+    <p class="small muted">Kui börs on täna veel avamata või suletud (öösel, nädalavahetusel, pühal), näitab rida viimase kauplemispäeva muutust koos kuupäevaga, nt „R 28.11“. Tänasesse päevatulemusse need ei lähe; kui täna pole veel üheski raamatus kaubeldud, näitab kokkuvõte viimast kauplemispäeva. Kasum/kahjum on positsiooni praegune väärtus eurodes miinus soetusmaksumus PORTFELL failist (sisaldab valuutakursi muutust). Upside on 100 päeva konsensuse hinnasihini, arvutatud jooksva hinnaga. Võlakirjadel soetusmaksumust sünkroonifailis pole. Äpp kontrollib iga kord, kui selle avad või esiplaanile tood (ja iga 15 minuti järel), kas on uus versioon, ning laeb end siis ise uuesti. Eurodes muutus on valuutakursi muutuseta. Võlakirjade hinnad otsib Claude igal ööl pärast USA turu sulgemist veebist (kuupäev on hinna järel); päevatulemust neil ei näidata. Positsioonid uuenevad Google Drive'i PORTFELL sünkroonist iga tund. Üle ±5% liikujatele otsib Claude tööpäeviti iga 2 tunni järel kella 8-st 20-ni tänased uudised ja lisab selgituse rea alla. Viimase kontrolli aeg on „Suurimad liikujad“ all.</p>
     <button class="linkbtn" id="keyReset" type="button">Vaheta FMP võtit</button>
   </section>
 </div>
 
 <script>
 (function(){
+/* Avaekraanilt avatud äpp (iPhone) ei laadi lehte ise uuesti: jätame meelde, millise koodiga leht käivitus,
+   ja kui GitHubis on uuem index.html, laeme lehe uuesti uue aadressiga (?v=…), et vahemälu vana lehte ei annaks. */
+const SELF_JS=document.currentScript?document.currentScript.textContent:null;
+const SELF_CSS=(document.querySelector("head style")||{}).textContent||"";
 const FILE_ID="1878rAg0Gh2laz741K1r8tKou_22EztMx";
 const DRIVE="Google Drive", FMP="FMP";
 const REFRESH_MS=60000, CHUNK=80;
@@ -553,17 +557,36 @@ async function refreshQuotes(){
   if(anyOk){ lastQuoteAt=Date.now(); status(); setTimeout(resolveMissing,0); }
   busy=false; render();
 }
+const fnv=t=>{let h=0x811c9dc5;for(let i=0;i<t.length;i++){h^=t.charCodeAt(i);h=Math.imul(h,16777619)>>>0;}return h.toString(36);};
+let checking=false;
+async function checkUpdate(){
+  if(checking||SELF_JS==null) return false; checking=true;
+  try{
+    const r=await fetch("index.html?t="+Date.now(),{cache:"no-store"}); if(!r.ok) return false;
+    const t=await r.text(), js=(t.match(/<script>([\s\S]*?)<\/script>/)||[])[1], css=(t.match(/<style>([\s\S]*?)<\/style>/)||[])[1];
+    if(js==null||css==null||t.indexOf("Portfelli päev")<0) return false;
+    if(js===SELF_JS&&css===SELF_CSS) return false;
+    const v=fnv(js+css), last=lsJ("pp_upd");
+    if(last.v===v&&Date.now()-last.at<5*60000) return false; /* sama versiooni juba laaditi – ära jää tsüklisse */
+    lsJset("pp_upd",{v,at:Date.now()});
+    location.replace(location.pathname+"?v="+v);
+    return true;
+  }catch(_){return false;}finally{checking=false;}
+}
 let timer=null, posTimer=null;
-function startTimer(){stopTimer();timer=setInterval(()=>{if(!document.hidden)refreshQuotes();},REFRESH_MS);posTimer=setInterval(async()=>{if(document.hidden)return;await loadMaps();const ok=await loadPositions();await loadMovers();await loadBonds();if(ok)render();},15*60000);}
+function startTimer(){stopTimer();timer=setInterval(()=>{if(!document.hidden)refreshQuotes();},REFRESH_MS);posTimer=setInterval(async()=>{if(document.hidden)return;if(await checkUpdate())return;await loadMaps();const ok=await loadPositions();await loadMovers();await loadBonds();if(ok)render();},15*60000);}
 function stopTimer(){if(timer)clearInterval(timer);if(posTimer)clearInterval(posTimer);timer=posTimer=null;}
-document.addEventListener("visibilitychange",()=>{if(!document.hidden&&apiKey&&lastQuoteAt&&Date.now()-lastQuoteAt>REFRESH_MS/2)refreshQuotes();});
+document.addEventListener("visibilitychange",async()=>{if(document.hidden)return; if(await checkUpdate())return;
+  if(apiKey&&lastQuoteAt&&Date.now()-lastQuoteAt>REFRESH_MS/2)refreshQuotes();});
+window.addEventListener("pageshow",e=>{if(e.persisted)checkUpdate();});
 
 async function boot(){
   await loadMaps(); const ok=await loadPositions(); await loadMovers(); await loadBonds(); render();
   if(!apiKey){showKeyForm();return;}
   if(ok){await refreshQuotes();startTimer();}
+  checkUpdate();
 }
-$("refresh").addEventListener("click",async()=>{$("refresh").disabled=true;await loadMaps();await loadPositions();await loadMovers();await loadBonds();await refreshQuotes();$("refresh").disabled=false;});
+$("refresh").addEventListener("click",async()=>{$("refresh").disabled=true;if(await checkUpdate())return;await loadMaps();await loadPositions();await loadMovers();await loadBonds();await refreshQuotes();$("refresh").disabled=false;});
 boot();
 })();
 </script>
