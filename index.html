@@ -60,14 +60,6 @@ button{font:inherit;cursor:pointer}
 .book h3{margin:0;font-family:var(--f-display);font-weight:700;font-size:.88rem}
 .book .note{font-size:.68rem;color:var(--muted)}
 h2{font-family:var(--f-display);font-weight:700;font-size:1rem;margin:0 0 8px}
-.movers{display:grid;gap:8px}
-.mtabs{display:flex;gap:6px;margin-bottom:8px}
-.mcol{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 12px;min-width:0}
-.mcol h4{margin:0 0 8px;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
-.mlist{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-.mlist li{display:grid;grid-template-columns:1fr auto;gap:8px;align-items:baseline}
-.mlist .nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
-.mlist .tk{color:var(--muted);font-family:var(--f-num);font-size:.75rem;margin-left:6px}
 .tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
 .chip{border:1px solid var(--line);background:var(--surface);color:var(--fg);border-radius:999px;padding:5px 12px;font-size:.85rem}
 .chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--surface)}
@@ -88,15 +80,6 @@ label.tog{display:flex;align-items:center;gap:6px;font-size:.85rem;color:var(--m
 .why p{margin:4px 0 0}
 .why .src{font-size:.74rem;color:var(--muted)}
 .why .src a{color:var(--accent)}
-.whyshort{display:block;font-size:.76rem;color:var(--muted);white-space:normal;margin-top:1px}
-.mlist li{align-items:start}
-.mtabs.mkt{flex-wrap:wrap}
-.mtabs.mkt .chip{font-size:.78rem;padding:4px 10px}
-.mlist li.grp{display:block;font-size:.68rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);font-weight:600;padding-top:6px;border-top:1px solid var(--line)}
-.mlist li.grp:first-child{border-top:0;padding-top:0}
-.mlist .why{margin-top:2px}
-.mlist .why summary{font-weight:500;color:var(--muted);font-size:.78rem;white-space:normal}
-.mlist .why[open] summary{color:var(--accent)}
 .sortbar{display:flex;gap:6px;flex-wrap:wrap;align-items:center;width:100%}
 .sortbar .k{margin-right:2px}
 .sortbar .chip::after{content:attr(data-arrow)}
@@ -158,27 +141,6 @@ details summary{cursor:pointer;color:var(--muted);font-size:.85rem}
 
   <section class="books" id="books" aria-label="Raamatud"></section>
 
-  <section aria-label="Liikujad">
-    <h2>Suurimad liikujad</h2>
-    <p class="small muted" id="whyStatus" style="margin:-4px 0 8px">Uudiste selgitusi täna veel pole.</p>
-    <div class="mtabs" role="group" aria-label="Liikujate vaade">
-      <button class="chip" type="button" data-m="mUp" aria-pressed="true">Tõusjad</button>
-      <button class="chip" type="button" data-m="mDn" aria-pressed="false">Langejad</button>
-      <button class="chip" type="button" data-m="mEur" aria-pressed="false">Mõju €</button>
-    </div>
-    <div class="mtabs mkt" id="mMkt" role="group" aria-label="Turg">
-      <button class="chip" type="button" data-k="ALL">Kõik turud</button>
-      <button class="chip" type="button" data-k="EU">Euroopa</button>
-      <button class="chip" type="button" data-k="US">USA / Kanada</button>
-      <button class="chip" type="button" data-k="ASIA">Aasia</button>
-    </div>
-    <div class="mcol">
-      <ul class="mlist" id="mUp"><li class="skel">ootan hindu</li></ul>
-      <ul class="mlist" id="mDn" hidden><li class="skel">ootan hindu</li></ul>
-      <ul class="mlist" id="mEur" hidden><li class="skel">ootan hindu</li></ul>
-    </div>
-  </section>
-
   <section aria-label="Kõik positsioonid">
     <h2>Kõik positsioonid</h2>
     <div class="tools">
@@ -188,7 +150,7 @@ details summary{cursor:pointer;color:var(--muted);font-size:.85rem}
     </div>
     <ul class="plist" id="tb"><li class="skel">Laen positsioone…</li></ul>
     <details style="margin-top:10px"><summary id="missSum">Hinnata positsioonid</summary><p class="small muted" id="missList"></p></details>
-    <p class="small muted">Kui börs on täna veel avamata või suletud (öösel, nädalavahetusel, pühal), näitab rida viimase kauplemispäeva muutust koos kuupäevaga, nt „R 28.11“. Tänasesse päevatulemusse need ei lähe; kui täna pole veel üheski raamatus kaubeldud, näitab kokkuvõte viimast kauplemispäeva. Kasum/kahjum on positsiooni praegune väärtus eurodes miinus soetusmaksumus PORTFELL failist (sisaldab valuutakursi muutust). Upside on 100 päeva konsensuse hinnasihini, arvutatud jooksva hinnaga. Võlakirjadel soetusmaksumust sünkroonifailis pole. Äpp kontrollib iga kord, kui selle avad või esiplaanile tood (ja iga 15 minuti järel), kas on uus versioon, ning laeb end siis ise uuesti. Eurodes muutus on valuutakursi muutuseta. Võlakirjade hinnad otsib Claude igal ööl pärast USA turu sulgemist veebist (kuupäev on hinna järel); päevatulemust neil ei näidata. Positsioonid uuenevad Google Drive'i PORTFELL sünkroonist iga tund. Üle ±5% liikujatele otsib Claude tööpäeviti iga 2 tunni järel kella 8-st 20-ni tänased uudised ja lisab selgituse rea alla. Viimase kontrolli aeg on „Suurimad liikujad“ all.</p>
+    <p class="small muted">Kui börs on täna veel avamata või suletud (öösel, nädalavahetusel, pühal), näitab rida viimase kauplemispäeva muutust koos kuupäevaga, nt „R 28.11“. Tänasesse päevatulemusse need ei lähe; kui täna pole veel üheski raamatus kaubeldud, näitab kokkuvõte viimast kauplemispäeva. Kasum/kahjum on positsiooni praegune väärtus eurodes miinus soetusmaksumus PORTFELL failist (sisaldab valuutakursi muutust). Upside on 100 päeva konsensuse hinnasihini, arvutatud jooksva hinnaga. Võlakirjadel soetusmaksumust sünkroonifailis pole. Äpp kontrollib iga kord, kui selle avad või esiplaanile tood (ja iga 15 minuti järel), kas on uus versioon, ning laeb end siis ise uuesti. Eurodes muutus on valuutakursi muutuseta. Võlakirjade hinnad otsib Claude igal ööl pärast USA turu sulgemist veebist (kuupäev on hinna järel); päevatulemust neil ei näidata. Positsioonid uuenevad Google Drive'i PORTFELL sünkroonist iga tund. Üle ±5% liikujatele otsib Claude tööpäeviti uudiseid ja selgitus („Miks …?“) avaneb positsiooni rea all.</p>
     <button class="linkbtn" id="keyReset" type="button">Vaheta FMP võtit</button>
   </section>
 </div>
@@ -211,8 +173,8 @@ const BOOKS=[["EU","Euroopa"],["US","USA / Kanada"],["ASIA","Aasia / Okeaania"],
 const $=id=>document.getElementById(id);
 
 let mcp=null, rows=[], quotes={}, fx={EUR:1}, fxAt=null, lastQuoteAt=null, syncTime=null, why={}, whyDate=null, whyAt=null, whyErr="", bondPx={};
-let watches=[], filt="ALL", sortK="pct", sortDir=-1, mMkt="ALL";
-try{const v=localStorage.getItem("pp_mmkt");if(v)mMkt=v;}catch(_){}
+let watches=[], filt="ALL", sortK="pct", sortDir=-1;
+try{localStorage.removeItem("pp_mmkt");}catch(_){}
 const errs={};
 
 function toFmp(sym){
@@ -349,35 +311,8 @@ function render(){
     return `<div class="book"><h3>${lab}</h3><span class="num bigb ${src.length?cls(d):"flat"}">${src.length?fmtSE(d):"—"}</span>${useL?`<span class="note">${lastSess(st)}</span>`:""}</div>`;
   }).join("");
 
-  const li=(o,val,c)=>{const w=whyFor(o);
-    const src=w?(w.sources||[]).map(s=>{const u=safeUrl(s.url);return u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(s.title||new URL(u).hostname)}</a>`:"";}).filter(Boolean).join(" · "):"";
-    const det=w?`<details class="why"><summary>${esc(w.short||"Selgitus")}</summary><p>${esc(w.text||"")}</p>${src?`<p class="src">${src}</p>`:""}</details>`
-      :(o.traded&&o.pct!=null&&Math.abs(o.pct)>=5?`<span class="whyshort">selgitus tuleb järgmisel uudiste kontrollil</span>`:"");
-    return `<li><span class="nm" style="white-space:normal">${esc(o.name)}<span class="tk">${esc(o.sym)}</span>${det}</span><span class="num ${c}">${val}</span></li>`;};
-  const MK=[["EU","Euroopa"],["US","USA / Kanada"],["ASIA","Aasia / Okeaania"]];
-  const lists=src=>({
-    mUp:[...src].filter(o=>o.dPct>0).sort((a,b)=>b.dPct-a.dPct),
-    mDn:[...src].filter(o=>o.dPct<0).sort((a,b)=>a.dPct-b.dPct),
-    mEur:[...src].filter(o=>o.dEur).sort((a,b)=>Math.abs(b.dEur)-Math.abs(a.dEur))});
-  const val={mUp:o=>li(o,fmtP(o.dPct),"up"),mDn:o=>li(o,fmtP(o.dPct),"down"),mEur:o=>li(o,fmtSE(o.dEur),cls(o.dEur))};
-  const empty={mUp:"tõusjaid pole",mDn:"langejaid pole",mEur:"kaubeldud aktsiaid pole"};
-  /* turu kaupa: tänased liikujad, kui seal täna kaubeldi, muidu viimase kauplemispäeva omad */
-  const mktSrc=k=>{const g=eq.filter(o=>o.book===k), t=g.filter(o=>o.traded); if(t.length) return {L:t,d:""}; const st=g.filter(o=>o.stale); return {L:st,d:lastSess(st)};};
-  for(const id of ["mUp","mDn","mEur"]){
-    let html="";
-    if(mMkt==="ALL"){
-      for(const [k,lab] of MK){const m=mktSrc(k), L=lists(m.L)[id].slice(0,5); if(L.length) html+=`<li class="grp">${lab}${m.d?" · viimane päev "+m.d:""}</li>`+L.map(val[id]).join("");}
-    } else {const m=mktSrc(mMkt), L=lists(m.L)[id].slice(0,10); html=(L.length&&m.d?`<li class="grp">viimane päev ${m.d}</li>`:"")+L.map(val[id]).join("");}
-    $(id).innerHTML=html||`<li class="skel">${empty[id]}</li>`;
-  }
-
   renderTable();
   const miss=eq.filter(o=>!o.priced);
-  const nWhy=Object.keys(why).length, isToday=whyDate===todayT();
-  $("whyStatus").textContent=isToday&&whyErr?("Uudiste kontroll ebaõnnestus: "+whyErr)
-    :isToday&&whyAt?`Uudised kontrollitud ${new Date(whyAt).toLocaleTimeString("et-EE",{hour:"2-digit",minute:"2-digit"})} · ${nWhy?nWhy+" selgitust":"üle ±5% liikujaid polnud"}`
-    :whyDate&&nWhy?`Täna pole uudiseid veel kontrollitud · näha on ${sessLabel(whyDate)} selgitused`
-    :"Uudiste selgitusi täna veel pole.";
   $("missSum").textContent=`Hinnata positsioonid (${miss.length})`;
   $("missList").textContent=miss.length?miss.map(o=>`${o.name} (${o.sym} → ${o.fmp||"tundmatu börs"})`).join("; "):"Kõik aktsiad said hinna.";
 }
@@ -472,11 +407,6 @@ $("tb").addEventListener("click",e=>{const b=e.target.closest("[data-s]");if(!b)
   try{localStorage.setItem("pp_sort",sortK+":"+sortDir);}catch(_){} renderTable();
   const nb=$("tb").querySelector(`[data-s="${k}"]`); if(nb) nb.focus({preventScroll:true});});
 try{const v=localStorage.getItem("pp_sort");if(v){const [k,d]=v.split(":");if(SORTK.includes(k)&&(d==="1"||d==="-1")){sortK=k;sortDir=+d;}}}catch(_){}
-document.querySelector(".mtabs").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b)return;
-  document.querySelectorAll(".mtabs [data-m]").forEach(x=>{x.setAttribute("aria-pressed",x===b);$(x.dataset.m).hidden=x!==b;});});
-function mktUI(){document.querySelectorAll("#mMkt [data-k]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===mMkt));}
-$("mMkt").addEventListener("click",e=>{const b=e.target.closest("[data-k]");if(!b)return;mMkt=b.dataset.k;try{localStorage.setItem("pp_mmkt",mMkt);}catch(_){}mktUI();render();});
-mktUI();
 $("q").addEventListener("input",renderTable);$("big5").addEventListener("change",renderTable);
 try{const f=localStorage.getItem("pp_filt");if(f)filt=f;}catch(_){}
 chips();
