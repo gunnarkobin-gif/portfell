@@ -1,7 +1,45 @@
 {
   "date": "2026-12-07",
-  "updated": "2026-12-07T09:06:50Z",
+  "updated": "2026-12-07T17:07:15Z",
   "items": [
+    {
+      "fmp": "MWH",
+      "sym": "mwh",
+      "name": "SOLV Energy Inc Class A",
+      "pct": -10.11,
+      "short": "Avalik aktsiaemissioon (10 mln aktsiat) ja erakorraline dividend",
+      "text": "SOLV teatas täna hommikul 10 mln A-klassi aktsia avalikust emissioonist, millest 4,76 mln müüb ettevõte ise ja 5,24 mln müüvad olemasolevad omanikud (American Securities). Samal päeval kuulutati välja ka 140 mln USD erakorraline dividend. Uute aktsiate pakkumine lahjendab ja suur müügipakkumine surub tavaliselt hinda, seega seos hinnalangusega on tõenäoline.",
+      "sources": [
+        {
+          "title": "SOLV Energy Announces Launch of Public Offering of Class A Common Stock",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416291/0/en/solv-energy-announces-launch-of-public-offering-of-class-a-common-stock.html"
+        },
+        {
+          "title": "SOLV Energy Announces Special Dividend",
+          "url": "https://www.globenewswire.com/news-release/2026/12/07/3416259/0/en/solv-energy-announces-special-dividend.html"
+        }
+      ],
+      "at": "2026-12-07T17:07:15Z"
+    },
+    {
+      "fmp": "FUTR.L",
+      "sym": "futr-lon",
+      "name": "Future plc",
+      "pct": 9.64,
+      "short": "Põrge pärast 3. detsembri ~9% langust (B2B müük, nõrk 2027 prognoos)",
+      "text": "Future tõusis täna ~8,4%, kuid täna avaldatud uudist ei leidnud. Kolmapäeval, 3. detsembril langes aktsia ~9% pärast aastatulemusi (käive -4%, korrigeeritud EBITDA -19%, 265 mln £ firmaväärtuse allahindlus) ja nõrka 2027 prognoosi; samal päeval teatati B2B-üksuse müügist Stagwellile 74 mln USD eest. Tänane tõus on tõenäoliselt osaline tagasipõrge sellele langusele (oletus).",
+      "sources": [
+        {
+          "title": "Future agrees $74 million B2B sale as weaker outlook weighs on shares – Finchannel",
+          "url": "https://finchannel.com/future-agrees-74-million-b2b-sale-as-weaker-outlook-weighs-on-shares/144051/american-business-trends/stock-prices/2026/12/"
+        },
+        {
+          "title": "Sale of Future B2B – Investegate (RNS, 3.12.2026)",
+          "url": "https://www.investegate.co.uk/announcement/rns/future--futr/sale-of-future-b2b/9906357"
+        }
+      ],
+      "at": "2026-12-07T09:06:50Z"
+    },
     {
       "fmp": "2145.HK",
       "sym": "2145-hk",
@@ -18,20 +56,26 @@
       "at": "2026-12-07T09:06:50Z"
     },
     {
-      "fmp": "FUTR.L",
-      "sym": "futr-lon",
-      "name": "Future plc",
-      "pct": 8.43,
-      "short": "Põrge pärast 3. detsembri ~9% langust (B2B müük, nõrk 2027 prognoos)",
-      "text": "Future tõusis täna ~8,4%, kuid täna avaldatud uudist ei leidnud. Kolmapäeval, 3. detsembril langes aktsia ~9% pärast aastatulemusi (käive -4%, korrigeeritud EBITDA -19%, 265 mln £ firmaväärtuse allahindlus) ja nõrka 2027 prognoosi; samal päeval teatati B2B-üksuse müügist Stagwellile 74 mln USD eest. Tänane tõus on tõenäoliselt osaline tagasipõrge sellele langusele (oletus).",
+      "fmp": "AMBA",
+      "sym": "amba",
+      "name": "Ambarella, Inc.",
+      "pct": -8.57,
+      "short": "Põhjust ei leitud; aktsia on aasta madalaimate tasemete lähedal",
+      "text": "Ambarella langes täna üle 8%, kuid tänaseid ettevõttespetsiifilisi uudiseid ma ei leidnud. Aktsia on tugevalt alla oma 50- ja 200-päeva keskmise (hind 32,43 vs aasta tipp 96,36), seega on tegu jätkuva langusega; põhjuse kohta pole allikat.",
+      "sources": [],
+      "at": "2026-12-07T17:07:15Z"
+    },
+    {
+      "fmp": "ENVIP.OL",
+      "sym": "envi-ams",
+      "name": "Envipco Holding N.V.",
+      "pct": -6.77,
+      "short": "Põhjust ei leitud; aktsia on aasta madalaimate tasemete lähedal",
+      "text": "Envipco langes täna Oslos ~5,6%, kuid täna avaldatud uudist ei leidnud. Viimane tulemusaruanne (Q3, 11. novembril) näitas käibe kasvu 18%, kuid brutomarginaal langes 33,1%-ni ja EBITDA jäi negatiivseks (-0,6 mln €). Aktsia on aasta madalaima (25,2) lähedal, nii et langus võib olla jätk varasemale müügisurvele (oletus).",
       "sources": [
         {
-          "title": "Future agrees $74 million B2B sale as weaker outlook weighs on shares – Finchannel",
-          "url": "https://finchannel.com/future-agrees-74-million-b2b-sale-as-weaker-outlook-weighs-on-shares/144051/american-business-trends/stock-prices/2026/12/"
-        },
-        {
-          "title": "Sale of Future B2B – Investegate (RNS, 3.12.2026)",
-          "url": "https://www.investegate.co.uk/announcement/rns/future--futr/sale-of-future-b2b/9906357"
+          "title": "Envipco Q3 26: rising sales growth and record customer awards – Inderes",
+          "url": "https://www.inderes.dk/en/releases/envipco-q3-26-rising-sales-growth-and-record-customer-awards"
         }
       ],
       "at": "2026-12-07T09:06:50Z"
@@ -52,19 +96,49 @@
       "at": "2026-12-07T09:06:50Z"
     },
     {
-      "fmp": "ENVIP.OL",
-      "sym": "envi-ams",
-      "name": "Envipco Holding N.V.",
-      "pct": -5.65,
-      "short": "Põhjust ei leitud; aktsia on aasta madalaimate tasemete lähedal",
-      "text": "Envipco langes täna Oslos ~5,6%, kuid täna avaldatud uudist ei leidnud. Viimane tulemusaruanne (Q3, 11. novembril) näitas käibe kasvu 18%, kuid brutomarginaal langes 33,1%-ni ja EBITDA jäi negatiivseks (-0,6 mln €). Aktsia on aasta madalaima (25,2) lähedal, nii et langus võib olla jätk varasemale müügisurvele (oletus).",
+      "fmp": "DATA.L",
+      "sym": "data-lon",
+      "name": "GlobalData Plc",
+      "pct": 5.6,
+      "short": "Tõus; Proactive'i pealkirja järgi avas asutaja ettevõtte tükeldamise võimaluse",
+      "text": "Aktsia tõusis Londonis ligi 6%. Proactive Investorsi pealkiri räägib 6% hüppest, kuna asutaja lubas ettevõtte tükeldamist, kuid lehte ei saanud avada ja kuupäeva kinnitada, seega seos tänase tõusuga on ebakindel. Aktsia on siiski aasta madalaimate tasemete lähedal (päeva madalaim 58,7 vs aasta madalaim 52,6).",
       "sources": [
         {
-          "title": "Envipco Q3 26: rising sales growth and record customer awards – Inderes",
-          "url": "https://www.inderes.dk/en/releases/envipco-q3-26-rising-sales-growth-and-record-customer-awards"
+          "title": "GlobalData shares jump 6% as founder opens door to break up",
+          "url": "https://www.proactiveinvestors.com/companies/news/1099954/globaldata-shares-jump-6-as-founder-opens-door-to-break-up-1099954.html"
         }
       ],
-      "at": "2026-12-07T09:06:50Z"
+      "at": "2026-12-07T17:07:15Z"
+    },
+    {
+      "fmp": "AMRC",
+      "sym": "amrc",
+      "name": "Ameresco, Inc. Class A",
+      "pct": -5.39,
+      "short": "Põhjust ei leitud; ainult tavalised projektiuudised",
+      "text": "Ameresco langes täna üle 5%. Täna avaldatud uudised (Klickitat Valley Health ja Kodiak Electric projektid) on rutiinsed ega seleta langust. Ettevõttespetsiifilist põhjust ei leitud, seega on tõenäoliselt tegu turu- või sektoriliikumisega, mida allikas ei kinnita.",
+      "sources": [
+        {
+          "title": "Ameresco and Kodiak Electric Association Advance Utility Modernization at U.S. Coast Guard Base Kodiak",
+          "url": "https://www.businesswire.com/news/home/20261207748254/en/Ameresco-and-Kodiak-Electric-Association-Advance-Utility-Modernization-at-U.S.-Coast-Guard-Base-Kodiak/"
+        }
+      ],
+      "at": "2026-12-07T17:07:15Z"
+    },
+    {
+      "fmp": "AAON",
+      "sym": "aaon",
+      "name": "AAON, Inc.",
+      "pct": 5.37,
+      "short": "Põrge pärast reedest ~10% langust",
+      "text": "AAON tõusis täna ligi 5,4%. Defense Worldi andmetel langes aktsia reedel päeva sees 10,4% (madalaim 77,41), seega on tänane tõus tõenäoliselt osaline tagasipõrge. Uut ettevõttespetsiifilist uudist tänaseks ei leidnud.",
+      "sources": [
+        {
+          "title": "AAON (NASDAQ:AAON) Stock Falls 10.4% – Here's Why",
+          "url": "https://www.defenseworld.net/2026/12/06/aaon-nasdaqaaon-stock-falls-104-heres-why.html"
+        }
+      ],
+      "at": "2026-12-07T17:07:15Z"
     },
     {
       "fmp": "1357.HK",
@@ -80,6 +154,26 @@
         }
       ],
       "at": "2026-12-07T09:06:50Z"
+    },
+    {
+      "fmp": "MTZ",
+      "sym": "mtz",
+      "name": "MasTec, Inc.",
+      "pct": -5.29,
+      "short": "Põhjust ei leitud",
+      "text": "MasTec langes täna üle 5%, kuid tänaseid ettevõttespetsiifilisi uudiseid ma ei leidnud. Aktsia on ligi 60% alla aasta tipust (171,49 vs 441,43), seega jätkub tõenäoliselt varasem nõrkus; konkreetse põhjuse kohta allikat pole.",
+      "sources": [],
+      "at": "2026-12-07T17:07:15Z"
+    },
+    {
+      "fmp": "GUBRA.CO",
+      "sym": "gubra-dk",
+      "name": "Gubra A/S",
+      "pct": -5.13,
+      "short": "Põhjust ei leitud; Kopenhaagen sulgus -5%",
+      "text": "Gubra langes täna Kopenhaagenis ligi 5% (296 DKK). Tänast ettevõttespetsiifilist uudist ei leidnud; võimalik seos rasvumisravimite sektori liikumisega, kuid seda tänane allikas ei kinnita.",
+      "sources": [],
+      "at": "2026-12-07T17:07:15Z"
     }
   ]
 }
