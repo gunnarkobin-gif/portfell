@@ -1,12 +1,12 @@
 {
   "date": "2026-12-07",
-  "updated": "2026-12-07T17:07:15Z",
+  "updated": "2026-12-07T20:06:55Z",
   "items": [
     {
       "fmp": "MWH",
       "sym": "mwh",
       "name": "SOLV Energy Inc Class A",
-      "pct": -10.11,
+      "pct": -11.54,
       "short": "Avalik aktsiaemissioon (10 mln aktsiat) ja erakorraline dividend",
       "text": "SOLV teatas täna hommikul 10 mln A-klassi aktsia avalikust emissioonist, millest 4,76 mln müüb ettevõte ise ja 5,24 mln müüvad olemasolevad omanikud (American Securities). Samal päeval kuulutati välja ka 140 mln USD erakorraline dividend. Uute aktsiate pakkumine lahjendab ja suur müügipakkumine surub tavaliselt hinda, seega seos hinnalangusega on tõenäoline.",
       "sources": [
@@ -19,6 +19,16 @@
           "url": "https://www.globenewswire.com/news-release/2026/12/07/3416259/0/en/solv-energy-announces-special-dividend.html"
         }
       ],
+      "at": "2026-12-07T17:07:15Z"
+    },
+    {
+      "fmp": "AMBA",
+      "sym": "amba",
+      "name": "Ambarella, Inc.",
+      "pct": -9.73,
+      "short": "Põhjust ei leitud; aktsia on aasta madalaimate tasemete lähedal",
+      "text": "Ambarella langes täna üle 8%, kuid tänaseid ettevõttespetsiifilisi uudiseid ma ei leidnud. Aktsia on tugevalt alla oma 50- ja 200-päeva keskmise (hind 32,43 vs aasta tipp 96,36), seega on tegu jätkuva langusega; põhjuse kohta pole allikat.",
+      "sources": [],
       "at": "2026-12-07T17:07:15Z"
     },
     {
@@ -56,13 +66,18 @@
       "at": "2026-12-07T09:06:50Z"
     },
     {
-      "fmp": "AMBA",
-      "sym": "amba",
-      "name": "Ambarella, Inc.",
-      "pct": -8.57,
-      "short": "Põhjust ei leitud; aktsia on aasta madalaimate tasemete lähedal",
-      "text": "Ambarella langes täna üle 8%, kuid tänaseid ettevõttespetsiifilisi uudiseid ma ei leidnud. Aktsia on tugevalt alla oma 50- ja 200-päeva keskmise (hind 32,43 vs aasta tipp 96,36), seega on tegu jätkuva langusega; põhjuse kohta pole allikat.",
-      "sources": [],
+      "fmp": "AMRC",
+      "sym": "amrc",
+      "name": "Ameresco, Inc. Class A",
+      "pct": -7.64,
+      "short": "Põhjust ei leitud; ainult tavalised projektiuudised",
+      "text": "Ameresco langes täna üle 5%. Täna avaldatud uudised (Klickitat Valley Health ja Kodiak Electric projektid) on rutiinsed ega seleta langust. Ettevõttespetsiifilist põhjust ei leitud, seega on tõenäoliselt tegu turu- või sektoriliikumisega, mida allikas ei kinnita.",
+      "sources": [
+        {
+          "title": "Ameresco and Kodiak Electric Association Advance Utility Modernization at U.S. Coast Guard Base Kodiak",
+          "url": "https://www.businesswire.com/news/home/20261207748254/en/Ameresco-and-Kodiak-Electric-Association-Advance-Utility-Modernization-at-U.S.-Coast-Guard-Base-Kodiak/"
+        }
+      ],
       "at": "2026-12-07T17:07:15Z"
     },
     {
@@ -81,6 +96,75 @@
       "at": "2026-12-07T09:06:50Z"
     },
     {
+      "fmp": "GNRC",
+      "sym": "gnrc",
+      "name": "Generac Holdings Inc.",
+      "pct": -6.45,
+      "short": "Põhjust ei leitud; samal päeval müüdi AI-taristu ja andmekeskuse nimesid",
+      "text": "Generaci kohta ei leidnud ma täna ühtegi ettevõttespetsiifilist uudist. Täna langes laiemalt AI-trend: Bloomberg Intelligence vähendas neocloud- ja andmekeskusearendajate 2027–2030 kapitalikulutuste prognoosi ligi 40% ning kiibid müüdi maha. Generac on andmekeskuste varutoite lugu, seega võib seos olla olemas, kuid allikad seda otse ei kinnita.",
+      "sources": [
+        {
+          "title": "Stock market today, Dec 7 (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+        }
+      ],
+      "at": "2026-12-07T20:06:55Z"
+    },
+    {
+      "fmp": "GFS",
+      "sym": "gfs",
+      "name": "GlobalFoundries Inc.",
+      "pct": -6.22,
+      "short": "Tehnoloogia- ja AI-kiipide laiaulatuslik müügilaine; firmaspetsiifilist uudist pole",
+      "text": "GlobalFoundries langes täna koos kogu kiibisektoriga: Nvidia, Micron, AMD ja Intel olid samuti suures languses ning turg kahtles AI-kasvu väljavaates (Nvidia 10-Q hilinemine, Bloombergi järgi ka juhtkonna ümber tekkinud kriis). GuruFocusi järgi ei seletanud GFS-i langust ükski ettevõttespetsiifiline uudis, seega seos sektorimüügiga on tõenäoline.",
+      "sources": [
+        {
+          "title": "GlobalFoundries (GFS) Stock Falls 9.4% Premarket: AI Chip Stocks Slide (GuruFocus)",
+          "url": "https://www.gurufocus.com/news/9242238/globalfoundries-gfs-stock-falls-94-premarket-ai-chip-stocks-slide"
+        },
+        {
+          "title": "Stock market today, Dec 7 (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+        }
+      ],
+      "at": "2026-12-07T20:06:55Z"
+    },
+    {
+      "fmp": "MTZ",
+      "sym": "mtz",
+      "name": "MasTec, Inc.",
+      "pct": -6.21,
+      "short": "Põhjust ei leitud",
+      "text": "MasTec langes täna üle 5%, kuid tänaseid ettevõttespetsiifilisi uudiseid ma ei leidnud. Aktsia on ligi 60% alla aasta tipust (171,49 vs 441,43), seega jätkub tõenäoliselt varasem nõrkus; konkreetse põhjuse kohta allikat pole.",
+      "sources": [],
+      "at": "2026-12-07T17:07:15Z"
+    },
+    {
+      "fmp": "APG",
+      "sym": "apg",
+      "name": "APi Group Corporation",
+      "pct": -6.11,
+      "short": "Põhjust ei leitud; taristu- ja ehitusnimed langesid täna laiemalt",
+      "text": "APi Groupi kohta ei leidnud ma täna langust selgitavat uudist (leitud ainult Zacksi üldine analüüsiartikkel). Samal päeval langesid ka teised ehitus- ja taristunimed (MasTec, Everus), seega võib tegu olla sektori- või AI-taristu teemaga, kuid seda ei kinnita ükski allikas.",
+      "sources": [
+        {
+          "title": "Stock market today, Dec 7 (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+        }
+      ],
+      "at": "2026-12-07T20:06:55Z"
+    },
+    {
+      "fmp": "BOOT",
+      "sym": "boot",
+      "name": "Boot Barn Holdings, Inc.",
+      "pct": -6.05,
+      "short": "Põhjust ei leitud",
+      "text": "Boot Barni kohta ei leidnud ma täna ühtegi uudist ega analüütikute sammu, mis -6% langust seletaks. Aktsia avanes langusega ja jäi päeva madalaimale tasemele lähedale. Põhjus on teadmata.",
+      "sources": [],
+      "at": "2026-12-07T20:06:55Z"
+    },
+    {
       "fmp": "0780.HK",
       "sym": "780-hk",
       "name": "Tongcheng Travel Holdings Limited",
@@ -94,6 +178,16 @@
         }
       ],
       "at": "2026-12-07T09:06:50Z"
+    },
+    {
+      "fmp": "NBIX",
+      "sym": "nbix",
+      "name": "Neurocrine Biosciences, Inc.",
+      "pct": -5.73,
+      "short": "Põhjust ei leitud",
+      "text": "Neurocrine'i kohta ei leidnud ma täna uudist, mis -5,7% langust seletaks; FMP uudisvoos oli vaid institutsionaalse omaniku positsiooni vähendamise artikkel. Aktsia avanes tasemel, kust ta päeva jooksul ainult langes. Põhjus on teadmata.",
+      "sources": [],
+      "at": "2026-12-07T20:06:55Z"
     },
     {
       "fmp": "DATA.L",
@@ -111,19 +205,34 @@
       "at": "2026-12-07T17:07:15Z"
     },
     {
-      "fmp": "AMRC",
-      "sym": "amrc",
-      "name": "Ameresco, Inc. Class A",
-      "pct": -5.39,
-      "short": "Põhjust ei leitud; ainult tavalised projektiuudised",
-      "text": "Ameresco langes täna üle 5%. Täna avaldatud uudised (Klickitat Valley Health ja Kodiak Electric projektid) on rutiinsed ega seleta langust. Ettevõttespetsiifilist põhjust ei leitud, seega on tõenäoliselt tegu turu- või sektoriliikumisega, mida allikas ei kinnita.",
+      "fmp": "ECG",
+      "sym": "ecg",
+      "name": "Everus Construction Group, Inc.",
+      "pct": -5.51,
+      "short": "Põhjust ei leitud; taristu- ja andmekeskuse nimed langesid täna",
+      "text": "Everusi kohta ei leidnud ma täna uudist, mis langust seletaks (leitud vaid institutsionaalse omaniku positsiooni vähendamise teade, mis hinda ei seleta). Langesid ka teised elektri- ja taristuehituse nimed ning AI-taristu teema oli täna turul surve all, kuid otsest seost ei saa kinnitada.",
       "sources": [
         {
-          "title": "Ameresco and Kodiak Electric Association Advance Utility Modernization at U.S. Coast Guard Base Kodiak",
-          "url": "https://www.businesswire.com/news/home/20261207748254/en/Ameresco-and-Kodiak-Electric-Association-Advance-Utility-Modernization-at-U.S.-Coast-Guard-Base-Kodiak/"
+          "title": "Stock market today, Dec 7 (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
         }
       ],
-      "at": "2026-12-07T17:07:15Z"
+      "at": "2026-12-07T20:06:55Z"
+    },
+    {
+      "fmp": "IPGP",
+      "sym": "ipgp",
+      "name": "IPG Photonics Corporation",
+      "pct": -5.44,
+      "short": "Põhjust ei leitud; tõenäoliselt tehnoloogiasektori nõrkus",
+      "text": "IPG Photonicsi kohta ei leidnud ma täna ettevõttespetsiifilist uudist. Täna müüdi laialdaselt tehnoloogiat ja AI-seotud nimesid (Nasdaq ca -1,7%), mis võis aktsiale survet avaldada, kuid otsest seost allikad ei kinnita.",
+      "sources": [
+        {
+          "title": "Stock market today, Dec 7 (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+        }
+      ],
+      "at": "2026-12-07T20:06:55Z"
     },
     {
       "fmp": "AAON",
@@ -156,16 +265,6 @@
       "at": "2026-12-07T09:06:50Z"
     },
     {
-      "fmp": "MTZ",
-      "sym": "mtz",
-      "name": "MasTec, Inc.",
-      "pct": -5.29,
-      "short": "Põhjust ei leitud",
-      "text": "MasTec langes täna üle 5%, kuid tänaseid ettevõttespetsiifilisi uudiseid ma ei leidnud. Aktsia on ligi 60% alla aasta tipust (171,49 vs 441,43), seega jätkub tõenäoliselt varasem nõrkus; konkreetse põhjuse kohta allikat pole.",
-      "sources": [],
-      "at": "2026-12-07T17:07:15Z"
-    },
-    {
       "fmp": "GUBRA.CO",
       "sym": "gubra-dk",
       "name": "Gubra A/S",
@@ -174,6 +273,21 @@
       "text": "Gubra langes täna Kopenhaagenis ligi 5% (296 DKK). Tänast ettevõttespetsiifilist uudist ei leidnud; võimalik seos rasvumisravimite sektori liikumisega, kuid seda tänane allikas ei kinnita.",
       "sources": [],
       "at": "2026-12-07T17:07:15Z"
+    },
+    {
+      "fmp": "IDCC",
+      "sym": "idcc",
+      "name": "InterDigital, Inc.",
+      "pct": -5.08,
+      "short": "Põhjust ei leitud",
+      "text": "InterDigitali kohta ei leidnud ma täna uudist, mis -5,1% langust seletaks. Laiem turg ja tehnoloogia olid täna languses, kuid seos on spekulatiivne. Põhjus on teadmata.",
+      "sources": [
+        {
+          "title": "Stock market today, Dec 7 (Yahoo Finance)",
+          "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html"
+        }
+      ],
+      "at": "2026-12-07T20:06:55Z"
     }
   ]
 }
