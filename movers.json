@@ -1,243 +1,85 @@
 {
-  "date": "2026-12-04",
-  "updated": "2026-12-04T20:12:09Z",
+  "date": "2026-12-07",
+  "updated": "2026-12-07T09:06:50Z",
   "items": [
     {
-      "fmp": "AVGO",
-      "sym": "avgo",
-      "name": "Broadcom Inc.",
-      "pct": -8.47,
-      "short": "AI-aktsiate mahamüük: OpenAI tulukasv jäi eesmärgist maha",
-      "text": "Broadcom langes täna umbes 8,5%, kuna AI-ga seotud aktsiad olid laiemalt müügisurve all. Wall Street Journali teatel oli OpenAI novembri lõpuks aastastatud tulu ligikaudu 50 mld USD ehk oma neljanda kvartali eesmärgist ligi 20% madalam; Broadcom müüb OpenAI-le otse. Langus algas juba eelturul (-4,4%). Seos on tõenäoline, kuna sama põhjus tõmbas alla ka Oracle'i, AMD, Nvidia ja Micronit. Broadcomi kvartalitulemused on ootel 9. detsembril.",
+      "fmp": "2145.HK",
+      "sym": "2145-hk",
+      "name": "Shanghai Chicmax Cosmetics Co., Ltd. Class H",
+      "pct": 8.93,
+      "short": "Põhjust ei leitud; tõus pärast aktsia ~75% langust tipust",
+      "text": "Chicmax tõusis täna Hongkongis ligi 9%, kuid täna avaldatud allikatest ei leidnud ma ettevõttespetsiifilist uudist. Aktsia on aasta madalaimate tasemete lähedal (päeva madalaim 19,45, aasta madalaim sama), seega on tõenäoliselt tegu tehnilise põrkega pärast pikka langust; see on oletus, mitte allikaga kinnitatud põhjus.",
       "sources": [
         {
-          "title": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today – Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/"
+          "title": "Chicmax (02145) – ettevõtte kursiandmed, etnet",
+          "url": "https://seg.etnet.com.hk/www/eng/stocks/realtime/quote_ca_sdi.php?code=2145"
+        }
+      ],
+      "at": "2026-12-07T09:06:50Z"
+    },
+    {
+      "fmp": "FUTR.L",
+      "sym": "futr-lon",
+      "name": "Future plc",
+      "pct": 8.43,
+      "short": "Põrge pärast 3. detsembri ~9% langust (B2B müük, nõrk 2027 prognoos)",
+      "text": "Future tõusis täna ~8,4%, kuid täna avaldatud uudist ei leidnud. Kolmapäeval, 3. detsembril langes aktsia ~9% pärast aastatulemusi (käive -4%, korrigeeritud EBITDA -19%, 265 mln £ firmaväärtuse allahindlus) ja nõrka 2027 prognoosi; samal päeval teatati B2B-üksuse müügist Stagwellile 74 mln USD eest. Tänane tõus on tõenäoliselt osaline tagasipõrge sellele langusele (oletus).",
+      "sources": [
+        {
+          "title": "Future agrees $74 million B2B sale as weaker outlook weighs on shares – Finchannel",
+          "url": "https://finchannel.com/future-agrees-74-million-b2b-sale-as-weaker-outlook-weighs-on-shares/144051/american-business-trends/stock-prices/2026/12/"
         },
         {
-          "title": "Why Broadcom shares are down over 4% in premarket on Friday? – Invezz",
-          "url": "https://invezz.com/news/2026/12/04/why-broadcom-shares-are-down-over-4-in-premarket-on-friday/"
+          "title": "Sale of Future B2B – Investegate (RNS, 3.12.2026)",
+          "url": "https://www.investegate.co.uk/announcement/rns/future--futr/sale-of-future-b2b/9906357"
         }
       ],
-      "at": "2026-12-04T17:07:30Z"
+      "at": "2026-12-07T09:06:50Z"
     },
     {
-      "fmp": "AAON",
-      "sym": "aaon",
-      "name": "AAON, Inc.",
-      "pct": -7.81,
-      "short": "Täna kinnitatud põhjust ei leitud; AI/andmekeskuste sektor nõrk",
-      "text": "Tänase kuupäevaga AAON-i kohta uudist ei leitud. Samal päeval müüdi laiemalt AI-taristuga seotud aktsiaid (OpenAI tulukasvu mure), ja AAON-i müüki mõjutavad andmekeskuste investeeringud, kuid allikas seost otse ei kinnita. Seos on vaid võimalik sektorisentimendi mõju.",
+      "fmp": "0780.HK",
+      "sym": "780-hk",
+      "name": "Tongcheng Travel Holdings Limited",
+      "pct": 5.86,
+      "short": "Põhjust ei leitud; tõus aasta madalaimalt tasemelt",
+      "text": "Tongcheng tõusis täna ~5,9%, kuid täna avaldatud ettevõttespetsiifilist uudist ei leidnud. Aktsia avanes päeva madalaimal tasemel (7,805, mis on ka aasta madalaim) ja tõusis sealt, mis viitab tagasipõrkele pärast pikka langust; see on oletus, mitte allikaga kinnitatud põhjus.",
       "sources": [
         {
-          "title": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today – Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/"
+          "title": "Tongcheng Travel Holdings – kursiandmed, MarketScreener",
+          "url": "https://www.marketscreener.com/quote/stock/TONGCHENG-TRAVEL-HOLDINGS-53979488/"
         }
       ],
-      "at": "2026-12-04T17:07:30Z"
+      "at": "2026-12-07T09:06:50Z"
     },
     {
-      "fmp": "GFS",
-      "sym": "gfs",
-      "name": "GlobalFoundries Inc.",
-      "pct": -6.98,
-      "short": "Ettevõtte uudist ei leitud; kiibisektori/AI-aktsiate müük võimalik taust",
-      "text": "GlobalFoundries langes täna ligikaudu 7%. Tänase kuupäevaga ettevõttespetsiifilist põhjust ei leitud (3. detsembril teatas ettevõte vaid uutest BCD-tehnoloogiatest, mis ei selgita langust). Samal päeval müüdi laiemalt AI- ja kiibiaktsiaid (Nvidia, AMD, Micron, Broadcom), seega võib tegu olla sektorimõjuga, kuid otsest seost allikas ei kinnita.",
+      "fmp": "ENVIP.OL",
+      "sym": "envi-ams",
+      "name": "Envipco Holding N.V.",
+      "pct": -5.65,
+      "short": "Põhjust ei leitud; aktsia on aasta madalaimate tasemete lähedal",
+      "text": "Envipco langes täna Oslos ~5,6%, kuid täna avaldatud uudist ei leidnud. Viimane tulemusaruanne (Q3, 11. novembril) näitas käibe kasvu 18%, kuid brutomarginaal langes 33,1%-ni ja EBITDA jäi negatiivseks (-0,6 mln €). Aktsia on aasta madalaima (25,2) lähedal, nii et langus võib olla jätk varasemale müügisurvele (oletus).",
       "sources": [
         {
-          "title": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today – Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/"
-        },
-        {
-          "title": "GlobalFoundries expands industry-leading BCD portfolio – GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/03/3414712/0/en/globalfoundries-expands-industry-leading-bcd-portfolio-with-new-high-density-high-efficiency-platforms-for-intelligent-power-and-mixed-signal-systems.html"
+          "title": "Envipco Q3 26: rising sales growth and record customer awards – Inderes",
+          "url": "https://www.inderes.dk/en/releases/envipco-q3-26-rising-sales-growth-and-record-customer-awards"
         }
       ],
-      "at": "2026-12-04T20:12:09Z"
-    },
-    {
-      "fmp": "NYXH",
-      "sym": "nyxh-be",
-      "name": "Nyxoah SA",
-      "pct": -6.98,
-      "short": "Täna kinnitatud põhjust ei leitud",
-      "text": "Nyxoah langes täna ligikaudu 7%. Tänase kuupäevaga ettevõttespetsiifilist uudist ega analüütiku sammu ei leitud ning sektori- või turuseost ei toeta ükski allikas. Aktsia kaubeldakse alla 1 USD ja on aasta madalate lähedal. Põhjus on teadmata.",
-      "sources": [],
-      "at": "2026-12-04T20:12:09Z"
-    },
-    {
-      "fmp": "MTZ",
-      "sym": "mtz",
-      "name": "MasTec, Inc.",
-      "pct": -6.72,
-      "short": "Täna kinnitatud põhjust ei leitud; AI-taristu müük võimalik taust",
-      "text": "MasTec langes täna ligikaudu 6,7%. Tänast ettevõttespetsiifilist uudist ei leitud. Samal päeval müüdi laiemalt AI-ga seotud aktsiaid (OpenAI tulukasvu mure), ja MasTeci projektid on osaliselt seotud andmekeskuste ja energiataristuga, kuid allikas seost otse ei kinnita. Seos on vaid võimalik sektorisentimendi mõju.",
-      "sources": [
-        {
-          "title": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today – Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/"
-        }
-      ],
-      "at": "2026-12-04T20:12:09Z"
-    },
-    {
-      "fmp": "RDC.DE",
-      "sym": "rdc-etr",
-      "name": "Redcare Pharmacy N.V.",
-      "pct": 6.68,
-      "short": "Ettevõtte uudist ei leitud; tõus vastu eelmisi languspäevi",
-      "text": "Tänase kuupäevaga ettevõttespetsiifilist uudist ega analüütiku sammu ei leitud. Aktsia on 50 päeva keskmisest allpool, seega võib tegu olla tehnilise tagasipõrkega, kuid seda allikad ei kinnita. Põhjus on teadmata.",
-      "sources": [],
-      "at": "2026-12-04T17:07:30Z"
-    },
-    {
-      "fmp": "AMBA",
-      "sym": "amba",
-      "name": "Ambarella, Inc.",
-      "pct": -6.6,
-      "short": "Ettevõtte uudist ei leitud; kiibisektori/AI-aktsiate müük võimalik taust",
-      "text": "Ambarella langes täna ligikaudu 6,6%. Tänase kuupäevaga ettevõttespetsiifilist põhjust ei leitud (otsingutulemustes olnud tulemuste- ja allahindlusuudised pärinevad varasemast ajast). Samal päeval olid kiibi- ja AI-aktsiad laiemalt surve all, seega võib tegu olla sektorimõjuga, kuid seost allikas otse ei kinnita.",
-      "sources": [
-        {
-          "title": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today – Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/"
-        }
-      ],
-      "at": "2026-12-04T20:12:09Z"
-    },
-    {
-      "fmp": "ECG",
-      "sym": "ecg",
-      "name": "Everus Construction Group, Inc.",
-      "pct": -6.31,
-      "short": "Täna kinnitatud põhjust ei leitud; AI-taristu müük võimalik taust",
-      "text": "Everuse kohta tänast ettevõttespetsiifilist uudist ei leitud; eile avaldati vaid analüütikute hinnasihtide ja hinnangute ülevaateid. Aktsia on tundlik andmekeskuste/AI-taristu teemale ning täna oli see sektor surve all, kuid allikas seost otse ei kinnita.",
-      "sources": [
-        {
-          "title": "Wall Street Analysts Predict a 57.14% Upside in Everus Construction Group – Zacks",
-          "url": "https://www.zacks.com/stock/news/3039393/wall-street-analysts-predict-a-57-14-upside-in-everus-construction-group-inc-ecg-here-s-what-you-should-know"
-        }
-      ],
-      "at": "2026-12-04T17:07:30Z"
-    },
-    {
-      "fmp": "IDCC",
-      "sym": "idcc",
-      "name": "InterDigital, Inc.",
-      "pct": 6.11,
-      "short": "Tagasiostuprogramm tõsteti 300 mln USD-ni, dividend kinnitati",
-      "text": "InterDigital teatas eile õhtul (3. detsember), et tõstab aktsiate tagasiostuprogrammi 300 miljoni USD-ni (kasv ca 240 mln USD) ja kuulutas välja regulaarse kvartaalse dividendi. Ajaliselt sobib teade tänase tõusuga, seos on tõenäoline, kuid kinnitust turuanalüüsist ei leitud.",
-      "sources": [
-        {
-          "title": "InterDigital Increases Share Repurchase Authorization to $300 Million – GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/03/3415256/24691/en/interdigital-increases-share-repurchase-authorization-to-300-million-and-declares-regular-quarterly-cash-dividend.html"
-        }
-      ],
-      "at": "2026-12-04T17:07:30Z"
-    },
-    {
-      "fmp": "IPGP",
-      "sym": "ipgp",
-      "name": "IPG Photonics Corporation",
-      "pct": -5.92,
-      "short": "Ettevõtte uudist ei leitud; eelneva nädala tõusu tagasipööre, AI-aktsiad nõrgad",
-      "text": "IPG Photonics langes täna ligikaudu 5,9%, pärast eilset 3,4% tõusu 72,59 USD-ni ja ligi 20% nädalatõusu (GuruFocus). Tänast ettevõttespetsiifilist uudist ei leitud, seega võib tegu olla kasumivõtuga, mida allikad otse ei kinnita. Samal päeval müüdi laiemalt AI- ja kiibiaktsiaid, mis võis mõju avaldada.",
-      "sources": [
-        {
-          "title": "IPG Photonics Corp (IPGP) Stock Up 3.4% and Still Undervalued – GuruFocus",
-          "url": "https://www.gurufocus.com/news/9239154/ipg-photonics-corp-ipgp-stock-up-34-and-still-undervalued-gf-score-76100"
-        },
-        {
-          "title": "Why Nvidia, Oracle, Micron, Intel, AMD, and Broadcom All Getting Clobbered Today – Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-oracle-micron-intel-amd-and-broadcom-all-getting-clobbered-today-and-what-it-means-for-investors/"
-        }
-      ],
-      "at": "2026-12-04T20:12:09Z"
-    },
-    {
-      "fmp": "CRW.L",
-      "sym": "crw-lon",
-      "name": "Craneware plc",
-      "pct": 5.73,
-      "short": "Ettevõtte uudist ei leitud; tõus aasta madalatelt tasemetelt",
-      "text": "Tänase kuupäevaga Craneware kohta uudist ei leitud (viimased teated on FY26 tulemused ja kauplemisuuendus). Aktsia on aasta tipust ligi 45% madalamal, seega võib tegu olla tagasipõrkega, kuid seda allikad ei kinnita. Põhjus on teadmata.",
-      "sources": [
-        {
-          "title": "Craneware FY26 final results – London Stock Exchange",
-          "url": "https://www.londonstockexchange.com/news-article/CRW/fy26-final-results/17795314"
-        }
-      ],
-      "at": "2026-12-04T17:07:30Z"
+      "at": "2026-12-07T09:06:50Z"
     },
     {
       "fmp": "1357.HK",
       "sym": "1357-hk",
       "name": "Meitu, Inc",
-      "pct": -5.61,
-      "short": "Ettevõtte uudist ei leitud; Hongkongi turg langes, AI-riistvara nõrk",
-      "text": "Ettevõttespetsiifilist uudist tänaseks ei leitud. Hongkongi turg sulgus täna languses ning AI-riistvara ja tehnoloogiasektor olid nõrgad (teadete järgi mureks OpenAI tulukasvu mahajäämus sihtidest). Meitu mainimist selles ülevaates polnud, seega seos on vaid võimalik sektori- ja turusentimendi mõju. Aktsia on aasta madalaimal tasemel.",
+      "pct": 5.32,
+      "short": "Põhjust ei leitud; tõus aasta madalaimalt tasemelt",
+      "text": "Meitu tõusis täna ~5,3%, kuid täna avaldatud ettevõttespetsiifilist uudist ei leidnud. Aktsia avanes päeva madalaimal (3,195 → 3,17 aasta madalaim) ja tõusis sealt; tõenäoliselt tehniline tagasipõrge pärast pikka langust, aga see on oletus ilma allikata.",
       "sources": [
         {
-          "title": "HK Stocks Closing Review (Dec 4) – Longbridge",
-          "url": "https://longbridge.com/en/news/307724616"
+          "title": "Meitu Inc – kursiandmed, MarketScreener",
+          "url": "https://www.marketscreener.com/quote/stock/MEITU-INC-34353136/"
         }
       ],
-      "at": "2026-12-04T09:06:55Z"
-    },
-    {
-      "fmp": "0189.HK",
-      "sym": "189-hk",
-      "name": "Dongyue Group Limited",
-      "pct": -5.5,
-      "short": "Ettevõtte uudist ei leitud; laiem turu langus Hongkongis",
-      "text": "Ettevõttespetsiifilist uudist tänaseks ei leitud. Hongkongi indeksid olid täna languses, nõrgad olid ka mitmed tsüklilised ja metallisektorid (värvilised metallid, vask). Dongyue kohta konkreetset põhjust allikad ei toonud, seega on seos turu- ja sektorisentimendiga vaid oletatav. Aktsia on 52 nädala madalaimal tasemel.",
-      "sources": [
-        {
-          "title": "HK Stocks Closing Review (Dec 4) – Longbridge",
-          "url": "https://longbridge.com/en/news/307724616"
-        }
-      ],
-      "at": "2026-12-04T09:06:55Z"
-    },
-    {
-      "fmp": "ALGT",
-      "sym": "algt",
-      "name": "Allegiant Travel Company",
-      "pct": -5.18,
-      "short": "Täna kinnitatud põhjust ei leitud",
-      "text": "Allegiant Travel langes täna ligikaudu 5,2%. Tänase kuupäevaga ettevõttespetsiifilist uudist, analüütiku sammu ega kinnitatud sektoripõhjust ei leitud. Põhjus on teadmata.",
-      "sources": [],
-      "at": "2026-12-04T20:12:09Z"
-    },
-    {
-      "fmp": "2788.HK",
-      "sym": "2788-hk",
-      "name": "Chuangxin Industries Holdings Limited",
-      "pct": -5.15,
-      "short": "Ettevõtte uudist ei leitud; turg ja metallisektor langesid",
-      "text": "Ettevõttespetsiifilist uudist tänaseks ei leitud. Hongkongi turg ja metallide/kaevanduste aktsiad langesid täna. Chuangxini kohta konkreetseid teateid ei leitud, seega ei saa põhjust kinnitada; seos laiema turulangusega on vaid võimalik.",
-      "sources": [
-        {
-          "title": "HK Stocks Closing Review (Dec 4) – Longbridge",
-          "url": "https://longbridge.com/en/news/307724616"
-        }
-      ],
-      "at": "2026-12-04T09:06:55Z"
-    },
-    {
-      "fmp": "DIE.BR",
-      "sym": "die-be",
-      "name": "D'Ieteren Group SA/NV",
-      "pct": -5.15,
-      "short": "Täna ei leitud kinnitatud põhjust; Belroni börsileminek on püsiv teema",
-      "text": "Ettevõttespetsiifilist uudist tänaseks ei leitud. D'Ieterenit mõjutab pidevalt tütarettevõtte Belroni plaanitav börsileminek ja autoturu nõrkus, kuid tänase languse kohta ei leitud ühtegi seda toetavat allikat. Põhjus jääb kinnitamata.",
-      "sources": [
-        {
-          "title": "Belron IPO plans – newmobility.news",
-          "url": "https://newmobility.news/en/2026/01/19/belron-ipo-plans-put-dieterens-crown-jewel-back-in-the-spotlight/"
-        }
-      ],
-      "at": "2026-12-04T09:06:55Z"
+      "at": "2026-12-07T09:06:50Z"
     }
   ]
 }
