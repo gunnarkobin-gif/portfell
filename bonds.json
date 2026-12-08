@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T00:21:59Z",
+  "updated": "2026-12-08T00:16:50Z",
   "items": [
     {
       "isin": "USU45709AB58",
@@ -9,7 +9,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-05: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/Börse Frankfurt lehed ei näita hinda"
+      "note": "uut hinda ei leitud 2026-12-08: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/bondblox/deutsche-boerse lehed ei näita hinda"
     },
     {
       "isin": "USU6203KAE48",
@@ -19,7 +19,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-05: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/Börse Frankfurt lehed ei näita hinda"
+      "note": "uut hinda ei leitud 2026-12-08: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/bondblox/deutsche-boerse lehed ei näita hinda"
     },
     {
       "isin": "USU37027AB27",
@@ -29,7 +29,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-05: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/Börse Frankfurt lehed ei näita hinda"
+      "note": "uut hinda ei leitud 2026-12-08: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/bondblox/deutsche-boerse lehed ei näita hinda"
     },
     {
       "isin": "USU98401AE97",
@@ -39,7 +39,7 @@
       "prevPrice": 10.0,
       "source": "finanzen.net (Frankfurt FSE 10,00; hõre turg)",
       "url": "https://www.finanzen.net/anleihen/a3lv8v-xerox-holdings-anleihe",
-      "note": "finanzen.net FSE 10,00 (04.12.2026); teistel börsidel kõrgemad noteeringud (Baader 47,01, ZKB 42,75, gettex 18,11, München 15,00); FactSet/IBKR pole saadaval"
+      "note": "uut hinda ei leitud 2026-12-08: finanzen.net Frankfurt 10,00 (pealehe noteeringu aeg 05.11.2025, seega vana), teised börsid 15-47; deutsche-boerse/bondblox/TradingView ilma hinnata; FactSet/IBKR pole saadaval; Bigdata.com krediit otsas"
     },
     {
       "isin": "USP46214AJ49",
@@ -49,7 +49,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-05: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/Börse Frankfurt lehed ei näita hinda"
+      "note": "uut hinda ei leitud 2026-12-08: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/bondblox/deutsche-boerse lehed ei näita hinda"
     }
   ]
 }
