@@ -1,14 +1,14 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T17:06:48Z",
+  "updated": "2026-12-08T20:06:16Z",
   "items": [
     {
       "fmp": "GRGD.TO",
       "sym": "grgd-ca",
       "name": "Groupe Dynamite Inc.",
-      "pct": 10.39,
+      "pct": 13.5,
       "short": "Tugev 3. kvartal, prognoos tõsteti, erakorraline dividend $2,05",
-      "text": "Groupe Dynamite avaldas täna 3. kvartali tulemused: müügitulu kasvas $462,5 mln-ni (aasta tagasi $363,0 mln), puhaskasum $118,2 mln (eelmisel aastal $81,5 mln) ja võrreldavate poodide müük kasvas 11,3%. Ettevõte tõstis aasta müügikasvu prognoosi 28–29%-le (varem 25–27%) ja kuulutas välja erakorralise dividendi $2,05 aktsia kohta (kuupäev 18. dets). Seos hinnatõusuga on väga tõenäoline, sest tulemused ja prognoos ilmusid samal päeval.",
+      "text": "Groupe Dynamite avaldas täna 3. kvartali tulemused: müügitulu kasvas $462,5 mln-ni (aasta tagasi $363,0 mln), puhaskasum $118,2 mln (eelmisel aastal $81,5 mln) ja võrreldavate poodide müük kasvas 11,3%. Ettevõte tõstis aasta müügikasvu prognoosi 28–29%-le (varem 25–27%) ja kuulutas välja erakorralise dividendi $2,05 aktsia kohta (kuupäev 18. dets). Tõus laienes päeva jooksul ~13,5%-ni. Seos hinnatõusuga on väga tõenäoline, sest tulemused ja prognoos ilmusid samal päeval.",
       "sources": [
         {
           "title": "BNN Bloomberg: Groupe Dynamite reports Q3 profit up, plans special dividend",
@@ -25,7 +25,7 @@
       "fmp": "NYXH",
       "sym": "nyxh-be",
       "name": "Nyxoah SA",
-      "pct": 8.63,
+      "pct": 11.1,
       "short": "Konkreetset põhjust ei leitud; aktsia alla $1 (Nasdaqi teade 4. dets)",
       "text": "Täna avaldatud ettevõttepõhist uudist, mis seletaks tõusu, ei leidnud. Taustaks: 4. detsembril teatas Nyxoah, et sai Nasdaqilt märke minimaalse pakkumishinna ($1,00) mittetäitmise kohta, aktsia hind on nüüd ~$0,81. Tõus võib olla tehniline põrge pärast langust, kuid see on oletus, mida allikad ei kinnita.",
       "sources": [
@@ -40,7 +40,7 @@
       "fmp": "CSCO",
       "sym": "csco",
       "name": "Cisco Systems, Inc.",
-      "pct": 7.41,
+      "pct": 6.19,
       "short": "Jätkub tugev tõus; täna uut ettevõttespetsiifilist uudist ei leitud",
       "text": "Täna avaldatud Cisco-spetsiifilist uudist (tulemused, prognoos, ülevõtmine) ei leidnud; päevauudised olid vaid partnerauhind ja intervjuud. Aktsia on tõusnud tugevalt viimastel nädalatel pärast 3. detsembri analüütikute reitingutõuse (nt HSBC Buy, sihthind $133) ja tulemuste ületamist ning tõstetud prognoosi, ning MarketBeati andmetel on AI-teemaliste aktsiate tase hiljuti taastunud. Tänase hüppe täpne põhjus on kinnitamata.",
       "sources": [
