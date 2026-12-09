@@ -1,12 +1,12 @@
 {
   "date": "2026-12-09",
-  "updated": "2026-12-09T17:07:18Z",
+  "updated": "2026-12-09T20:06:55Z",
   "items": [
     {
       "fmp": "AVAV",
       "sym": "avav",
       "name": "AeroVironment, Inc.",
-      "pct": 31.02,
+      "pct": 35.69,
       "short": "Teine kvartal ületas ootusi, rekordiline tellimuste portfell ja tõstetud väljavaade",
       "text": "AeroVironmenti FY2027 II kvartali käive kasvas 16% rekordilise $549,5 mln-ni (ootus $510 mln) ja korrigeeritud EPS oli $0,89 (ootus $0,42). Tellimuste portfell jõudis rekordini ja ettevõte tõstis väljavaadet. Seos hinnaliikumisega on väga kindel.",
       "sources": [
@@ -25,7 +25,7 @@
       "fmp": "CHWY",
       "sym": "chwy",
       "name": "Chewy, Inc. Class A",
-      "pct": 29.24,
+      "pct": 25.23,
       "short": "III kvartal ületas ootusi ja aastane müügiprognoos tõsteti",
       "text": "Chewy teatas III kvartali tulemused, kus käive ja korrigeeritud kasumlikkus ületasid ettevõtte enda juhiseid ning kliendibaas ja marginaalid paranesid. Juhtkond tõstis kogu aasta müügiprognoosi. Seos hinnaliikumisega on väga kindel.",
       "sources": [
@@ -44,7 +44,7 @@
       "fmp": "MAMA",
       "sym": "mama",
       "name": "Mama's Creations, Inc.",
-      "pct": -28.15,
+      "pct": -27.1,
       "short": "III kvartal jäi ootustest alla: tehase tööjõukulud suruvad brutomarginaali",
       "text": "Mama's Creations teatas III kvartali käibe kasvu 14% $53,9 mln-ni, kuid kvartal lõppes kahjumiga ($0,03 aktsia kohta vs ootus +$0,06) ajutiste tööjõu ebaefektiivsuste tõttu East Rutherfordi tehases. Juhtkond kinnitas parandusmeetmeid ja tehasejuhtkonna vahetust ning lubas IV kvartalis marginaali paranemist. Seos hinnalangusega on väga kindel.",
       "sources": [
@@ -93,7 +93,7 @@
       "fmp": "ORA",
       "sym": "ora",
       "name": "Ormat Technologies, Inc.",
-      "pct": -10.5,
+      "pct": -10.41,
       "short": "Teatas $600 mln suurusest uute aktsiate emissioonist hinnaga $84,30",
       "text": "Ormat kuulutas 8.12 välja avaliku aktsiaemissiooni ja hinnastas selle suurendatuna: 7,117 mln uut aktsiat hinnaga $84,30 (eelmine sulgemishind oli $90,61). Emissioon lahjendab olemasolevaid aktsionäre, mis selgitab suure osa langusest. Seos on kindel.",
       "sources": [
@@ -142,7 +142,7 @@
       "fmp": "MLCO",
       "sym": "mlco",
       "name": "Melco Resorts & Entertainment Ltd. Sponsored ADR",
-      "pct": -7.45,
+      "pct": -6.26,
       "short": "Tänast konkreetset põhjust ei leidnud; Macau kasiinosektor on nõrk",
       "text": "Melco aktsia langes 7,4%, kuid tänast ettevõttespetsiifilist uudist ei leidnud. Viimastel nädalatel on Macau kasiinoaktsiaid mõjutanud nõrgad nõudlusnäitajad ja Melco III kvartali käibe langus (-10%), kuid seost tänase liikumisega ei saa kinnitada.",
       "sources": [
@@ -227,7 +227,7 @@
       "fmp": "NVMI",
       "sym": "nvmi",
       "name": "Nova Ltd.",
-      "pct": -5.76,
+      "pct": -5.58,
       "short": "Analüütikute sihthinna langetamine (Needham $400) ja reitingu langetamine",
       "text": "MarketBeati pealkirjade järgi langetas Needham täna Nova sihthinna $400-ni ja aktsia langes ~5% pärast analüütiku reitingu langetamist. Üksikasju ei õnnestunud lehelt lugeda, seega seos on tõenäoline, kuid mitte täielikult kinnitatud.",
       "sources": [
@@ -242,7 +242,7 @@
       "fmp": "MTZ",
       "sym": "mtz",
       "name": "MasTec, Inc.",
-      "pct": 5.14,
+      "pct": 5.47,
       "short": "Tänast konkreetset põhjust ei leidnud; aktsia on 6 kuuga langenud ~49%",
       "text": "MasTec tõusis 5,1%, kuid tänast ettevõttespetsiifilist uudist ei leidnud. Eelmisel päeval kirjutati, et aktsia on 6 kuuga kukkunud ligi 49% AI-kaubanduse müügilaine tõttu, kuigi tellimuste portfell on rekordiline; tänane tõus võib olla tagasipõrge, kuid seda allikad ei kinnita.",
       "sources": [
@@ -252,6 +252,35 @@
         }
       ],
       "at": "2026-12-09T17:07:18Z"
+    },
+    {
+      "fmp": "GRGD.TO",
+      "sym": "grgd-ca",
+      "name": "Groupe Dynamite Inc.",
+      "pct": 9.66,
+      "short": "III kvartali käive +27%, tõstetud väljavaade ja $2,05 eridividend",
+      "text": "Groupe Dynamite teatas 8. detsembril III kvartali tulemused: käive kasvas 27,4% $462,5 mln-ni, võrreldavad müügid +11,3% ja korrigeeritud EBITDA +36,9% $200 mln-ni. Ettevõte tõstis aasta käibe- ja kasumiootust ning kuulutas välja $2,05 eridividendi aktsia kohta. Seos hinnatõusuga on tõenäoline, kuna tulemused ja eridividend tulid vahetult enne tänast tõusu.",
+      "sources": [
+        {
+          "title": "Retail Insider: Groupe Dynamite revenue increases by more than 27% in Q3",
+          "url": "https://retail-insider.com/retail-insider/2026/12/groupe-dynamite-revenue-increases-by-more-than-27-in-q3-to-462-5-million/"
+        },
+        {
+          "title": "Groupe Dynamite reports strong third quarter fiscal 2026 results",
+          "url": "https://www.newswire.ca/news-releases/groupe-dynamite-reports-strong-third-quarter-fiscal-2026-results-as-the-elevation-of-its-brands-and-real-estate-model-continue-to-fuel-growth-864106888.html"
+        }
+      ],
+      "at": "2026-12-09T20:06:55Z"
+    },
+    {
+      "fmp": "STJ.L",
+      "sym": "stj-lon",
+      "name": "St. James's Place Plc",
+      "pct": 5.06,
+      "short": "Tänase tõusu konkreetset põhjust ei leitud",
+      "text": "St. James's Place'i aktsia tõusis tänasel Londoni sessioonil ligi 5%. Tänaseid allikaid, mis ettevõttespetsiifilist uudist (tulemused, analüütikute hinnangud, ostukäsud) kinnitaksid, ei leitud, seega põhjus on selgusetu.",
+      "sources": [],
+      "at": "2026-12-09T20:06:55Z"
     }
   ]
 }
