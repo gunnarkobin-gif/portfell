@@ -1,59 +1,81 @@
 {
-  "date": "2026-12-08",
-  "updated": "2026-12-08T20:06:16Z",
+  "date": "2026-12-09",
+  "updated": "2026-12-09T09:08:00Z",
   "items": [
     {
-      "fmp": "GRGD.TO",
-      "sym": "grgd-ca",
-      "name": "Groupe Dynamite Inc.",
-      "pct": 13.5,
-      "short": "Tugev 3. kvartal, prognoos tõsteti, erakorraline dividend $2,05",
-      "text": "Groupe Dynamite avaldas täna 3. kvartali tulemused: müügitulu kasvas $462,5 mln-ni (aasta tagasi $363,0 mln), puhaskasum $118,2 mln (eelmisel aastal $81,5 mln) ja võrreldavate poodide müük kasvas 11,3%. Ettevõte tõstis aasta müügikasvu prognoosi 28–29%-le (varem 25–27%) ja kuulutas välja erakorralise dividendi $2,05 aktsia kohta (kuupäev 18. dets). Tõus laienes päeva jooksul ~13,5%-ni. Seos hinnatõusuga on väga tõenäoline, sest tulemused ja prognoos ilmusid samal päeval.",
+      "fmp": "CHRT.L",
+      "sym": "chrt-lon",
+      "name": "Cohort plc",
+      "pct": -20.15,
+      "short": "Poolaasta kasum langes SEA £7,3 mln ühekordse kulu tõttu; müügitulu +6%",
+      "text": "Cohort avaldas poolaasta tulemused (kuus kuud 31.10.2026): müügitulu kasvas 6% £136,9 mln-ni, kuid korrigeeritud tegevuskasum langes £5,7 mln-ni (aasta tagasi £9,7 mln) ja korrigeeritud EPS 10,34 penini (16,16). Põhjuseks SEA tütarfirma £7,3 mln ühekordne kulu ja projektide ületamine; SEA läks £4,5 mln tegevuskahjumisse. Tellimuste portfell kasvas £671 mln-ni ja vahedividend +10%, kuid aktsia langus ~20% on selle tulemustega selgelt seotud.",
       "sources": [
         {
-          "title": "BNN Bloomberg: Groupe Dynamite reports Q3 profit up, plans special dividend",
-          "url": "https://www.bnnbloomberg.ca/business/company-news/2026/12/08/groupe-dynamite-reports-q3-profit-up-from-year-ago-plans-special-dividend/"
-        },
-        {
-          "title": "Groupe Dynamite: Strong Q3 fiscal 2026 results (Newswire)",
-          "url": "https://www.newswire.ca/news-releases/groupe-dynamite-reports-strong-third-quarter-fiscal-2026-results-as-the-elevation-of-its-brands-and-real-estate-model-continue-to-fuel-growth-864106888.html"
+          "title": "Investing.com: Cohort shares plunge as SEA charges hit first-half operating profit",
+          "url": "https://www.investing.com/news/earnings/cohort-shares-plunge-as-sea-charges-hit-firsthalf-operating-profit-5075563"
         }
       ],
-      "at": "2026-12-08T17:06:48Z"
+      "at": "2026-12-09T09:08:00Z"
     },
     {
-      "fmp": "NYXH",
-      "sym": "nyxh-be",
-      "name": "Nyxoah SA",
-      "pct": 11.1,
-      "short": "Konkreetset põhjust ei leitud; aktsia alla $1 (Nasdaqi teade 4. dets)",
-      "text": "Täna avaldatud ettevõttepõhist uudist, mis seletaks tõusu, ei leidnud. Taustaks: 4. detsembril teatas Nyxoah, et sai Nasdaqilt märke minimaalse pakkumishinna ($1,00) mittetäitmise kohta, aktsia hind on nüüd ~$0,81. Tõus võib olla tehniline põrge pärast langust, kuid see on oletus, mida allikad ei kinnita.",
+      "fmp": "NEX.PA",
+      "sym": "nex-par",
+      "name": "Nexans SA",
+      "pct": -17.23,
+      "short": "Teatas Viakable'i ostust $4,4 mld eest; aktsia kukkus 17–20%",
+      "text": "Nexans teatas täna ostvat Mehhiko kaablitootja ViaKable'i Xignuxilt $4,4 mld sularahas, rahastus omakapitali ja võlaga; tehing peaks sulguma 2027. aasta 2. kvartalis ning tõstaks Põhja-Ameerika osakaalu käibes ~43%-ni (24%-lt). Aktsia langes ligi 18–20% madalaimale tasemele alates 2025. aasta juunist, mis viitab investorite hirmule suure tehingu hinna ja rahastuse (võimalik aktsiaemissioon) pärast. Seos hinnalangusega on selge.",
       "sources": [
         {
-          "title": "GlobeNewswire: Nyxoah Receives NASDAQ Notification Regarding Minimum Bid Price Deficiency",
-          "url": "https://www.globenewswire.com/news-release/2026/12/04/3415882/0/en/nyxoah-receives-nasdaq-notification-regarding-minimum-bid-price-deficiency.html"
+          "title": "Boursorama: Nexans va racheter ViaKable pour 4,4 milliards de dollars; l'action s'effondre",
+          "url": "https://www.boursorama.com/bourse/actualites/nexans-va-racheter-la-societe-mexicaine-viakable-pour-4-4-milliards-de-dollars-l-action-s-effondre-e4b3822b51a05f71ac6b1156be6204f6"
         }
       ],
-      "at": "2026-12-08T17:06:48Z"
+      "at": "2026-12-09T09:08:00Z"
     },
     {
-      "fmp": "CSCO",
-      "sym": "csco",
-      "name": "Cisco Systems, Inc.",
-      "pct": 6.19,
-      "short": "Jätkub tugev tõus; täna uut ettevõttespetsiifilist uudist ei leitud",
-      "text": "Täna avaldatud Cisco-spetsiifilist uudist (tulemused, prognoos, ülevõtmine) ei leidnud; päevauudised olid vaid partnerauhind ja intervjuud. Aktsia on tõusnud tugevalt viimastel nädalatel pärast 3. detsembri analüütikute reitingutõuse (nt HSBC Buy, sihthind $133) ja tulemuste ületamist ning tõstetud prognoosi, ning MarketBeati andmetel on AI-teemaliste aktsiate tase hiljuti taastunud. Tänase hüppe täpne põhjus on kinnitamata.",
+      "fmp": "TUI1.DE",
+      "sym": "TUI1-DE",
+      "name": "TUI AG",
+      "pct": 10.69,
+      "short": "Aastatulemused: dividend +80% €0,18 ja 2027. a EBIT-i prognoos €1,3–1,5 mld",
+      "text": "TUI avaldas 2026. majandusaasta tulemused: korrigeeritud EBIT €1,28 mld (prognoosivahemiku ülemises otsas), kuigi aruandlik EBIT langes €1,41 mldlt €1,28 mldni. Dividendi pakutakse €0,18 (varem €0,10), vaba rahavoog enne käibekapitali muutust kasvas enam kui kahekordseks ning 2027. aastaks eeldatakse korrigeeritud EBIT-i €1,3–1,5 mld. Kruiisisegment tegi rekordilise EBIT-i €520 mln. Tõus on tulemustega väga tõenäoliselt seotud (mõnes allikas +13,5% päeva jooksul).",
       "sources": [
         {
-          "title": "TickerSpark: Cisco rises 7.7% on analyst upgrades (3 Dec)",
-          "url": "https://tickerspark.ai/market/cisco-systems-inc-csco-rises-7-7-on-analyst-upgrades-1796310101613"
-        },
-        {
-          "title": "MarketBeat: The AI Bubble May Not Be Done Deflating",
-          "url": "https://www.marketbeat.com/articles/the-ai-bubble-may-not-be-done-deflating-2-stocks-to-buy-and-1-to-avoid-now/"
+          "title": "Aktiencheck: TUI-Jahreszahlen, Aktie springt um 13,54%",
+          "url": "https://aktiencheck.de/artikel/tui-jahreszahlen-aktie-springt-um-1354-kreuzfahrt-rekord-und-80-mehr-dividende"
         }
       ],
-      "at": "2026-12-08T17:06:48Z"
+      "at": "2026-12-09T09:08:00Z"
+    },
+    {
+      "fmp": "3794.KL",
+      "sym": "3794-kls",
+      "name": "Malayan Cement Bhd",
+      "pct": -6.5,
+      "short": "Konkreetset tänast põhjust ei leidnud; 20.11 hoiatati kütusekulu kasvust",
+      "text": "Tänaseks kuupäevaks ei leidnud ettevõttespetsiifilist uudist ega börsiteadet, mis langust selgitaks. Aktsia on aasta madalaimal tasemel (4,13); novembri lõpus ilmunud analüüsi järgi võib kõrgem kütusekulu ettevõtte marginaale survestada, kuid see ei ole tänase languse tõendatud põhjus. Põhjus jääb ebaselgeks.",
+      "sources": [
+        {
+          "title": "The Star: Higher fuel cost to weigh on Malayan Cement (20.11.2026)",
+          "url": "https://www.thestar.com.my/business/business-news/2026/11/20/higher-fuel-cost-to-weigh-on-malayan-cement"
+        }
+      ],
+      "at": "2026-12-09T09:08:00Z"
+    },
+    {
+      "fmp": "SPZ.AX",
+      "sym": "spz-aus",
+      "name": "Smart Parking Limited",
+      "pct": -6.2,
+      "short": "Tänast põhjust ei leidnud; ASX-il uusi teateid pole",
+      "text": "Otsingutes ei ilmunud täna ega eile ASX-i teadet ega uudist, mis langust selgitaks; ettevõte jätkab aktsiate tagasiostu (3.12 ostis 79 000 aktsiat). Liikumine toimus väga madala hinnatasemega (A$0,605) ja väikese käibega aktsias, mistõttu võib tegemist olla tavalise kauplemisvõnkega. Põhjus jääb ebaselgeks.",
+      "sources": [
+        {
+          "title": "Kalkine: Smart Parking buys back 79,000 shares on 3 December 2026",
+          "url": "https://kalkine.com.au/news/announcements/smart-parking-limited-buys-back-79000-shares-on-3-december-2026-for-aud-4647704"
+        }
+      ],
+      "at": "2026-12-09T09:08:00Z"
     }
   ]
 }
