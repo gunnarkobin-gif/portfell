@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "updated": "2026-12-10T09:06:21Z",
+  "updated": "2026-12-10T20:06:56Z",
   "items": [
     {
       "fmp": "2145.HK",
@@ -11,6 +11,160 @@
       "text": "Aktsia tõusis Hongkongis täna ligi 10% (hind HKD 23,26, päeva kõrgeim 23,8). Tänaste allikate seast ei leidnud ma ettevõttespetsiifilist uudist (tulemused, prognoos, analüütikute soovitus ega tehing), mis tõusu selgitaks. Aktsia on aasta madalaimate tasemete lähedal (aasta madalaim 19,45), seega võib tegu olla tehnilise põrkega, kuid seda ei saa allikatega kinnitada.",
       "sources": [],
       "at": "2026-12-10T09:06:21Z"
+    },
+    {
+      "fmp": "VSEC",
+      "sym": "vsec",
+      "name": "VSE Corporation",
+      "pct": -8.27,
+      "short": "Langus päev pärast analüütikute/investorite päeva (9. dets) – otsest põhjust ei kinnitatud",
+      "text": "Aktsia langes täna ligi 8,3% (hind 171,20 USD). VSE pidas eile, 9. detsembril analüütikute- ja investoripäeva, mille ärakiri avaldati täna. Tänastest allikatest ei leidnud ma kinnitust, mis konkreetselt langust põhjustas (nt prognoosid või tulemused), seega seos investoripäevaga on vaid võimalik, mitte kinnitatud.",
+      "sources": [
+        {
+          "title": "VSE Corporation (VSEC) Analyst/Investor Day Transcript",
+          "url": "https://seekingalpha.com/article/4976620-vse-corporation-vsec-analyst-investor-day-transcript"
+        }
+      ],
+      "at": "2026-12-10T20:06:56Z"
+    },
+    {
+      "fmp": "HLMN",
+      "sym": "hlmn",
+      "name": "Hillman Solutions Corp.",
+      "pct": -7.66,
+      "short": "Põhjust ei leitud – tänast ettevõttespetsiifilist uudist ei leidnud",
+      "text": "Aktsia langes täna ligi 7,7% (hind 7,35 USD) ja on aasta madalaima taseme (6,66) lähedal. Tänaste allikate seast ei leidnud ma uudist (tulemused, prognoos, analüütikute otsus), mis languse selgitaks. Põhjus jääb kinnitamata.",
+      "sources": [],
+      "at": "2026-12-10T20:06:56Z"
+    },
+    {
+      "fmp": "DATA.L",
+      "sym": "data-lon",
+      "name": "GlobalData Plc",
+      "pct": -7.57,
+      "short": "Põhjust ei leitud – tänast uudist ei leidnud, aktsia aasta madala lähedal",
+      "text": "Aktsia langes Londonis täna ligi 7,6% (62,3 penni). Tänast ettevõttespetsiifilist teadaannet ei leidnud; leitud profit warning'ud ja prognoosi langetamised pärinevad varasematest kuupäevadest ega selgita tänast liikumist. Põhjus kinnitamata.",
+      "sources": [],
+      "at": "2026-12-10T20:06:56Z"
+    },
+    {
+      "fmp": "AXON",
+      "sym": "axon",
+      "name": "Axon Enterprise Inc",
+      "pct": -7.26,
+      "short": "Põhjust ei leitud – ettevõtte uudised olid positiivsed (TASER 10 tellimused)",
+      "text": "Aktsia langes täna ligi 7,3% (380,16 USD), kuigi Axon teatas täna Texase politseiasutuste TASER 10 tellimustest ning esines eile Nasdaqi investorikonverentsil. Languse konkreetset põhjust tänastest allikatest ei leidnud, seega on see tõenäoliselt turu- või sektoripõhine, kuid seda ei saa kinnitada.",
+      "sources": [
+        {
+          "title": "More Texas Law Enforcement Agencies Equip Officers with TASER 10",
+          "url": "https://www.prnewswire.com/news-releases/more-texas-law-enforcement-agencies-equip-officers-with-taser-10-302962565.html"
+        },
+        {
+          "title": "Axon at 55th Annual Nasdaq Investor Conference – transcript",
+          "url": "https://seekingalpha.com/article/4976348-axon-enterprise-inc-axon-presents-at-55th-annual-nasdaq-investor-conference-transcript"
+        }
+      ],
+      "at": "2026-12-10T20:06:56Z"
+    },
+    {
+      "fmp": "ATEC",
+      "sym": "atec",
+      "name": "Alphatec Holdings, Inc.",
+      "pct": -6.32,
+      "short": "Põhjust ei leitud – tänast uudist ei leidnud; aasta madalaim hind",
+      "text": "Aktsia langes täna ligi 6,3% (6,58 USD) ja kauples aasta madalaimal tasemel. Tänast ettevõttespetsiifilist uudist ei leidnud; otsingus nähtud suured langused (nt hinnangu langetamine pärast Q3) pärinevad oktoobrist ega selgita tänast liikumist. Põhjus kinnitamata.",
+      "sources": [],
+      "at": "2026-12-10T20:06:56Z"
+    },
+    {
+      "fmp": "GNRC",
+      "sym": "gnrc",
+      "name": "Generac Holdings Inc.",
+      "pct": -6.25,
+      "short": "Põhjust ei leitud – sektoriliikumine võimalik, kuid kinnitamata",
+      "text": "Aktsia langes täna ligi 6,2% (207,97 USD). Tänast ettevõttespetsiifilist uudist ei leidnud (leitud hyperscaler'i-lepingu ootuse pettumus pärineb märtsist). Samal päeval langesid ka teised USA taristu- ja ehitusnimed (nt MasTec, Everus, Nextpower, Ameresco), mis viitab sektoriliikumisele, kuid selle põhjust allikad ei kinnita.",
+      "sources": [],
+      "at": "2026-12-10T20:06:56Z"
+    },
+    {
+      "fmp": "AAON",
+      "sym": "aaon",
+      "name": "AAON, Inc.",
+      "pct": -6.2,
+      "short": "Põhjust ei leitud – langus pärast ~15% kuutõusu, võimalik kasumi realiseerimine",
+      "text": "Aktsia langes täna ligi 6,2% (84,38 USD). Zacksi andmetel oli aktsia viimase kuuga tõusnud ligikaudu 15%, mistõttu võib tegu olla kasumi realiseerimisega, kuid tänast uudist, mis langust selgitaks, ei leidnud. Samal päeval langesid ka teised USA taristu- ja ehitusnimed (nt MasTec, Everus, Nextpower, Ameresco), mis viitab sektoriliikumisele, kuid selle põhjust allikad ei kinnita.",
+      "sources": [
+        {
+          "title": "AAON Stock Surges 15% in a Month: Right Time to Buy or Wait?",
+          "url": "https://www.zacks.com/stock/news/3042880/aaon-stock-surges-15-in-a-month-right-time-to-buy-or-wait"
+        }
+      ],
+      "at": "2026-12-10T20:06:56Z"
+    },
+    {
+      "fmp": "BROS",
+      "sym": "bros",
+      "name": "Dutch Bros, Inc. Class A",
+      "pct": -6.2,
+      "short": "Põhjust ei leitud – Zacks lisas aktsia Strong Sell (#5) nimekirja",
+      "text": "Aktsia langes täna ligi 6,2% (33,44 USD) ja on aasta madala lähedal. Zacks lisas Dutch Brosi täna Zacks Rank #5 (Strong Sell) nimekirja, mis peegeldab hinnangute langust, aga ei ole tõestatud põhjus. Tänast ettevõttespetsiifilist uudist ei leidnud.",
+      "sources": [
+        {
+          "title": "New Strong Sell Stocks for December 10th (Zacks)",
+          "url": "https://www.zacks.com/stock/news/3043508/new-strong-sell-stocks-for-december-10th"
+        }
+      ],
+      "at": "2026-12-10T20:06:56Z"
+    },
+    {
+      "fmp": "MTZ",
+      "sym": "mtz",
+      "name": "MasTec, Inc.",
+      "pct": -6.19,
+      "short": "Põhjust ei leitud – langes koos teiste USA taristunimedega",
+      "text": "Aktsia langes täna ligi 6,2% (167,77 USD). Tänast MasTeci-spetsiifilist uudist ei leidnud. Samal päeval langesid ka teised USA taristu- ja ehitusnimed (nt MasTec, Everus, Nextpower, Ameresco), mis viitab sektoriliikumisele, kuid selle põhjust allikad ei kinnita.",
+      "sources": [],
+      "at": "2026-12-10T20:06:56Z"
+    },
+    {
+      "fmp": "XVIVO.ST",
+      "sym": "xvivo-se",
+      "name": "Xvivo Perfusion AB",
+      "pct": -6.16,
+      "short": "Põhjust ei leitud – tänast uudist ei leidnud",
+      "text": "Aktsia langes Stockholmis täna ligi 6,2% (195 SEK) ja avanes päeva kõrgeimal tasemel (207,6), mida müüdi kogu päeva. Tänast ettevõttespetsiifilist uudist ei leidnud; SB1 alustas novembris katvust 'müü' soovitusega (riktkurs 180 SEK), mis on tänasest varasem ega selgita liikumist otse.",
+      "sources": [
+        {
+          "title": "SB1 inleder bevakning av Xvivo Perfusion med sälj och riktkurs 180 kronor (Placera, 16.11)",
+          "url": "https://www.placera.se/telegram/xvivo-perfusion-sb1-inleder-bevakning-av-xvivo-perfusion-med-salj-och-riktkurs-180-kronor-20261116"
+        }
+      ],
+      "at": "2026-12-10T20:06:56Z"
+    },
+    {
+      "fmp": "CE",
+      "sym": "ce",
+      "name": "Celanese Corporation",
+      "pct": -6.11,
+      "short": "Langus päev pärast investoripäeva (9. dets) – otsest põhjust ei kinnitatud",
+      "text": "Aktsia langes täna ligi 6,1% (43,98 USD). Celanese pidas eile, 9. detsembril investoriürituse kasvuvõimaluste ja pikaajalise väärtuse teemal. Konkreetset tänast põhjust (nt prognoosid, analüütikute reaktsioon) allikatest ei leidnud, seega seos ürituse ootustega on võimalik, kuid kinnitamata.",
+      "sources": [
+        {
+          "title": "Celanese to Outline Earnings Growth Opportunities at 2026 Investor Event",
+          "url": "https://www.businesswire.com/news/home/20261209222325/en/Celanese-to-Outline-Earnings-Growth-Opportunities-and-Long-Term-Shareholder-Value-Creation-at-2026-Investor-Event/"
+        }
+      ],
+      "at": "2026-12-10T20:06:56Z"
+    },
+    {
+      "fmp": "AMRC",
+      "sym": "amrc",
+      "name": "Ameresco, Inc. Class A",
+      "pct": -6.01,
+      "short": "Põhjust ei leitud – langes koos teiste USA taristunimedega",
+      "text": "Aktsia langes täna ligi 6,0% (20,71 USD). Tänast Ameresco-spetsiifilist uudist ei leidnud. Samal päeval langesid ka teised USA taristu- ja ehitusnimed (nt MasTec, Everus, Nextpower, Ameresco), mis viitab sektoriliikumisele, kuid selle põhjust allikad ei kinnita.",
+      "sources": [],
+      "at": "2026-12-10T20:06:56Z"
     }
   ]
 }
