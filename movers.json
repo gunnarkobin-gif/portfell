@@ -1,6 +1,6 @@
 {
   "date": "2026-12-11",
-  "updated": "2026-12-11T17:07:16Z",
+  "updated": "2026-12-11T20:06:35Z",
   "items": [
     {
       "fmp": "ELIX.L",
@@ -21,9 +21,9 @@
       "fmp": "ALGT",
       "sym": "algt",
       "name": "Allegiant Travel Company",
-      "pct": 13.22,
+      "pct": 9.84,
       "short": "Odavam kütus tõstis kogu lennufirmade sektorit",
-      "text": "Allegiant tõusis üle 13%. Naftahind langes täna järsult (Brent üle 5%) ja lennufirmad tõusid eelturul kütusekulude languse ootuses (JetBlue, American, United, Southwest +4–7%). Allegiantit allikad nimeliselt ei maini ega leitud ettevõttespetsiifilist uudist, seega on sektoripõhine selgitus tõenäoline, kuid mitte otse kinnitatud.",
+      "text": "Allegiant tõusis päeva lõpuks ligi 10% (varem üle 13%). Naftahind langes täna järsult (Brent üle 5%) ja lennufirmad tõusid kütusekulude languse ootuses. Allegiantit allikad nimeliselt ei maini ega leitud ettevõttespetsiifilist uudist, seega on sektoripõhine selgitus tõenäoline, kuid mitte otse kinnitatud.",
       "sources": [
         {
           "title": "Premarket Daily: Airlines surge while oil's 5% drop hammers energy majors",
@@ -34,19 +34,38 @@
           "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026"
         }
       ],
-      "at": "2026-12-11T17:07:16Z"
+      "at": "2026-12-11T20:06:35Z"
     },
     {
       "fmp": "VSEC",
       "sym": "vsec",
       "name": "VSE Corporation",
-      "pct": 10.2,
+      "pct": 9.05,
       "short": "Konkreetset tänast põhjust ei leitud; 9. dets oli investoripäev",
       "text": "VSE tõusis üle 10%. Ettevõte pidas 9. detsembril analüütikute/investoripäeva, mis võis huvi tõsta, kuid tänase tõusu kohta ei leitud uudist ega analüütiku sammu, mis liikumist selgitaks. Põhjuse seos on ebaselge.",
       "sources": [
         {
           "title": "Seeking Alpha: VSE Corporation Analyst/Investor Day Transcript",
           "url": "https://seekingalpha.com/article/4976620-vse-corporation-vsec-analyst-investor-day-transcript"
+        }
+      ],
+      "at": "2026-12-11T17:07:16Z"
+    },
+    {
+      "fmp": "AVGO",
+      "sym": "avgo",
+      "name": "Broadcom Inc.",
+      "pct": 7.97,
+      "short": "Tõus pärast rekordtulemusi ja tõstetud AI-prognoosi",
+      "text": "Broadcom tõusis ligi 7%. Neljanda kvartali tulemused (müük 35,4 mld USD, +97%; AI-kiipide müük 22,3 mld, +245%) ületasid ootusi ja ettevõte andis oodatust tugevama järgmise kvartali prognoosi (~38,7 mld) ning tõstis 2027 AI-müügi prognoosi 125 mld dollarile. Aroundprague'i kohaselt vähendas see hirme AI-kulutuste pärast; tulemused tulid siiski 9. detsembril, seega on seos mõõdukalt kindel.",
+      "sources": [
+        {
+          "title": "Around Prague: Why Is Broadcom Stock Up Today?",
+          "url": "https://aroundprague.cz/en/news/us/why-is-broadcom-stock-up-today-shares-jump-5-67-to-340-97-after-strong-ai-chip"
+        },
+        {
+          "title": "StockAnalysis: Broadcom forecasts $38.7B quarter",
+          "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
         }
       ],
       "at": "2026-12-11T17:07:16Z"
@@ -81,59 +100,10 @@
       "at": "2026-12-11T09:11:32Z"
     },
     {
-      "fmp": "AVGO",
-      "sym": "avgo",
-      "name": "Broadcom Inc.",
-      "pct": 6.79,
-      "short": "Tõus pärast rekordtulemusi ja tõstetud AI-prognoosi",
-      "text": "Broadcom tõusis ligi 7%. Neljanda kvartali tulemused (müük 35,4 mld USD, +97%; AI-kiipide müük 22,3 mld, +245%) ületasid ootusi ja ettevõte andis oodatust tugevama järgmise kvartali prognoosi (~38,7 mld) ning tõstis 2027 AI-müügi prognoosi 125 mld dollarile. Aroundprague'i kohaselt vähendas see hirme AI-kulutuste pärast; tulemused tulid siiski 9. detsembril, seega on seos mõõdukalt kindel.",
-      "sources": [
-        {
-          "title": "Around Prague: Why Is Broadcom Stock Up Today?",
-          "url": "https://aroundprague.cz/en/news/us/why-is-broadcom-stock-up-today-shares-jump-5-67-to-340-97-after-strong-ai-chip"
-        },
-        {
-          "title": "StockAnalysis: Broadcom forecasts $38.7B quarter",
-          "url": "https://stockanalysis.com/news/avgo-q4-fy2026-earnings-beat/"
-        }
-      ],
-      "at": "2026-12-11T17:07:16Z"
-    },
-    {
-      "fmp": "KRU.WA",
-      "sym": "kru-pl",
-      "name": "Kruk S.A",
-      "pct": 6.7,
-      "short": "Põhjust ei leitud",
-      "text": "KRUK tõusis Varssavis ligi 6,7%. Tänaseid ettevõtteuudiseid, analüütikute sammu ega sektoriseost ei leitud, seega põhjus on teadmata. Aktsia on olnud aasta madalaimate tasemete lähedal, mis võib viidata tehnilisele tagasipõrkele, kuid see on vaid oletus.",
-      "sources": [],
-      "at": "2026-12-11T17:07:16Z"
-    },
-    {
-      "fmp": "RERE",
-      "sym": "rere",
-      "name": "ATRenew Inc. Sponsored ADR",
-      "pct": 6.38,
-      "short": "Põhjust ei leitud; Q3 tulemused olid juba 19. novembril",
-      "text": "ATRenew tõusis üle 6%. Täna avaldatud ettevõtteuudist ega analüütiku sammu ei leitud; viimased tulemused (Q3) avaldati novembris. Põhjus on teadmata.",
-      "sources": [],
-      "at": "2026-12-11T17:07:16Z"
-    },
-    {
-      "fmp": "SGI",
-      "sym": "sgi",
-      "name": "Somnigroup International Inc.",
-      "pct": 5.84,
-      "short": "Põhjust ei leitud",
-      "text": "Somnigroup tõusis ligi 5,8%. Tänaseid ettevõttespetsiifilisi uudiseid ega analüütikute sammu ei leitud. Põhjus on teadmata.",
-      "sources": [],
-      "at": "2026-12-11T17:07:16Z"
-    },
-    {
       "fmp": "HAL",
       "sym": "hal",
       "name": "Halliburton Company",
-      "pct": -5.64,
+      "pct": -7.19,
       "short": "Nafta järsk langus tõmbas naftateenuste sektorit alla",
       "text": "Halliburton langes ligi 5,6%. Nafta kukkus täna kuni 5% (Brent ~85,6 USD) ja energiasektor langes (XLE eelturul -2,4%), Halliburton oli samuti nõrgem. Aktsia oli ka eile langenud ~3,9%. Nafta languse põhjus ei ole allikates selge, kuid seos Halliburtoni langusega on tõenäoline.",
       "sources": [
@@ -153,6 +123,36 @@
       "at": "2026-12-11T17:07:16Z"
     },
     {
+      "fmp": "KRU.WA",
+      "sym": "kru-pl",
+      "name": "Kruk S.A",
+      "pct": 6.7,
+      "short": "Põhjust ei leitud",
+      "text": "KRUK tõusis Varssavis ligi 6,7%. Tänaseid ettevõtteuudiseid, analüütikute sammu ega sektoriseost ei leitud, seega põhjus on teadmata. Aktsia on olnud aasta madalaimate tasemete lähedal, mis võib viidata tehnilisele tagasipõrkele, kuid see on vaid oletus.",
+      "sources": [],
+      "at": "2026-12-11T17:07:16Z"
+    },
+    {
+      "fmp": "SGI",
+      "sym": "sgi",
+      "name": "Somnigroup International Inc.",
+      "pct": 5.84,
+      "short": "Põhjust ei leitud",
+      "text": "Somnigroup tõusis ligi 5,8%. Tänaseid ettevõttespetsiifilisi uudiseid ega analüütikute sammu ei leitud. Põhjus on teadmata.",
+      "sources": [],
+      "at": "2026-12-11T17:07:16Z"
+    },
+    {
+      "fmp": "RERE",
+      "sym": "rere",
+      "name": "ATRenew Inc. Sponsored ADR",
+      "pct": 5.51,
+      "short": "Põhjust ei leitud; Q3 tulemused olid juba 19. novembril",
+      "text": "ATRenew tõusis üle 6%. Täna avaldatud ettevõtteuudist ega analüütiku sammu ei leitud; viimased tulemused (Q3) avaldati novembris. Põhjus on teadmata.",
+      "sources": [],
+      "at": "2026-12-11T17:07:16Z"
+    },
+    {
       "fmp": "HWM",
       "sym": "hwm",
       "name": "Howmet Aerospace Inc.",
@@ -161,6 +161,44 @@
       "text": "Howmet tõusis ligi 5,5%. Tänast ettevõtteuudist, analüütiku sammu ega sektoriuudist, mis tõusu selgitaks, ei leitud. Põhjus on teadmata.",
       "sources": [],
       "at": "2026-12-11T17:07:16Z"
+    },
+    {
+      "fmp": "AR",
+      "sym": "ar",
+      "name": "Antero Resources Corporation",
+      "pct": -5.21,
+      "short": "Konkreetset põhjust ei leitud; energiasektor langes koos naftaga",
+      "text": "Antero Resources langes üle 5%. Ettevõttespetsiifilist tänast uudist ei leitud. Täna langes nafta kuni 5% ja energiasektor oli nõrk, mis võib osaliselt seletada gaasitootja langust, kuid allikad Anterot nimeliselt ei maini, seega on seos ebakindel.",
+      "sources": [
+        {
+          "title": "Premarket Daily: Airlines surge while oil's 5% drop hammers energy majors",
+          "url": "https://premarketdaily.com/2026/12/11/airlines-surge-while-oils-5-drop-hammers-energy-majors-at-the-open/"
+        },
+        {
+          "title": "Stock Titan: Stock Market Today Live, December 11, 2026",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026"
+        }
+      ],
+      "at": "2026-12-11T20:06:35Z"
+    },
+    {
+      "fmp": "FLOC",
+      "sym": "floc",
+      "name": "Flowco Holdings Inc Class A",
+      "pct": -5.13,
+      "short": "Konkreetset põhjust ei leitud; energiasektor langes koos naftaga",
+      "text": "Flowco langes ligi 5%. Ettevõttespetsiifilist tänast uudist ei leitud (märtsis toimunud sekundaarpakkumine ei ole tänane sündmus). Nafta kukkus täna kuni 5% ja energiasektor oli nõrk, mis võib seletada langust, kuid allikad Flowcot nimeliselt ei maini, seega on seos ebakindel.",
+      "sources": [
+        {
+          "title": "Premarket Daily: Airlines surge while oil's 5% drop hammers energy majors",
+          "url": "https://premarketdaily.com/2026/12/11/airlines-surge-while-oils-5-drop-hammers-energy-majors-at-the-open/"
+        },
+        {
+          "title": "Stock Titan: Stock Market Today Live, December 11, 2026",
+          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-11-2026"
+        }
+      ],
+      "at": "2026-12-11T20:06:35Z"
     },
     {
       "fmp": "CHWY",
