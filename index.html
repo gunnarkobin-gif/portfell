@@ -53,6 +53,7 @@ button{font:inherit;cursor:pointer}
 .breadth{display:flex;height:6px;border-radius:3px;overflow:hidden;background:var(--line);margin-top:6px}
 .breadth i{display:block;height:100%}
 .books{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.books.four{grid-template-columns:repeat(2,minmax(0,1fr))}
 .book .bigb{font-size:1.02rem;font-weight:600;letter-spacing:-.02em;white-space:nowrap}
 .books .book{align-content:start;padding:9px 10px;gap:2px}.books .book h3{font-size:.8rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .book{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:10px 11px;display:grid;gap:3px;min-width:0}
@@ -150,7 +151,7 @@ details summary{cursor:pointer;color:var(--muted);font-size:.85rem}
     </div>
     <ul class="plist" id="tb"><li class="skel">Laen positsioone…</li></ul>
     <details style="margin-top:10px"><summary id="missSum">Hinnata positsioonid</summary><p class="small muted" id="missList"></p></details>
-    <p class="small muted">Kui börs on täna veel avamata või suletud (öösel, nädalavahetusel, pühal), näitab rida viimase kauplemispäeva muutust koos kuupäevaga, nt „R 28.11“. Tänasesse päevatulemusse need ei lähe; kui täna pole veel üheski raamatus kaubeldud, näitab kokkuvõte viimast kauplemispäeva. Kasum/kahjum on positsiooni praegune väärtus eurodes miinus soetusmaksumus PORTFELL failist (sisaldab valuutakursi muutust). Upside on 100 päeva konsensuse hinnasihini, arvutatud jooksva hinnaga. Võlakirjadel soetusmaksumust sünkroonifailis pole. Äpp kontrollib iga kord, kui selle avad või esiplaanile tood (ja iga 15 minuti järel), kas on uus versioon, ning laeb end siis ise uuesti. Eurodes muutus on valuutakursi muutuseta. Võlakirjade hinnad otsib Claude igal ööl pärast USA turu sulgemist veebist (kuupäev on hinna järel); päevatulemust neil ei näidata. Positsioonid uuenevad Google Drive'i PORTFELL sünkroonist iga tund. Üle ±5% liikujatele otsib Claude tööpäeviti uudiseid ja selgitus („Miks …?“) avaneb positsiooni rea all.</p>
+    <p class="small muted">Kui börs on täna veel avamata või suletud (öösel, nädalavahetusel, pühal), näitab rida viimase kauplemispäeva muutust koos kuupäevaga, nt „R 28.11“. Tänasesse päevatulemusse need ei lähe; kui täna pole veel üheski raamatus kaubeldud, näitab kokkuvõte viimast kauplemispäeva. Kasum/kahjum on positsiooni praegune väärtus eurodes miinus soetusmaksumus PORTFELL failist (sisaldab valuutakursi muutust). Upside on 100 päeva konsensuse hinnasihini, arvutatud jooksva hinnaga. Võlakirjadel soetusmaksumust sünkroonifailis pole. ETF-id (PORTFELL faili BOND ETF leht) on oma kaardil ja filtris; aktsiate väärtusse ja päeva muutusesse need ei lähe ja upside'i neil pole. Äpp kontrollib iga kord, kui selle avad või esiplaanile tood (ja iga 15 minuti järel), kas on uus versioon, ning laeb end siis ise uuesti. Eurodes muutus on valuutakursi muutuseta. Võlakirjade hinnad otsib Claude igal ööl pärast USA turu sulgemist veebist (kuupäev on hinna järel); päevatulemust neil ei näidata. Positsioonid uuenevad Google Drive'i PORTFELL sünkroonist iga tund. Üle ±5% liikujatele otsib Claude tööpäeviti uudiseid ja selgitus („Miks …?“) avaneb positsiooni rea all.</p>
     <button class="linkbtn" id="keyReset" type="button">Vaheta FMP võtit</button>
   </section>
 </div>
@@ -169,7 +170,8 @@ const SUFCCY={".ST":"SEK",".OL":"NOK",".PA":"EUR",".SW":"CHF",".MI":"EUR",".L":"
 const OVERRIDE={"envi-ams":"ENVIP.OL","nyxh-be":"NYXH","arch-no":"ARHVF"};
 let SYMMAP={}, extraPx={}; // symbols.json (öine ülesanne) + telefonis leitud vasted; prices.json = varuhinnad
 const FXCCY=["USD","GBP","SEK","NOK","DKK","CHF","PLN","CAD","AUD","HKD","MYR","NZD","SGD","JPY","KRW","TWD","ISK","ILS"];
-const BOOKS=[["EU","Euroopa"],["US","USA / Kanada"],["ASIA","Aasia / Okeaania"],["BONDS","Võlakirjad"]];
+const BOOKS=[["EU","Euroopa"],["US","USA / Kanada"],["ASIA","Aasia / Okeaania"],["ETF","ETF-id"],["BONDS","Võlakirjad"]];
+const STOCK=new Set(["EU","US","ASIA"]);
 const $=id=>document.getElementById(id);
 
 let mcp=null, rows=[], quotes={}, fx={EUR:1}, fxAt=null, lastQuoteAt=null, syncTime=null, why={}, whyDate=null, whyAt=null, whyErr="", bondPx={};
@@ -283,7 +285,7 @@ const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",
 
 function render(){
   compute();
-  const eq=rows.filter(o=>o.book!=="BONDS");
+  const eq=rows.filter(o=>STOCK.has(o.book));
   const tot=rows.reduce((a,o)=>a+(o.valEur||0),0);
   const eqVal=eq.reduce((a,o)=>a+(o.valEur||0),0), eqDay=eq.reduce((a,o)=>a+(o.dayEur||0),0);
   for(const o of rows) o.w=tot?(o.valEur||0)/tot*100:0;
@@ -292,7 +294,8 @@ function render(){
   const useLast=!priced.length&&stale.length>0, dayRows=useLast?stale:priced;
   $("totVal").textContent=rows.length?fmtE(eqVal):"—";
   const bonds=rows.filter(o=>o.book==="BONDS"), bVal=bonds.reduce((a,o)=>a+(o.valEur||0),0);
-  $("totCount").textContent=rows.length?`${priced.length}/${eq.length} kaubeldud täna · võlakirjad ${fmtE(bVal)}`:"positsioone laen…";
+  const etfs=rows.filter(o=>o.book==="ETF"), xVal=etfs.reduce((a,o)=>a+(o.valEur||0),0);
+  $("totCount").textContent=rows.length?`${priced.length}/${eq.length} kaubeldud täna${etfs.length?" · ETF-id "+fmtE(xVal):""} · võlakirjad ${fmtE(bVal)}`:"positsioone laen…";
   const dSum=dayRows.reduce((a,o)=>a+(o.dEur||0),0);
   $("dayK").textContent=useLast?"Viimane kauplemispäev":"Päeva muutus";
   $("totDay").textContent=dayRows.length?fmtSE(dSum):"—"; $("totDay").className="big "+cls(dSum);
@@ -303,9 +306,11 @@ function render(){
   const tN=dayRows.length||1;$("bUp").style.width=up/tN*100+"%";$("bFl").style.width=(dayRows.length?fl/tN*100:100)+"%";$("bDn").style.width=dn/tN*100+"%";
 
   /* turu kaart: ainult selle turu aktsiate päeva liikumine eurodes (kui täna pole kaubeldud, viimase kauplemispäeva oma koos kuupäevaga) */
-  const BK=[["EU","Euroopa"],["US","USA / Kanada"],["ASIA","Aasia"]];
-  $("books").innerHTML=BK.map(([k,lab])=>{
-    const bs=eq.filter(o=>o.book===k); if(!bs.length) return "";
+  const BK=[["EU","Euroopa"],["US","USA / Kanada"],["ASIA","Aasia"],["ETF","ETF-id"]];
+  const cards=BK.filter(([k])=>rows.some(o=>o.book===k));
+  $("books").classList.toggle("four",cards.length===4);
+  $("books").innerHTML=cards.map(([k,lab])=>{
+    const bs=rows.filter(o=>o.book===k); if(!bs.length) return "";
     const tr=bs.filter(o=>o.traded), st=bs.filter(o=>o.stale), useL=!tr.length&&st.length>0, src=useL?st:tr;
     const d=src.reduce((a,o)=>a+(o.dEur||0),0);
     return `<div class="book"><h3>${lab}</h3><span class="num bigb ${src.length?cls(d):"flat"}">${src.length?fmtSE(d):"—"}</span>${useL?`<span class="note">${lastSess(st)}</span>`:""}</div>`;
