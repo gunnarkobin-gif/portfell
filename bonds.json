@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T05:54:26Z",
+  "updated": "2026-12-12T00:16:38Z",
   "items": [
     {
       "isin": "USU45709AB58",
@@ -9,7 +9,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-10: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; cbonds/TradingView/deutsche-boerse ei näita kuupäevaga hinda"
+      "note": "uut hinda ei leitud 2026-12-12: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; cbonds/TradingView/deutsche-boerse ei näita kuupäevaga hinda"
     },
     {
       "isin": "USU6203KAE48",
@@ -19,7 +19,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-10: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; cbonds/TradingView/deutsche-boerse ei näita kuupäevaga hinda"
+      "note": "uut hinda ei leitud 2026-12-12: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; cbonds/TradingView/deutsche-boerse ei näita kuupäevaga hinda; TradingView MPH 78,5 ilma kuupäevata (ei kasutatud)"
     },
     {
       "isin": "USU37027AB27",
@@ -29,17 +29,16 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-10: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; cbonds/TradingView/deutsche-boerse ei näita kuupäevaga hinda"
+      "note": "uut hinda ei leitud 2026-12-12: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; cbonds/TradingView/deutsche-boerse ei näita kuupäevaga hinda"
     },
     {
       "isin": "USU98401AE97",
       "name": "Xerox Holdings Corporation 8.875% 30-NOV-2029",
       "price": 10.0,
-      "priceDate": "2026-12-04",
+      "priceDate": "2026-12-10",
       "prevPrice": 10.0,
       "source": "finanzen.net (Frankfurt FSE 10,00; hõre turg)",
-      "url": "https://www.finanzen.net/anleihen/a3lv8v-xerox-holdings-anleihe",
-      "note": "uut hinda ei leitud 2026-12-10: finanzen.net Frankfurt 10,00 (04.12) kinnitus; FactSet/IBKR pole saadaval, Bigdata.com krediit otsas, deutsche-boerse tühi"
+      "url": "https://www.finanzen.net/anleihen/a3lv8v-xerox-holdings-anleihe"
     },
     {
       "isin": "USP46214AJ49",
@@ -49,7 +48,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-10: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; cbonds/TradingView/deutsche-boerse ei näita kuupäevaga hinda"
+      "note": "uut hinda ei leitud 2026-12-12: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; cbonds/TradingView/deutsche-boerse ei näita kuupäevaga hinda"
     }
   ]
 }
