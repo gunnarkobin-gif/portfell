@@ -1,12 +1,12 @@
 {
   "date": "2026-12-14",
-  "updated": "2026-12-14T17:07:06Z",
+  "updated": "2026-12-14T20:06:17Z",
   "items": [
     {
       "fmp": "NSSC",
       "sym": "nssc",
       "name": "NAPCO Security Technologies, Inc.",
-      "pct": -7.22,
+      "pct": -7.6,
       "short": "Täna ex-dividend (0,17 USD), kuid see ei seleta kogu langust; muud põhjust ei leitud",
       "text": "Napco langes täna USA-s ligi 7,2%. Täna on aktsia ex-dividend päev (dividend 0,17 USD aktsia kohta), kuid see on vaid ~0,5% hinnast ega seleta kogu langust. Täna avaldatud muud ettevõttespetsiifilist uudist ei leitud. Eelmise kuu nõrgad kvartalitulemused (müük 50 mln USD, alla ootuste) on taustaks, kuid seos tänase liikumisega on ebakindel.",
       "sources": [
@@ -135,6 +135,25 @@
         }
       ],
       "at": "2026-12-14T17:07:06Z"
+    },
+    {
+      "fmp": "ORA",
+      "sym": "ora",
+      "name": "Ormat Technologies, Inc.",
+      "pct": 5.44,
+      "short": "JPMorgan tõstis soovituse tasemele Overweight (hinnasiht 98 USD)",
+      "text": "Ormat tõusis täna USA-s ligi 5,4%. JPMorgan tõstis aktsia soovituse tasemele „neutral\" → „overweight\" ja seadis hinnasihiks 98 USD, mis on ~20% kõrgem kui hetkehind. Aktsia oli eelnevalt langenud pärast 8. detsembri uute aktsiate emissiooni (84,30 USD aktsia kohta), nii et tõus on tõenäoliselt seotud analüütiku täna avaldatud ülestõstmisega, kuigi täpset põhjust ettevõte ise ei kinnitanud.",
+      "sources": [
+        {
+          "title": "MarketBeat: JPMorgan upgrades Ormat to Overweight (14.12.2026)",
+          "url": "https://www.marketbeat.com/instant-alerts/analyst-ormat-technologies-nyse-ora-stock-moved-up-to-overweight-by-jpmorgan-chase-co-2026-12-14/"
+        },
+        {
+          "title": "Ormat announces pricing of upsized public offering (GlobeNewswire, 08.12.2026)",
+          "url": "https://www.globenewswire.com/news-release/2026/12/09/3417934/26372/en/ormat-announces-pricing-of-upsized-public-offering-of-common-stock.html"
+        }
+      ],
+      "at": "2026-12-14T20:06:17Z"
     },
     {
       "fmp": "9866.HK",
