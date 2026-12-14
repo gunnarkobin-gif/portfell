@@ -1,7 +1,26 @@
 {
   "date": "2026-12-14",
-  "updated": "2026-12-14T09:06:28Z",
+  "updated": "2026-12-14T17:07:06Z",
   "items": [
+    {
+      "fmp": "NSSC",
+      "sym": "nssc",
+      "name": "NAPCO Security Technologies, Inc.",
+      "pct": -7.22,
+      "short": "Täna ex-dividend (0,17 USD), kuid see ei seleta kogu langust; muud põhjust ei leitud",
+      "text": "Napco langes täna USA-s ligi 7,2%. Täna on aktsia ex-dividend päev (dividend 0,17 USD aktsia kohta), kuid see on vaid ~0,5% hinnast ega seleta kogu langust. Täna avaldatud muud ettevõttespetsiifilist uudist ei leitud. Eelmise kuu nõrgad kvartalitulemused (müük 50 mln USD, alla ootuste) on taustaks, kuid seos tänase liikumisega on ebakindel.",
+      "sources": [
+        {
+          "title": "Napco to go ex-dividend on December 14th, 2026 (moomoo)",
+          "url": "https://www.moomoo.com/news/post/1007308790/napco-security-technologies-to-go-ex-dividend-on-december-14th"
+        },
+        {
+          "title": "Napco reaches new 1-year low on disappointing earnings (Defense World, 03.11.2026)",
+          "url": "https://www.defenseworld.net/2026/11/03/napco-security-technologies-nasdaqnssc-reaches-new-1-year-low-on-disappointing-earnings.html"
+        }
+      ],
+      "at": "2026-12-14T17:07:06Z"
+    },
     {
       "fmp": "9896.HK",
       "sym": "9896-hkg",
@@ -18,6 +37,21 @@
       "at": "2026-12-14T09:06:28Z"
     },
     {
+      "fmp": "WAVE.PA",
+      "sym": "wave-par",
+      "name": "Wavestone SA",
+      "pct": 6.36,
+      "short": "Täna avaldatud põhjust ei leitud; tõus pärast detsembri alguse languse",
+      "text": "Wavestone tõusis täna Pariisis ligi 6,4%. Täna avaldatud ettevõttespetsiifilist uudist ei leitud. Aktsia langes 3. detsembril ~7% pärast poolaasta tulemusi (autotarkvara allahindlus), seega võib tegu olla tehnilise tagasipõrkega; seos on ebakindel.",
+      "sources": [
+        {
+          "title": "Wavestone: analistid lahknevad rebound'i osas (Tradingsat, 03.12.2026)",
+          "url": "https://www.tradingsat.com/wavestone-FR0013357621/actualites/wavestone-wavestone-devisse-les-analystes-partages-sur-le-rebond-1174897.html"
+        }
+      ],
+      "at": "2026-12-14T17:07:06Z"
+    },
+    {
       "fmp": "2145.HK",
       "sym": "2145-hk",
       "name": "Shanghai Chicmax Cosmetics Co., Ltd. Class H",
@@ -30,6 +64,31 @@
           "url": "https://www.wsj.com/finance/stocks/asian-equities-rise-as-tech-stocks-rebound-0c7d73bd"
         }
       ],
+      "at": "2026-12-14T09:06:28Z"
+    },
+    {
+      "fmp": "OTB.L",
+      "sym": "otb-lon",
+      "name": "On The Beach Group PLC",
+      "pct": -6.06,
+      "short": "Tänast põhjust ei leitud",
+      "text": "On the Beach langes täna Londonis ligi 6,1%. Tänast ettevõttespetsiifilist uudist ei leitud. Varasemalt on ettevõte nimetanud Lähis-Ida konflikti mõju reisinõudlusele, kuid selle seos tänase liikumisega ei ole tõendatud.",
+      "sources": [
+        {
+          "title": "On the Beach suspends guidance as Middle East war hits holiday demand (AJ Bell)",
+          "url": "https://www.ajbell.co.uk/news/articles/beach-suspends-guidance-middle-east-war-hits-holiday-demand"
+        }
+      ],
+      "at": "2026-12-14T17:07:06Z"
+    },
+    {
+      "fmp": "DYVOX.ST",
+      "sym": "dyvox-se",
+      "name": "Dynavox Group AB",
+      "pct": 6.05,
+      "short": "Põhjust ei leitud, täna avaldatud uudist ei leidnud",
+      "text": "Dynavox tõusis Stockholmis täna ligi 5,3%. Täna avaldatud ettevõtte- ega sektoriuudist, mis liikumist selgitaks, ei leitud. Põhjus on selgusetu.",
+      "sources": [],
       "at": "2026-12-14T09:06:28Z"
     },
     {
@@ -48,14 +107,34 @@
       "at": "2026-12-14T09:06:28Z"
     },
     {
-      "fmp": "DYVOX.ST",
-      "sym": "dyvox-se",
-      "name": "Dynavox Group AB",
-      "pct": 5.34,
-      "short": "Põhjust ei leitud, täna avaldatud uudist ei leidnud",
-      "text": "Dynavox tõusis Stockholmis täna ligi 5,3%. Täna avaldatud ettevõtte- ega sektoriuudist, mis liikumist selgitaks, ei leitud. Põhjus on selgusetu.",
-      "sources": [],
-      "at": "2026-12-14T09:06:28Z"
+      "fmp": "ZEG.L",
+      "sym": "zeg-lon",
+      "name": "Zegona Communications Plc",
+      "pct": 5.54,
+      "short": "Tänast põhjust ei leitud; aktsia uuel tipul",
+      "text": "Zegona tõusis täna Londonis ligi 5,5% ning on aastatipu (2025 p) lähedal. Tänast ettevõttespetsiifilist uudist ei leitud. Septembris tõstsid hinda spekulatsioonid Telefónica huvist Vodafone Hispaania vastu, kuid see ei ole tänane uudis ega kinnitatud põhjus.",
+      "sources": [
+        {
+          "title": "Zegona shares rise more than 4% on Telefonica bid report (Yahoo Finance, 14.09.2026)",
+          "url": "https://uk.finance.yahoo.com/news/zegona-communications-shares-rise-more-125748159.html"
+        }
+      ],
+      "at": "2026-12-14T17:07:06Z"
+    },
+    {
+      "fmp": "TITC.BR",
+      "sym": "titc-be",
+      "name": "Titan S.A.",
+      "pct": -5.45,
+      "short": "Tänast põhjust ei leitud; aktsia aastamadalal",
+      "text": "Titan langes täna Brüsselis ligi 5,4% ja kauples päeva jooksul aastamadala (40,5) lähedal. Tänast ettevõttespetsiifilist uudist ei leitud; ettevõte teatas 8. detsembril tagasiostuprogrammist, kuid see ei seleta langust.",
+      "sources": [
+        {
+          "title": "Share buyback programme (Euronext, 08.12.2026)",
+          "url": "https://live.euronext.com/en/products/equities/company-news/2026-12-08-share-buyback-programme"
+        }
+      ],
+      "at": "2026-12-14T17:07:06Z"
     },
     {
       "fmp": "9866.HK",
