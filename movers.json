@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "updated": "2026-12-15T17:06:47Z",
+  "updated": "2026-12-15T20:06:15Z",
   "items": [
     {
       "fmp": "BUR.L",
@@ -21,7 +21,7 @@
       "fmp": "EYE",
       "sym": "eye",
       "name": "National Vision Holdings, Inc.",
-      "pct": -5.93,
+      "pct": -6.46,
       "short": "Langus investoripäeva päeval; 2026. a prognoos kinnitati",
       "text": "National Vision pidas täna investori- ja analüütikute ürituse (EYEOn: Unified Commerce) ning kinnitas 2026. aasta prognoosi, mis anti 12. novembri Q3 aruandes. Uusi numbreid avaldus ei toonud, mis võis pettumust tekitada. Seos hinnalangusega on oletuslik, sest turuhinnangu põhjust allikad otse ei nimeta.",
       "sources": [
@@ -36,7 +36,7 @@
       "fmp": "AMBA",
       "sym": "amba",
       "name": "Ambarella, Inc.",
-      "pct": 7.15,
+      "pct": 5.78,
       "short": "Tõus pärast uut 52 nädala madalaimat taset; tänast põhjust ei leidnud",
       "text": "Täna avaldatud ettevõttepõhist uudist tõusu kohta ei leidnud. Aktsia tegi eile uue 52 nädala madala (ca 30,33 USD), seega võib olla tegemist tehnilise tagasipõrkega. Taust: novembri lõpu Q3 tulemused jäid ootustest alla ja Morgan Stanley ning Bank of America langetasid soovituse ja sihthinna. Põhjus on kinnitamata.",
       "sources": [
@@ -46,6 +46,36 @@
         }
       ],
       "at": "2026-12-15T17:06:47Z"
+    },
+    {
+      "fmp": "VYX",
+      "sym": "vyx",
+      "name": "NCR Voyix Corporation",
+      "pct": -6.76,
+      "short": "Langus ~7%; tänast põhjust allikatest ei leidnud",
+      "text": "Täna avaldatud ettevõttepõhist uudist, mis langust selgitaks, ei leidnud. Ainus leitud viide on Zacksi artikkel 14. detsembrist, mille järgi aktsia optsioonide implitseeritud volatiilsus oli kasvanud, mis viitab suurenenud ebakindlusele. Seos tänase liikumisega on kinnitamata.",
+      "sources": [
+        {
+          "title": "Zacks: Implied Volatility Surging for NCR Voyix Stock Options",
+          "url": "https://www.zacks.com/stock/news/3045168/implied-volatility-surging-for-ncr-voyix-stock-options"
+        }
+      ],
+      "at": "2026-12-15T20:06:15Z"
+    },
+    {
+      "fmp": "MLCO",
+      "sym": "mlco",
+      "name": "Melco Resorts & Entertainment Ltd. Sponsored ADR",
+      "pct": -5.41,
+      "short": "Langus ~5%; tänase põhjuse kohta allikaid ei leidnud",
+      "text": "Täna avaldatud ettevõttepõhist uudist ega Macau sektoriuudist, mis langust selgitaks, ei leidnud. Taustaks: viimaste kvartalite aruanded on näidanud EBITDA langust ja Macau nõudluse pehmenemist. Seos tänase liikumisega on kinnitamata.",
+      "sources": [
+        {
+          "title": "Finviz: Melco ... third straight EBITDA decline and softening Macau demand",
+          "url": "https://finviz.com/news/415581/melco-clears-a-loss-forecast-but-a-third-straight-ebitda-decline-and-softening-macau-demand-define-the-quarter"
+        }
+      ],
+      "at": "2026-12-15T20:06:15Z"
     }
   ]
 }
