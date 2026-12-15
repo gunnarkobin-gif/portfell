@@ -1,5 +1,51 @@
 {
   "date": "2026-12-15",
-  "updated": "2026-12-15T09:05:59Z",
-  "items": []
+  "updated": "2026-12-15T17:06:47Z",
+  "items": [
+    {
+      "fmp": "BUR.L",
+      "sym": "bur-lon",
+      "name": "Burford Capital Limited",
+      "pct": -8.31,
+      "short": "Langus ~8%; tänase põhjuse kohta allikaid ei leidnud",
+      "text": "Täna avaldatud ettevõttepõhist uudist, mis langust selgitaks, ei leidnud. Taust: Burford on olnud surve all alates YPF-kohtuasja apellatsioonikohtu otsusest (märts 2026), mis tühistas varem saadud hiigelotsuse ja tõi kaasa suure mahakandmise. Seos tänase liikumisega on kinnitamata.",
+      "sources": [
+        {
+          "title": "Burford Capital Further Statement on YPF Appeal Decision",
+          "url": "https://investors.burfordcapital.com/news/news-details/2026/Burford-Capital-Further-Statement-on-YPF-Appeal-Decision/default.aspx"
+        }
+      ],
+      "at": "2026-12-15T17:06:47Z"
+    },
+    {
+      "fmp": "EYE",
+      "sym": "eye",
+      "name": "National Vision Holdings, Inc.",
+      "pct": -5.93,
+      "short": "Langus investoripäeva päeval; 2026. a prognoos kinnitati",
+      "text": "National Vision pidas täna investori- ja analüütikute ürituse (EYEOn: Unified Commerce) ning kinnitas 2026. aasta prognoosi, mis anti 12. novembri Q3 aruandes. Uusi numbreid avaldus ei toonud, mis võis pettumust tekitada. Seos hinnalangusega on oletuslik, sest turuhinnangu põhjust allikad otse ei nimeta.",
+      "sources": [
+        {
+          "title": "National Vision Unveils Unified Commerce Vision (Business Wire)",
+          "url": "https://www.businesswire.com/news/home/20261215552930/en/National-Vision-Unveils-Unified-Commerce-Vision-to-Set-a-New-Standard-in-Optical-Retail/"
+        }
+      ],
+      "at": "2026-12-15T17:06:47Z"
+    },
+    {
+      "fmp": "AMBA",
+      "sym": "amba",
+      "name": "Ambarella, Inc.",
+      "pct": 7.15,
+      "short": "Tõus pärast uut 52 nädala madalaimat taset; tänast põhjust ei leidnud",
+      "text": "Täna avaldatud ettevõttepõhist uudist tõusu kohta ei leidnud. Aktsia tegi eile uue 52 nädala madala (ca 30,33 USD), seega võib olla tegemist tehnilise tagasipõrkega. Taust: novembri lõpu Q3 tulemused jäid ootustest alla ja Morgan Stanley ning Bank of America langetasid soovituse ja sihthinna. Põhjus on kinnitamata.",
+      "sources": [
+        {
+          "title": "MarketBeat: Ambarella sets new 52-week low",
+          "url": "https://www.marketbeat.com/instant-alerts/price-ambarella-nasdaq-amba-sets-new-52-week-low-heres-why-2026-12-14/"
+        }
+      ],
+      "at": "2026-12-15T17:06:47Z"
+    }
+  ]
 }
