@@ -1,81 +1,46 @@
 {
-  "date": "2026-12-15",
-  "updated": "2026-12-15T20:06:15Z",
+  "date": "2026-12-16",
+  "updated": "2026-12-16T09:07:06Z",
   "items": [
     {
-      "fmp": "BUR.L",
-      "sym": "bur-lon",
-      "name": "Burford Capital Limited",
-      "pct": -8.31,
-      "short": "Langus ~8%; tänase põhjuse kohta allikaid ei leidnud",
-      "text": "Täna avaldatud ettevõttepõhist uudist, mis langust selgitaks, ei leidnud. Taust: Burford on olnud surve all alates YPF-kohtuasja apellatsioonikohtu otsusest (märts 2026), mis tühistas varem saadud hiigelotsuse ja tõi kaasa suure mahakandmise. Seos tänase liikumisega on kinnitamata.",
+      "fmp": "RSW.L",
+      "sym": "rsw-lon",
+      "name": "Renishaw plc",
+      "pct": 9.05,
+      "short": "Tõus ~9%; Deutsche Banki ostusoovitus (hind 6200p) võib olla põhjus",
+      "text": "Marketscreeneri teatel tõstis Deutsche Bank Research Renishaw' soovituse 'hold'-ilt 'buy'-le ja hinnasihi 6200 pennini; teade on dateeritud 15. detsembriga. Ettevõtte enda uut teadet täna ei leidnud. Seos tänase ~9% tõusuga on tõenäoline, kuid kinnitamata, kuna allikas ei too upgrade'i põhjust ega selgita ajastust.",
       "sources": [
         {
-          "title": "Burford Capital Further Statement on YPF Appeal Decision",
-          "url": "https://investors.burfordcapital.com/news/news-details/2026/Burford-Capital-Further-Statement-on-YPF-Appeal-Decision/default.aspx"
+          "title": "MarketScreener: Renishaw, M&S and Softcat raised to 'buy'",
+          "url": "https://www.marketscreener.com/news/renishaw-m-s-and-softcat-raised-to-buy-ce7850ded18af525"
         }
       ],
-      "at": "2026-12-15T17:06:47Z"
+      "at": "2026-12-16T09:07:06Z"
     },
     {
-      "fmp": "EYE",
-      "sym": "eye",
-      "name": "National Vision Holdings, Inc.",
-      "pct": -6.46,
-      "short": "Langus investoripäeva päeval; 2026. a prognoos kinnitati",
-      "text": "National Vision pidas täna investori- ja analüütikute ürituse (EYEOn: Unified Commerce) ning kinnitas 2026. aasta prognoosi, mis anti 12. novembri Q3 aruandes. Uusi numbreid avaldus ei toonud, mis võis pettumust tekitada. Seos hinnalangusega on oletuslik, sest turuhinnangu põhjust allikad otse ei nimeta.",
+      "fmp": "2145.HK",
+      "sym": "2145-hk",
+      "name": "Shanghai Chicmax Cosmetics Co., Ltd. Class H",
+      "pct": -7.49,
+      "short": "Langus ~7,5%; tänase põhjuse kohta allikaid ei leidnud",
+      "text": "Täna avaldatud ettevõttepõhist uudist ega analüütikute sammu, mis langust selgitaks, ei leidnud. Longbridge'i Hongkongi päeva suurimate kaotajate nimekirjas on aktsia -7,49% (käive HK$67,6 mln, aasta algusest ca -66%), kuid põhjust seal ei nimetata. Põhjus on teadmata.",
       "sources": [
         {
-          "title": "National Vision Unveils Unified Commerce Vision (Business Wire)",
-          "url": "https://www.businesswire.com/news/home/20261215552930/en/National-Vision-Unveils-Unified-Commerce-Vision-to-Set-a-New-Standard-in-Optical-Retail/"
+          "title": "Longbridge: Top 10 HK Stock Losers (12.16)",
+          "url": "https://longbridge.com/en/news/308904822"
         }
       ],
-      "at": "2026-12-15T17:06:47Z"
+      "at": "2026-12-16T09:07:06Z"
     },
     {
-      "fmp": "AMBA",
-      "sym": "amba",
-      "name": "Ambarella, Inc.",
-      "pct": 5.78,
-      "short": "Tõus pärast uut 52 nädala madalaimat taset; tänast põhjust ei leidnud",
-      "text": "Täna avaldatud ettevõttepõhist uudist tõusu kohta ei leidnud. Aktsia tegi eile uue 52 nädala madala (ca 30,33 USD), seega võib olla tegemist tehnilise tagasipõrkega. Taust: novembri lõpu Q3 tulemused jäid ootustest alla ja Morgan Stanley ning Bank of America langetasid soovituse ja sihthinna. Põhjus on kinnitamata.",
-      "sources": [
-        {
-          "title": "MarketBeat: Ambarella sets new 52-week low",
-          "url": "https://www.marketbeat.com/instant-alerts/price-ambarella-nasdaq-amba-sets-new-52-week-low-heres-why-2026-12-14/"
-        }
-      ],
-      "at": "2026-12-15T17:06:47Z"
-    },
-    {
-      "fmp": "VYX",
-      "sym": "vyx",
-      "name": "NCR Voyix Corporation",
-      "pct": -6.76,
-      "short": "Langus ~7%; tänast põhjust allikatest ei leidnud",
-      "text": "Täna avaldatud ettevõttepõhist uudist, mis langust selgitaks, ei leidnud. Ainus leitud viide on Zacksi artikkel 14. detsembrist, mille järgi aktsia optsioonide implitseeritud volatiilsus oli kasvanud, mis viitab suurenenud ebakindlusele. Seos tänase liikumisega on kinnitamata.",
-      "sources": [
-        {
-          "title": "Zacks: Implied Volatility Surging for NCR Voyix Stock Options",
-          "url": "https://www.zacks.com/stock/news/3045168/implied-volatility-surging-for-ncr-voyix-stock-options"
-        }
-      ],
-      "at": "2026-12-15T20:06:15Z"
-    },
-    {
-      "fmp": "MLCO",
-      "sym": "mlco",
-      "name": "Melco Resorts & Entertainment Ltd. Sponsored ADR",
-      "pct": -5.41,
+      "fmp": "9896.HK",
+      "sym": "9896-hkg",
+      "name": "MINISO Group Holding Ltd.",
+      "pct": -5.28,
       "short": "Langus ~5%; tänase põhjuse kohta allikaid ei leidnud",
-      "text": "Täna avaldatud ettevõttepõhist uudist ega Macau sektoriuudist, mis langust selgitaks, ei leidnud. Taustaks: viimaste kvartalite aruanded on näidanud EBITDA langust ja Macau nõudluse pehmenemist. Seos tänase liikumisega on kinnitamata.",
-      "sources": [
-        {
-          "title": "Finviz: Melco ... third straight EBITDA decline and softening Macau demand",
-          "url": "https://finviz.com/news/415581/melco-clears-a-loss-forecast-but-a-third-straight-ebitda-decline-and-softening-macau-demand-define-the-quarter"
-        }
-      ],
-      "at": "2026-12-15T20:06:15Z"
+      "text": "Täna avaldatud ettevõttepõhist uudist, mis langust selgitaks, ei leidnud. Sektori- või turutausta tänase päeva kohta samuti allikaga ei kinnitanud. Põhjus on teadmata.",
+      "sources": [],
+      "at": "2026-12-16T09:07:06Z"
     }
   ]
 }
