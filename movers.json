@@ -1,21 +1,59 @@
 {
   "date": "2026-12-16",
-  "updated": "2026-12-16T09:07:06Z",
+  "updated": "2026-12-16T17:07:30Z",
   "items": [
     {
       "fmp": "RSW.L",
       "sym": "rsw-lon",
       "name": "Renishaw plc",
-      "pct": 9.05,
-      "short": "Tõus ~9%; Deutsche Banki ostusoovitus (hind 6200p) võib olla põhjus",
-      "text": "Marketscreeneri teatel tõstis Deutsche Bank Research Renishaw' soovituse 'hold'-ilt 'buy'-le ja hinnasihi 6200 pennini; teade on dateeritud 15. detsembriga. Ettevõtte enda uut teadet täna ei leidnud. Seos tänase ~9% tõusuga on tõenäoline, kuid kinnitamata, kuna allikas ei too upgrade'i põhjust ega selgita ajastust.",
+      "pct": 12.11,
+      "short": "Tõus ~12%: tõstis käibekasvu ootust (>30%) ja marginaali prognoosi",
+      "text": "Renishaw teatas kauplemisülevaates, et eeldab selle majandusaasta käibekasvuks üle 30% (eelmisel aastal 816 mln £) ning korrigeeritud tegevusmarginaaliks keskmiselt 20ndate keskel (varem 19%); nõudlus on tugev pooljuhtide ning lennunduse ja kaitse valdkonnas. Teade ületab turu konsensuse ning on tänase tõusu tõenäoline põhjus (FTSE 250 suurim tõusja).",
       "sources": [
         {
-          "title": "MarketScreener: Renishaw, M&S and Softcat raised to 'buy'",
-          "url": "https://www.marketscreener.com/news/renishaw-m-s-and-softcat-raised-to-buy-ce7850ded18af525"
+          "title": "MarketScreener: Renishaw lifts outlook",
+          "url": "https://www.marketscreener.com/news/winners-losers-renishaw-lifts-outlook-defence-stocks-retreat-ce7850dfd18df225"
+        },
+        {
+          "title": "Stockopedia daily report 16.12.2026",
+          "url": "https://www.stockopedia.com/content/daily-stock-market-report-2026-12-16-1062766/"
         }
       ],
-      "at": "2026-12-16T09:07:06Z"
+      "at": "2026-12-16T17:07:30Z"
+    },
+    {
+      "fmp": "TRMB",
+      "sym": "trmb",
+      "name": "Trimble Inc.",
+      "pct": 9.21,
+      "short": "Tõus ~9%: müüb transpordi-/logistikaüksused 2,2 mld $ eest, uus 1,7 mld $ tagasiost",
+      "text": "Trimble teatas 15. detsembri õhtul lepingutest müüa kogu Transportation & Logistics segment kahes tehingus kokku 2,2 mld USD sularahas ning volitas uue 1,7 mld USD aktsiate tagasiostuprogrammi (kuni 2028). Ettevõte keskendub edaspidi ehitustehnoloogiale. Seos tänase tõusuga on väga tõenäoline; CFO sõnul vähendab tulude ajastuse nihe 2027. aasta käivet ja kasumit ca 90 mln $ võrra, kuid efektiivsus kompenseerib suurema osa.",
+      "sources": [
+        {
+          "title": "Trimble pressiteade (PRNewswire)",
+          "url": "https://www.prnewswire.com/news-releases/trimble-accelerates-growth-as-a-global-construction-technology-leader-with-2-2-billion-sale-of-transportation--logistics-segment-302968375.html"
+        },
+        {
+          "title": "MarketBeat: Trimble flags $90M revenue shift",
+          "url": "https://www.marketbeat.com/instant-alerts/event-trimble-flags-90-million-revenue-shift-sees-efficiencies-cushioning-2027-profit-impact-2026-12-16/"
+        }
+      ],
+      "at": "2026-12-16T17:07:30Z"
+    },
+    {
+      "fmp": "BFF.MI",
+      "sym": "bff-mil",
+      "name": "BFF Bank SpA",
+      "pct": -9.17,
+      "short": "Langus ~9%; täna uut teadet ei leidnud, taustaks Cerberuse läbirääkimised",
+      "text": "Täna konkreetset ettevõtteteadet ega allikat languse põhjuse kohta ei leidnud. Taustaks: 9. detsembri Reutersi aruande järgi on läbirääkimised Cerberusega kapitali tugevdamiseks keerulised ja kapitaliemissioon võib kasvada 400 mln eurolt 500 mln euroni (lahjendus), aktsia oli ajaloolise madala lähedal. Seos tänase langusega on tõenäoline, kuid kinnitamata.",
+      "sources": [
+        {
+          "title": "Reuters/Investing.com Italia 9.12.2026",
+          "url": "https://it.investing.com/news/stock-market-news/borsa-milano-bff-in-calo-su-trattativa-difficile-con-cerberus-e-ipotesi-aumento-piu-ampio-3682232"
+        }
+      ],
+      "at": "2026-12-16T17:07:30Z"
     },
     {
       "fmp": "2145.HK",
@@ -33,6 +71,61 @@
       "at": "2026-12-16T09:07:06Z"
     },
     {
+      "fmp": "ARHVF",
+      "sym": "arch-no",
+      "name": "Archer Limited",
+      "pct": -6.98,
+      "short": "Langus ~7%; põhjust ei leidnud (OTC, väga väike käive)",
+      "text": "Täna ei leidnud Archeri kohta uut ettevõtteteadet. Märkus: USA OTC noteering (ARHVF) kauplus oli ainult 100 aktsiaga, seega liikumine ei pruugi peegeldada Oslo põhikauplemist; tähendus on piiratud.",
+      "sources": [],
+      "at": "2026-12-16T17:07:30Z"
+    },
+    {
+      "fmp": "BUR.L",
+      "sym": "bur-lon",
+      "name": "Burford Capital Limited",
+      "pct": -5.99,
+      "short": "Langus ~6%; tänast põhjust ei leidnud",
+      "text": "Täna ei leidnud Burfordi kohta uut ettevõtteteadet ega kuupäevastatud allikat languse kohta. Aktsia on aastamadalate lähedal (YPF-kohtuasja tagasilöögi taustal varem), kuid seost tänase liikumisega ei saa kinnitada.",
+      "sources": [],
+      "at": "2026-12-16T17:07:30Z"
+    },
+    {
+      "fmp": "DVYSR.ST",
+      "sym": "dvysr-se",
+      "name": "Devyser Diagnostics AB",
+      "pct": -5.46,
+      "short": "Langus ~5,5%; täna uut teadet ei leidnud",
+      "text": "Täna ei leidnud Devyseri kohta uut pressiteadet ega muud allikat languse kohta. Päeva sees oli kõikumine suur (55,6–70 SEK). Põhjust ei oska kinnitada.",
+      "sources": [],
+      "at": "2026-12-16T17:07:30Z"
+    },
+    {
+      "fmp": "GNRC",
+      "sym": "gnrc",
+      "name": "Generac Holdings Inc.",
+      "pct": 5.45,
+      "short": "Tõus ~5%; täna konkreetset põhjust ei leidnud",
+      "text": "Tänast ettevõtte- või analüütikuteadet tõusu kohta ei leidnud. Generac on varem tõusnud andmekeskuste nõudluse ootuste najal, kuid seost tänase liikumisega ei saa allikaga kinnitada.",
+      "sources": [],
+      "at": "2026-12-16T17:07:30Z"
+    },
+    {
+      "fmp": "AVAV",
+      "sym": "avav",
+      "name": "AeroVironment, Inc.",
+      "pct": -5.44,
+      "short": "Langus ~5,4%; täna konkreetset põhjust ei leidnud",
+      "text": "Tänaseks päevaks ei leidnud AeroVironmenti kohta negatiivset ettevõtteteadet; FMP uudised on neutraalsed/positiivsed (LOBO leping Air Force'iga, P550 MOSA-test). Põhjust ei oska kinnitada; võimalik on laiem kaitse-/droonisektori nõrkus (sama päeva Euroopa kaitseaktsiad langesid), kuid otsest allikat sellele USA aktsia kohta pole.",
+      "sources": [
+        {
+          "title": "FMP/Zacks: AVAV LOBO",
+          "url": "https://www.zacks.com/stock/news/3046245/how-is-avav-advancing-its-role-in-orbital-battlespace-optimization?cid=CS-STOCKNEWSAPI-FT-analyst_blog|quick_take-3046245"
+        }
+      ],
+      "at": "2026-12-16T17:07:30Z"
+    },
+    {
       "fmp": "9896.HK",
       "sym": "9896-hkg",
       "name": "MINISO Group Holding Ltd.",
@@ -41,6 +134,40 @@
       "text": "Täna avaldatud ettevõttepõhist uudist, mis langust selgitaks, ei leidnud. Sektori- või turutausta tänase päeva kohta samuti allikaga ei kinnitanud. Põhjus on teadmata.",
       "sources": [],
       "at": "2026-12-16T09:07:06Z"
+    },
+    {
+      "fmp": "RHM.DE",
+      "sym": "rhm-etr",
+      "name": "Rheinmetall AG",
+      "pct": -5.21,
+      "short": "Langus ~5%: kasumivõtt ja Citi TKMS-i alandamine tõmbasid kaitsesektorit",
+      "text": "Aktiencheck'i turuülevaate järgi ettevõtte teadet täna polnud; langust seostati kasumi fikseerimisega pärast teisipäevast tõusu ning Citigroupi TKMS-i soovituse alandamisega (Buy → Neutral), mis survestas kogu kaitsesektorit (Renk, Hensoldt langesid samuti). Seos on tõenäoline.",
+      "sources": [
+        {
+          "title": "Aktiencheck 16.12.2026",
+          "url": "https://aktiencheck.de/artikel/warum-faellt-rheinmetall-aktie-heute-16-dezember-2026"
+        },
+        {
+          "title": "MarketScreener",
+          "url": "https://www.marketscreener.com/news/winners-losers-renishaw-lifts-outlook-defence-stocks-retreat-ce7850dfd18df225"
+        }
+      ],
+      "at": "2026-12-16T17:07:30Z"
+    },
+    {
+      "fmp": "EYE",
+      "sym": "eye",
+      "name": "National Vision Holdings, Inc.",
+      "pct": 5.07,
+      "short": "Tõus ~5%; võimalik seos 15.12 investoripäevaga",
+      "text": "National Vision pidas 15. detsembril investori- ja analüütikupäeva (Unified Commerce kasvustrateegia). Tõus võib sellega seotud olla, kuid allikas ei seo tänast liikumist otse teatega ega analüütikute reaktsiooniga.",
+      "sources": [
+        {
+          "title": "National Vision pressiteade (Business Wire)",
+          "url": "https://www.businesswire.com/news/home/20261215552930/en/National-Vision-Unveils-Unified-Commerce-Vision-to-Set-a-New-Standard-in-Optical-Retail/"
+        }
+      ],
+      "at": "2026-12-16T17:07:30Z"
     }
   ]
 }
