@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "updated": "2026-12-16T17:07:30Z",
+  "updated": "2026-12-16T20:06:48Z",
   "items": [
     {
       "fmp": "RSW.L",
@@ -25,7 +25,7 @@
       "fmp": "TRMB",
       "sym": "trmb",
       "name": "Trimble Inc.",
-      "pct": 9.21,
+      "pct": 9.48,
       "short": "Tõus ~9%: müüb transpordi-/logistikaüksused 2,2 mld $ eest, uus 1,7 mld $ tagasiost",
       "text": "Trimble teatas 15. detsembri õhtul lepingutest müüa kogu Transportation & Logistics segment kahes tehingus kokku 2,2 mld USD sularahas ning volitas uue 1,7 mld USD aktsiate tagasiostuprogrammi (kuni 2028). Ettevõte keskendub edaspidi ehitustehnoloogiale. Seos tänase tõusuga on väga tõenäoline; CFO sõnul vähendab tulude ajastuse nihe 2027. aasta käivet ja kasumit ca 90 mln $ võrra, kuid efektiivsus kompenseerib suurema osa.",
       "sources": [
@@ -56,6 +56,16 @@
       "at": "2026-12-16T17:07:30Z"
     },
     {
+      "fmp": "MLCO",
+      "sym": "mlco",
+      "name": "Melco Resorts & Entertainment",
+      "pct": -7.7,
+      "short": "Langus ~7,7%: konkreetset põhjust tänastest allikatest ei leidnud",
+      "text": "Melco ADR langes täna USA-s ligikaudu 7,7% (3,78 USD). Tänaseid ettevõttespetsiifilisi uudiseid ega analüütikute sammu ei õnnestunud leida, seega põhjust ei saa kindlalt väita. Tõenäoliselt on tegemist Macau kasiinosektori üldise survega, kuid seda tänased allikad ei kinnita.",
+      "sources": [],
+      "at": "2026-12-16T20:06:48Z"
+    },
+    {
       "fmp": "2145.HK",
       "sym": "2145-hk",
       "name": "Shanghai Chicmax Cosmetics Co., Ltd. Class H",
@@ -71,6 +81,21 @@
       "at": "2026-12-16T09:07:06Z"
     },
     {
+      "fmp": "EYE",
+      "sym": "eye",
+      "name": "National Vision Holdings, Inc.",
+      "pct": 7.48,
+      "short": "Tõus ~5%; võimalik seos 15.12 investoripäevaga",
+      "text": "National Vision pidas 15. detsembril investori- ja analüütikupäeva (Unified Commerce kasvustrateegia). Tõus võib sellega seotud olla, kuid allikas ei seo tänast liikumist otse teatega ega analüütikute reaktsiooniga.",
+      "sources": [
+        {
+          "title": "National Vision pressiteade (Business Wire)",
+          "url": "https://www.businesswire.com/news/home/20261215552930/en/National-Vision-Unveils-Unified-Commerce-Vision-to-Set-a-New-Standard-in-Optical-Retail/"
+        }
+      ],
+      "at": "2026-12-16T17:07:30Z"
+    },
+    {
       "fmp": "ARHVF",
       "sym": "arch-no",
       "name": "Archer Limited",
@@ -79,6 +104,31 @@
       "text": "Täna ei leidnud Archeri kohta uut ettevõtteteadet. Märkus: USA OTC noteering (ARHVF) kauplus oli ainult 100 aktsiaga, seega liikumine ei pruugi peegeldada Oslo põhikauplemist; tähendus on piiratud.",
       "sources": [],
       "at": "2026-12-16T17:07:30Z"
+    },
+    {
+      "fmp": "GNRC",
+      "sym": "gnrc",
+      "name": "Generac Holdings Inc.",
+      "pct": 6.7,
+      "short": "Tõus ~5%; täna konkreetset põhjust ei leidnud",
+      "text": "Tänast ettevõtte- või analüütikuteadet tõusu kohta ei leidnud. Generac on varem tõusnud andmekeskuste nõudluse ootuste najal, kuid seost tänase liikumisega ei saa allikaga kinnitada.",
+      "sources": [],
+      "at": "2026-12-16T17:07:30Z"
+    },
+    {
+      "fmp": "TATT",
+      "sym": "tatt",
+      "name": "TAT Technologies Ltd.",
+      "pct": 6.39,
+      "short": "Tõus ~6%: jätkab esmaspäeval teatatud 264 mln $ TurbineAero APU-ärioste järel",
+      "text": "TAT Technologies teatas 14. detsembril, et ostab TurbineAero APU MRO äri 264 mln USD eest, mis teeb ettevõttest ühe juhtiva sõltumatu APU järelturu tegija; aktsia tõusis sel päeval umbes 8%. Tänane ~6% tõus on tõenäoliselt selle uudise jätk, kuid tänast uut päästikut ei leidnud, seega seos on kaudne.",
+      "sources": [
+        {
+          "title": "GuruFocus: TAT Technologies stock jumping on $264M APU business deal",
+          "url": "https://www.gurufocus.com/news/9254968/why-tat-technologies-tatt-stock-is-jumping-today-264m-apu-business-deal"
+        }
+      ],
+      "at": "2026-12-16T20:06:48Z"
     },
     {
       "fmp": "BUR.L",
@@ -101,14 +151,19 @@
       "at": "2026-12-16T17:07:30Z"
     },
     {
-      "fmp": "GNRC",
-      "sym": "gnrc",
-      "name": "Generac Holdings Inc.",
-      "pct": 5.45,
-      "short": "Tõus ~5%; täna konkreetset põhjust ei leidnud",
-      "text": "Tänast ettevõtte- või analüütikuteadet tõusu kohta ei leidnud. Generac on varem tõusnud andmekeskuste nõudluse ootuste najal, kuid seost tänase liikumisega ei saa allikaga kinnitada.",
-      "sources": [],
-      "at": "2026-12-16T17:07:30Z"
+      "fmp": "CALX",
+      "sym": "calx",
+      "name": "Calix, Inc.",
+      "pct": 5.46,
+      "short": "Tõus ~5%: konkreetset põhjust tänastest allikatest ei leidnud",
+      "text": "Calix tõusis täna USA-s umbes 5,5% (31,19 USD), pärast eilset madalaimat taset (päeva madalaim 29,51 oli ühtlasi aasta madalaim). Tänaseid ettevõttespetsiifilisi uudiseid ei leidnud; tegu võib olla tehnilise põrkega ja üldise tehnoloogiasektori tõusuga (Nasdaq +1,2%), kuid see on oletus.",
+      "sources": [
+        {
+          "title": "Benzinga: tech-led market rally 16.12.2026",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64207576/broadcom-stock-is-gaining-wednesday-whats-going-on-2"
+        }
+      ],
+      "at": "2026-12-16T20:06:48Z"
     },
     {
       "fmp": "AVAV",
@@ -124,6 +179,21 @@
         }
       ],
       "at": "2026-12-16T17:07:30Z"
+    },
+    {
+      "fmp": "ECG",
+      "sym": "ecg",
+      "name": "Everus Construction Group",
+      "pct": 5.39,
+      "short": "Tõus ~5%: uudist ei leidnud; samal päeval tõusid ka taristu-/elektriehituse kaaslased",
+      "text": "Everus tõusis täna USA-s umbes 5,4% (85,45 USD). Ettevõttespetsiifilist uudist ei leidnud; ainus värske märge on Wall Street Zeni reitingu tõstmine 13. detsembril, mis ei seleta tõusu. Samal päeval tõusid ka sarnased elektri- ja taristuehitajad (MasTec +3,7%, MYR Group +3,4%, Nextpower +4,0%), mis viitab sektoritõusule.",
+      "sources": [
+        {
+          "title": "MarketBeat: Everus raised to Strong-Buy at Wall Street Zen",
+          "url": "https://www.marketbeat.com/instant-alerts/analyst-everus-construction-group-nyse-ecg-stock-rating-raised-to-strong-buy-at-wall-street-zen-2026-12-13/"
+        }
+      ],
+      "at": "2026-12-16T20:06:48Z"
     },
     {
       "fmp": "9896.HK",
@@ -155,19 +225,52 @@
       "at": "2026-12-16T17:07:30Z"
     },
     {
-      "fmp": "EYE",
-      "sym": "eye",
-      "name": "National Vision Holdings, Inc.",
-      "pct": 5.07,
-      "short": "Tõus ~5%; võimalik seos 15.12 investoripäevaga",
-      "text": "National Vision pidas 15. detsembril investori- ja analüütikupäeva (Unified Commerce kasvustrateegia). Tõus võib sellega seotud olla, kuid allikas ei seo tänast liikumist otse teatega ega analüütikute reaktsiooniga.",
+      "fmp": "NVMI",
+      "sym": "nvmi",
+      "name": "Nova Ltd.",
+      "pct": 5.17,
+      "short": "Tõus ~5%: pooljuhtide sektori tõus (Oracle tulemused, USA–Hiina kiibikoostöö teated)",
+      "text": "Nova tõusis täna ligi 5%, kui pooljuhtide aktsiad rallisid: Oracle'i oodatust paremad tulemused taastasid usu AI-kulutustesse ja Hiina riigimeedia teatel leppisid Trump ja Xi kokku kiibisektori koostöös (Valge Maja ei ole kinnitanud). Ettevõttespetsiifilist uudist ei leidnud, seos sektoritõusuga on tõenäoline.",
       "sources": [
         {
-          "title": "National Vision pressiteade (Business Wire)",
-          "url": "https://www.businesswire.com/news/home/20261215552930/en/National-Vision-Unveils-Unified-Commerce-Vision-to-Set-a-New-Standard-in-Optical-Retail/"
+          "title": "Benzinga: Broadcom is gaining Wednesday (16.12.2026)",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64207576/broadcom-stock-is-gaining-wednesday-whats-going-on-2"
+        },
+        {
+          "title": "AOL: Semiconductor stocks rise after China says Trump vowed to cooperate in chip sector",
+          "url": "https://www.aol.com/articles/semiconductor-stocks-rise-china-says-134537000.html"
         }
       ],
-      "at": "2026-12-16T17:07:30Z"
+      "at": "2026-12-16T20:06:48Z"
+    },
+    {
+      "fmp": "MWH",
+      "sym": "mwh",
+      "name": "SOLV Energy, Inc.",
+      "pct": 5.15,
+      "short": "Tõus ~5%: uudist ei leidnud; elektri-/taristuehituse kaaslased tõusid samuti",
+      "text": "SOLV Energy tõusis täna USA-s umbes 5,2% (27,77 USD). Tänast ettevõttespetsiifilist uudist ei leidnud. Samal päeval tõusid ka sarnased ehitajad ja taastuvenergia taristu nimed (MasTec +3,7%, MYR Group +3,4%, Nextpower +4,0%), seega on tõenäoliselt tegu sektoriliikumisega.",
+      "sources": [],
+      "at": "2026-12-16T20:06:48Z"
+    },
+    {
+      "fmp": "NXPI",
+      "sym": "nxpi",
+      "name": "NXP Semiconductors NV",
+      "pct": 5.14,
+      "short": "Tõus ~5%: pooljuhtide sektori tõus (Oracle, USA–Hiina kiibikoostöö)",
+      "text": "NXP tõusis täna umbes 5,1% (254,08 USD) koos teiste kiibiaktsiatega: Oracle'i tulemused taastasid AI-kulutuste usku ja Hiina riigimeedia teatel leppisid Trump ja Xi kokku kiibikoostöös (kinnitamata). NXP-spetsiifilist uudist ei leidnud, seos sektoritõusuga on tõenäoline.",
+      "sources": [
+        {
+          "title": "Benzinga: Broadcom is gaining Wednesday (16.12.2026)",
+          "url": "https://www.benzinga.com/markets/tech/26/12/64207576/broadcom-stock-is-gaining-wednesday-whats-going-on-2"
+        },
+        {
+          "title": "AOL: Semiconductor stocks rise after China says Trump vowed to cooperate in chip sector",
+          "url": "https://www.aol.com/articles/semiconductor-stocks-rise-china-says-134537000.html"
+        }
+      ],
+      "at": "2026-12-16T20:06:48Z"
     }
   ]
 }
