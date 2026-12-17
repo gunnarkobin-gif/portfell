@@ -1,27 +1,27 @@
 {
   "date": "2026-12-17",
-  "updated": "2026-12-17T09:06:50Z",
+  "updated": "2026-12-17T17:11:57Z",
   "items": [
     {
       "fmp": "GREEN.ST",
       "sym": "green-se",
       "name": "Green Landscaping Group AB",
-      "pct": -22.35,
-      "short": "Langus ~22%: tänast konkreetset põhjust ei leidnud; taustaks 452 mln kr aktsiaemissioon",
-      "text": "Tänase languse kohta ei leidnud ma ühtegi täna avaldatud allikat. Taustaks: ettevõte kuulutas 23. novembril välja ca 452 mln SEK suuruse aktsiaemissiooni hinnaga 8 SEK (36,8% allahindlus TERP-ist), märkimisperiood algab 22. detsembril; võlakoormus oli Q3 lõpus 3,9x EBITDA. Seos tänase liikumisega on tõenäoline (emissiooniga seotud müügisurve), kuid kinnitamata.",
+      "pct": -27.16,
+      "short": "Langus ~27%: tänast põhjust ei leidnud; taustaks 452 mln kr aktsiaemissioon",
+      "text": "Tänase languse kohta ei leidnud ma ühtegi täna avaldatud allikat. Taustaks: 19. novembril teatati ca 452 mln SEK suurusest märkeõigustega emissioonist hinnaga 8 SEK aktsia kohta (aktsia sulgus eelmisel päeval 17,32 kroonil) ja kurss oli juba eelnevalt langenud umbes 60%. Seos tänase liikumisega on tõenäoline (emissioonisurve), kuid kinnitamata.",
       "sources": [
         {
-          "title": "Placera: Green Landscaping tar in 452 Mkr efter kursraset",
-          "url": "https://placera.se/nyheter/green-landscaping-tar-in-452-mkr-efter-kursraset-2026-11-23"
+          "title": "EFN: Emissionsras i kursfloppen",
+          "url": "https://efn.se/emissionsras-i-kursfloppen"
         }
       ],
-      "at": "2026-12-17T09:06:50Z"
+      "at": "2026-12-17T17:11:57Z"
     },
     {
       "fmp": "HUBN.SW",
       "sym": "hubn-ch",
       "name": "Huber + Suhner AG",
-      "pct": 5.75,
+      "pct": 5.5,
       "short": "Tõus ~6%: täna avaldatud konkreetset põhjust ei leidnud",
       "text": "Täna avaldatud ettevõttespetsiifilist uudist ei leidnud. Taustaks: 7. detsembril tõstis AlphaValue/Baader Europe soovituse Sell'ilt Reduce'ile ja sihthinna 144-lt 157 CHF-ile ning aktsia on eelnevalt kasu saanud andmekeskuste optilise kommutaatori (Polatis) ootustest. Seos tänase tõusuga on kinnitamata.",
       "sources": [
@@ -51,6 +51,160 @@
       "text": "Täna avaldatud ettevõtte pressiteadet ega muud uudist ei leidnud, mis tõusu selgitaks. Põhjus on teadmata; liikumine võib olla turupõhine.",
       "sources": [],
       "at": "2026-12-17T09:06:50Z"
+    },
+    {
+      "fmp": "CE",
+      "sym": "ce",
+      "name": "Celanese Corporation",
+      "pct": 8.87,
+      "short": "Tõus ~9%: eilne investoripäev – 2027 vaba rahavoog $700–800 mln",
+      "text": "Eile (16. dets) avaldatud kokkuvõtte järgi ootab Celanese 2027. aastaks 700–800 mln USD vaba rahavoogu ja AI-andmekeskuste nõudlus kasvatab Engineered Materials segmenti. See on tõenäoline tõusu põhjus, kuid allikas on eilne ja seost hinnaliikumisega otseselt ei kinnitatud.",
+      "sources": [
+        {
+          "title": "Motley Fool: Celanese 3 Key Takeaways",
+          "url": "https://www.fool.com/earnings/takeaways/2026/12/16/celanese-3-key-takeaways-for-long-term-investors/"
+        }
+      ],
+      "at": "2026-12-17T17:11:57Z"
+    },
+    {
+      "fmp": "MAMA",
+      "sym": "mama",
+      "name": "Mama's Creations, Inc.",
+      "pct": 7.64,
+      "short": "Tõus ~7,6%: tänast põhjust ei leidnud; taustaks varasem langus nõrga marginaali tõttu",
+      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat. Taustaks: aktsia langes varem, kui ettevõte teatas 15,1% brutomarginaalist ja East Rutherfordi tehase probleemidest; täna on tõenäoliselt tegu tagasipõrkega, kuid see on oletus.",
+      "sources": [
+        {
+          "title": "PRNewswire: MAMA Securities Investigation Notice",
+          "url": "https://www.prnewswire.com/news-releases/mamas-creations-inc-mama-securities-investigation-notice---levi--korsinsky-302968894.html"
+        }
+      ],
+      "at": "2026-12-17T17:11:57Z"
+    },
+    {
+      "fmp": "MTZ",
+      "sym": "mtz",
+      "name": "MasTec, Inc.",
+      "pct": 7.21,
+      "short": "Tõus ~7%: konkreetset põhjust ei leidnud",
+      "text": "Tänast ettevõttespetsiifilist uudist ega usaldusväärset allikat ei leidnud. Kursi tõusu põhjus jääb selgusetuks; sama päeva rahaline taust (kiibisektori tõus) ei seleta infrastruktuuriettevõtte liikumist.",
+      "sources": [],
+      "at": "2026-12-17T17:11:57Z"
+    },
+    {
+      "fmp": "CRL.MI",
+      "sym": "crl-mil",
+      "name": "Carel Industries SpA",
+      "pct": 6.87,
+      "short": "Tõus ~7%: täna avaldatud põhjust ei leidnud",
+      "text": "Täna avaldatud uudist Carel Industriesi kohta ei leidnud. Põhjus jääb selgusetuks.",
+      "sources": [],
+      "at": "2026-12-17T17:11:57Z"
+    },
+    {
+      "fmp": "NXPI",
+      "sym": "nxpi",
+      "name": "NXP Semiconductors NV",
+      "pct": 6.19,
+      "short": "Tõus ~6%: tõenäoliselt kiibisektori ralli, ettevõttespetsiifilist uudist ei leidnud",
+      "text": "Ettevõttespetsiifilist uudist täna ei leidnud. Kiibiaktsiad tõusid täna laialdaselt (Nvidia +7,8%, AMD +6,3%, Intel +5,4%), mis on tõenäoline taust, kuid NXP-d allikas otseselt ei maini.",
+      "sources": [
+        {
+          "title": "Invezz: Dow Jones rises as chip stocks rally, Nvidia gains 7%",
+          "url": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/"
+        }
+      ],
+      "at": "2026-12-17T17:11:57Z"
+    },
+    {
+      "fmp": "BUR.L",
+      "sym": "bur-lon",
+      "name": "Burford Capital Limited",
+      "pct": 5.92,
+      "short": "Tõus ~6%: täna avaldatud põhjust ei leidnud",
+      "text": "Täna avaldatud uudist Burfordi kohta ei leidnud. Põhjus jääb selgusetuks.",
+      "sources": [],
+      "at": "2026-12-17T17:11:57Z"
+    },
+    {
+      "fmp": "GFS",
+      "sym": "gfs",
+      "name": "GlobalFoundries Inc.",
+      "pct": 5.91,
+      "short": "Tõus ~6%: tõenäoliselt kiibisektori ralli, ettevõttespetsiifilist uudist ei leidnud",
+      "text": "Ettevõttespetsiifilist uudist täna ei leidnud. Kiibisektor tõusis täna laialdaselt (Nvidia +7,8%, AMD +6,3%, Intel +5,4%), mis on tõenäoline taust, kuid GlobalFoundriesit allikas otseselt ei maini.",
+      "sources": [
+        {
+          "title": "Invezz: Dow Jones rises as chip stocks rally, Nvidia gains 7%",
+          "url": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/"
+        }
+      ],
+      "at": "2026-12-17T17:11:57Z"
+    },
+    {
+      "fmp": "AVGO",
+      "sym": "avgo",
+      "name": "Broadcom Inc.",
+      "pct": 5.83,
+      "short": "Tõus ~6%: kiibiaktsiate ralli; eelmise kvartali AI-tulemused toetavad",
+      "text": "Kiibiaktsiad rallisid täna teist päeva (Nvidia +7,8%, AMD +6,3%), mille taustal tõusis ka Broadcom. Broadcomi viimase kvartali AI-tulu oli 22,3 mrd USD (+245% a/a) ja 2027. majandusaasta AI-tulu prognoos tõsteti 125 mrd USD-ni; need on varasemad uudised. Seos on sektoritasandil tõenäoline.",
+      "sources": [
+        {
+          "title": "Invezz: Dow Jones rises as chip stocks rally, Nvidia gains 7%",
+          "url": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/"
+        },
+        {
+          "title": "Motley Fool: Great News for Broadcom Stock Investors",
+          "url": "https://www.fool.com/investing/2026/12/17/great-news-for-broadcom-stock-investors/"
+        }
+      ],
+      "at": "2026-12-17T17:11:57Z"
+    },
+    {
+      "fmp": "ENR.DE",
+      "sym": "enr-etr",
+      "name": "Siemens Energy AG",
+      "pct": 5.65,
+      "short": "Tõus ~6%: tagasipõrge languse järel, tellimuste portfell ja AI-ootused",
+      "text": "Finanznachrichteni artikli järgi on tõus tagasipõrge hiljutisest languse perioodist, mil AI-andmekeskuste rahastamise mure oli aktsiat survestanud; investorid viitavad rekordilisele tellimuste portfellile ja kasvueesmärkidele. Täna avaldatud ettevõttespetsiifilist uudist ei leidnud, seos on tõlgenduslik.",
+      "sources": [
+        {
+          "title": "Finanznachrichten: Siemens-Energy-Aktie im Aufwind",
+          "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70416243-siemens-energy-aktie-im-aufwind-ist-die-talfahrt-jetzt-vorbei-088.htm"
+        }
+      ],
+      "at": "2026-12-17T17:11:57Z"
+    },
+    {
+      "fmp": "AVAV",
+      "sym": "avav",
+      "name": "AeroVironment, Inc.",
+      "pct": 5.57,
+      "short": "Tõus ~5,6%: täna avaldatud põhjust ei leidnud",
+      "text": "Täna avaldatud ettevõttespetsiifilist uudist ei leidnud. Eile kirjutas Zacks droonisektorist ja AeroVironmenti Õhuväe LOBO-lepingust, kuid see ei selgita kindlalt tänast liikumist.",
+      "sources": [
+        {
+          "title": "Zacks: How Is AVAV Advancing Its Role in Orbital Battlespace Optimization?",
+          "url": "https://www.zacks.com/stock/news/3046245/how-is-avav-advancing-its-role-in-orbital-battlespace-optimization"
+        }
+      ],
+      "at": "2026-12-17T17:11:57Z"
+    },
+    {
+      "fmp": "BFF.MI",
+      "sym": "bff-mil",
+      "name": "BFF Bank SpA",
+      "pct": -5.57,
+      "short": "Langus ~5,6%: kapitalinõuded, Cerberuse leping allkirjastamata, indeksist väljumine",
+      "text": "Eilse (16. dets) allika järgi langes BFF 9% uuele ajalooliselt madalale tasemele: Cerberusega kapitalisüsti leping pole allkirjastatud, võimalik kuni 500 mln euro suurune kapitali tõstmine (ca kolmekordne turuväärtus) lubab tugevat lahjendust ning aktsia lahkub 18. dets FTSE Italia Mid Cap indeksist. Täna avaldatud uut uudist ei leidnud; jätkuv surve on tõenäoline.",
+      "sources": [
+        {
+          "title": "Economia Italia: Azioni BFF 17 Dic.",
+          "url": "https://finanza.economia-italia.com/azioni-bff-17-dicembre-2026"
+        }
+      ],
+      "at": "2026-12-17T17:11:57Z"
     }
   ]
 }
