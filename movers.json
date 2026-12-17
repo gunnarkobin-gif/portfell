@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated": "2026-12-17T17:11:57Z",
+  "updated": "2026-12-17T20:11:33Z",
   "items": [
     {
       "fmp": "GREEN.ST",
@@ -18,39 +18,19 @@
       "at": "2026-12-17T17:11:57Z"
     },
     {
-      "fmp": "HUBN.SW",
-      "sym": "hubn-ch",
-      "name": "Huber + Suhner AG",
-      "pct": 5.5,
-      "short": "Tõus ~6%: täna avaldatud konkreetset põhjust ei leidnud",
-      "text": "Täna avaldatud ettevõttespetsiifilist uudist ei leidnud. Taustaks: 7. detsembril tõstis AlphaValue/Baader Europe soovituse Sell'ilt Reduce'ile ja sihthinna 144-lt 157 CHF-ile ning aktsia on eelnevalt kasu saanud andmekeskuste optilise kommutaatori (Polatis) ootustest. Seos tänase tõusuga on kinnitamata.",
+      "fmp": "MAMA",
+      "sym": "mama",
+      "name": "Mama's Creations, Inc.",
+      "pct": 9.09,
+      "short": "Tõus ~7,6%: tänast põhjust ei leidnud; taustaks varasem langus nõrga marginaali tõttu",
+      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat. Taustaks: aktsia langes varem, kui ettevõte teatas 15,1% brutomarginaalist ja East Rutherfordi tehase probleemidest; täna on tõenäoliselt tegu tagasipõrkega, kuid see on oletus.",
       "sources": [
         {
-          "title": "MarketScreener: AlphaValue/Baader Europe tõstab Huber+Suhneri soovituse",
-          "url": "https://ch.marketscreener.com/boerse-nachrichten/huber-suhner-alphavalue-baader-europe-stuft-von-sell-auf-reduce-hoch-und-erhoeht-das-kursziel-von-14-ce7851d3db8cf72c"
+          "title": "PRNewswire: MAMA Securities Investigation Notice",
+          "url": "https://www.prnewswire.com/news-releases/mamas-creations-inc-mama-securities-investigation-notice---levi--korsinsky-302968894.html"
         }
       ],
-      "at": "2026-12-17T09:06:50Z"
-    },
-    {
-      "fmp": "9698.HK",
-      "sym": "9698-hk",
-      "name": "GDS Holdings Ltd.",
-      "pct": 5.53,
-      "short": "Tõus ~5,5%: konkreetset põhjust ei leidnud",
-      "text": "Täna avaldatud ettevõttespetsiifilist uudist ei leidnud ning allikad tõusu põhjust ei selgita. Tõenäoliselt on tegu andmekeskuste sektori üldise liikumisega või kauplemisest tuleneva kõikumisega, kuid see on kinnitamata.",
-      "sources": [],
-      "at": "2026-12-17T09:06:50Z"
-    },
-    {
-      "fmp": "ANOD-B.ST",
-      "sym": "anod.b-se",
-      "name": "Addnode Group AB Class B",
-      "pct": 5.04,
-      "short": "Tõus ~5%: konkreetset põhjust ei leidnud",
-      "text": "Täna avaldatud ettevõtte pressiteadet ega muud uudist ei leidnud, mis tõusu selgitaks. Põhjus on teadmata; liikumine võib olla turupõhine.",
-      "sources": [],
-      "at": "2026-12-17T09:06:50Z"
+      "at": "2026-12-17T17:11:57Z"
     },
     {
       "fmp": "CE",
@@ -68,28 +48,52 @@
       "at": "2026-12-17T17:11:57Z"
     },
     {
-      "fmp": "MAMA",
-      "sym": "mama",
-      "name": "Mama's Creations, Inc.",
-      "pct": 7.64,
-      "short": "Tõus ~7,6%: tänast põhjust ei leidnud; taustaks varasem langus nõrga marginaali tõttu",
-      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat. Taustaks: aktsia langes varem, kui ettevõte teatas 15,1% brutomarginaalist ja East Rutherfordi tehase probleemidest; täna on tõenäoliselt tegu tagasipõrkega, kuid see on oletus.",
+      "fmp": "GFS",
+      "sym": "gfs",
+      "name": "GlobalFoundries Inc.",
+      "pct": 7.16,
+      "short": "Tõus ~6%: tõenäoliselt kiibisektori ralli, ettevõttespetsiifilist uudist ei leidnud",
+      "text": "Ettevõttespetsiifilist uudist täna ei leidnud. Kiibisektor tõusis täna laialdaselt (Nvidia +7,8%, AMD +6,3%, Intel +5,4%), mis on tõenäoline taust, kuid GlobalFoundriesit allikas otseselt ei maini.",
       "sources": [
         {
-          "title": "PRNewswire: MAMA Securities Investigation Notice",
-          "url": "https://www.prnewswire.com/news-releases/mamas-creations-inc-mama-securities-investigation-notice---levi--korsinsky-302968894.html"
+          "title": "Invezz: Dow Jones rises as chip stocks rally, Nvidia gains 7%",
+          "url": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/"
         }
       ],
       "at": "2026-12-17T17:11:57Z"
     },
     {
-      "fmp": "MTZ",
-      "sym": "mtz",
-      "name": "MasTec, Inc.",
-      "pct": 7.21,
-      "short": "Tõus ~7%: konkreetset põhjust ei leidnud",
-      "text": "Tänast ettevõttespetsiifilist uudist ega usaldusväärset allikat ei leidnud. Kursi tõusu põhjus jääb selgusetuks; sama päeva rahaline taust (kiibisektori tõus) ei seleta infrastruktuuriettevõtte liikumist.",
-      "sources": [],
+      "fmp": "AVGO",
+      "sym": "avgo",
+      "name": "Broadcom Inc.",
+      "pct": 7.16,
+      "short": "Tõus ~6%: kiibiaktsiate ralli; eelmise kvartali AI-tulemused toetavad",
+      "text": "Kiibiaktsiad rallisid täna teist päeva (Nvidia +7,8%, AMD +6,3%), mille taustal tõusis ka Broadcom. Broadcomi viimase kvartali AI-tulu oli 22,3 mrd USD (+245% a/a) ja 2027. majandusaasta AI-tulu prognoos tõsteti 125 mrd USD-ni; need on varasemad uudised. Seos on sektoritasandil tõenäoline.",
+      "sources": [
+        {
+          "title": "Invezz: Dow Jones rises as chip stocks rally, Nvidia gains 7%",
+          "url": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/"
+        },
+        {
+          "title": "Motley Fool: Great News for Broadcom Stock Investors",
+          "url": "https://www.fool.com/investing/2026/12/17/great-news-for-broadcom-stock-investors/"
+        }
+      ],
+      "at": "2026-12-17T17:11:57Z"
+    },
+    {
+      "fmp": "AVAV",
+      "sym": "avav",
+      "name": "AeroVironment, Inc.",
+      "pct": 6.98,
+      "short": "Tõus ~5,6%: täna avaldatud põhjust ei leidnud",
+      "text": "Täna avaldatud ettevõttespetsiifilist uudist ei leidnud. Eile kirjutas Zacks droonisektorist ja AeroVironmenti Õhuväe LOBO-lepingust, kuid see ei selgita kindlalt tänast liikumist.",
+      "sources": [
+        {
+          "title": "Zacks: How Is AVAV Advancing Its Role in Orbital Battlespace Optimization?",
+          "url": "https://www.zacks.com/stock/news/3046245/how-is-avav-advancing-its-role-in-orbital-battlespace-optimization"
+        }
+      ],
       "at": "2026-12-17T17:11:57Z"
     },
     {
@@ -103,10 +107,20 @@
       "at": "2026-12-17T17:11:57Z"
     },
     {
+      "fmp": "MTZ",
+      "sym": "mtz",
+      "name": "MasTec, Inc.",
+      "pct": 6.79,
+      "short": "Tõus ~7%: konkreetset põhjust ei leidnud",
+      "text": "Tänast ettevõttespetsiifilist uudist ega usaldusväärset allikat ei leidnud. Kursi tõusu põhjus jääb selgusetuks; sama päeva rahaline taust (kiibisektori tõus) ei seleta infrastruktuuriettevõtte liikumist.",
+      "sources": [],
+      "at": "2026-12-17T17:11:57Z"
+    },
+    {
       "fmp": "NXPI",
       "sym": "nxpi",
       "name": "NXP Semiconductors NV",
-      "pct": 6.19,
+      "pct": 6.75,
       "short": "Tõus ~6%: tõenäoliselt kiibisektori ralli, ettevõttespetsiifilist uudist ei leidnud",
       "text": "Ettevõttespetsiifilist uudist täna ei leidnud. Kiibiaktsiad tõusid täna laialdaselt (Nvidia +7,8%, AMD +6,3%, Intel +5,4%), mis on tõenäoline taust, kuid NXP-d allikas otseselt ei maini.",
       "sources": [
@@ -128,38 +142,19 @@
       "at": "2026-12-17T17:11:57Z"
     },
     {
-      "fmp": "GFS",
-      "sym": "gfs",
-      "name": "GlobalFoundries Inc.",
-      "pct": 5.91,
-      "short": "Tõus ~6%: tõenäoliselt kiibisektori ralli, ettevõttespetsiifilist uudist ei leidnud",
-      "text": "Ettevõttespetsiifilist uudist täna ei leidnud. Kiibisektor tõusis täna laialdaselt (Nvidia +7,8%, AMD +6,3%, Intel +5,4%), mis on tõenäoline taust, kuid GlobalFoundriesit allikas otseselt ei maini.",
+      "fmp": "MYRG",
+      "sym": "myrg",
+      "name": "MYR Group Inc.",
+      "pct": 5.88,
+      "short": "Tõus ~5,9%: täna avaldatud põhjust ei leidnud",
+      "text": "Tänast tõusu seletavat ettevõttespetsiifilist uudist ei leidnud; viimased artiklid (16. dets) käsitlevad vaid 2027. aasta kasvuväljavaadet ja andmekeskuste taristu ekspositsiooni. Võimalik seos andmekeskuste/elektritaristu teemaga on oletus, mida allikad täna ei kinnita.",
       "sources": [
         {
-          "title": "Invezz: Dow Jones rises as chip stocks rally, Nvidia gains 7%",
-          "url": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/"
+          "title": "Zacks: Comfort Systems vs. MYR Group (16.12)",
+          "url": "https://www.zacks.com/stock/news/3046482/comfort-systems-vs-myr-group-which-data-center-stock-is-the-better-buy"
         }
       ],
-      "at": "2026-12-17T17:11:57Z"
-    },
-    {
-      "fmp": "AVGO",
-      "sym": "avgo",
-      "name": "Broadcom Inc.",
-      "pct": 5.83,
-      "short": "Tõus ~6%: kiibiaktsiate ralli; eelmise kvartali AI-tulemused toetavad",
-      "text": "Kiibiaktsiad rallisid täna teist päeva (Nvidia +7,8%, AMD +6,3%), mille taustal tõusis ka Broadcom. Broadcomi viimase kvartali AI-tulu oli 22,3 mrd USD (+245% a/a) ja 2027. majandusaasta AI-tulu prognoos tõsteti 125 mrd USD-ni; need on varasemad uudised. Seos on sektoritasandil tõenäoline.",
-      "sources": [
-        {
-          "title": "Invezz: Dow Jones rises as chip stocks rally, Nvidia gains 7%",
-          "url": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/"
-        },
-        {
-          "title": "Motley Fool: Great News for Broadcom Stock Investors",
-          "url": "https://www.fool.com/investing/2026/12/17/great-news-for-broadcom-stock-investors/"
-        }
-      ],
-      "at": "2026-12-17T17:11:57Z"
+      "at": "2026-12-17T20:11:33Z"
     },
     {
       "fmp": "ENR.DE",
@@ -177,19 +172,34 @@
       "at": "2026-12-17T17:11:57Z"
     },
     {
-      "fmp": "AVAV",
-      "sym": "avav",
-      "name": "AeroVironment, Inc.",
-      "pct": 5.57,
+      "fmp": "MWH",
+      "sym": "mwh",
+      "name": "SOLV Energy Inc Class A",
+      "pct": 5.65,
       "short": "Tõus ~5,6%: täna avaldatud põhjust ei leidnud",
-      "text": "Täna avaldatud ettevõttespetsiifilist uudist ei leidnud. Eile kirjutas Zacks droonisektorist ja AeroVironmenti Õhuväe LOBO-lepingust, kuid see ei selgita kindlalt tänast liikumist.",
+      "text": "SOLV Energy tõusis täna 5,6%, kuid tänast põhjust ei leidnud. Taustaks: ettevõte on hiljuti teinud avaliku aktsiaemissiooni, kuid sellel pole tänase liikumisega kinnitatud seost.",
       "sources": [
         {
-          "title": "Zacks: How Is AVAV Advancing Its Role in Orbital Battlespace Optimization?",
-          "url": "https://www.zacks.com/stock/news/3046245/how-is-avav-advancing-its-role-in-orbital-battlespace-optimization"
+          "title": "Finviz: SOLV Energy announces closing of public offering",
+          "url": "https://finviz.com/news/432543/solv-energy-announces-closing-of-public-offering-of-class-a-common-stock-and-full-exercise-of-underwriters-option-to-purchase-additional-shares"
         }
       ],
-      "at": "2026-12-17T17:11:57Z"
+      "at": "2026-12-17T20:11:33Z"
+    },
+    {
+      "fmp": "KEYS",
+      "sym": "keys",
+      "name": "Keysight Technologies Inc",
+      "pct": 5.59,
+      "short": "Tõus ~5,6%: täna ettevõttespetsiifilist hinnatõusu põhjust ei leidnud",
+      "text": "Täna avaldatud uudised (EL küberkerksuse seaduse sertifitseerimisüksuse loomine, CES 2027 kava) ei seleta 5,6% tõusu. Võimalik, et liikumine on seotud laiema AI/kiibisektori ralliga, kuid täna avaldatud allikas seda ei kinnita.",
+      "sources": [
+        {
+          "title": "Business Wire: Keysight Establishes Certification Body (EU Cyber Resilience Act)",
+          "url": "https://www.businesswire.com/news/home/20261217171831/en/Keysight-Establishes-Certification-Body-to-Support-EU-Cyber-Resilience-Act-Conformity-Assessment/"
+        }
+      ],
+      "at": "2026-12-17T20:11:33Z"
     },
     {
       "fmp": "BFF.MI",
@@ -205,6 +215,120 @@
         }
       ],
       "at": "2026-12-17T17:11:57Z"
+    },
+    {
+      "fmp": "9698.HK",
+      "sym": "9698-hk",
+      "name": "GDS Holdings Ltd.",
+      "pct": 5.53,
+      "short": "Tõus ~5,5%: konkreetset põhjust ei leidnud",
+      "text": "Täna avaldatud ettevõttespetsiifilist uudist ei leidnud ning allikad tõusu põhjust ei selgita. Tõenäoliselt on tegu andmekeskuste sektori üldise liikumisega või kauplemisest tuleneva kõikumisega, kuid see on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-17T09:06:50Z"
+    },
+    {
+      "fmp": "AXON",
+      "sym": "axon",
+      "name": "Axon Enterprise Inc",
+      "pct": 5.53,
+      "short": "Tõus ~5,5%: täna uudis droonide (DFR) programmide kohta; seos tõusuga ebaselge",
+      "text": "Axon teatas täna, et sadu õiguskaitseasutusi on võtnud kasutusele Skydio droonidega töötavad Axon Air Drone as First Responder programmid, mis vähendavad prioriteetse reageerimise aega kuni 65%. See võib olla tõusu taustaks, kuid ühtegi allikat, mis seoks uudise otse hinnaliikumisega, ei leidnud – seos on ebakindel.",
+      "sources": [
+        {
+          "title": "PRNewswire: First on Scene – Axon Air Drone as First Responder",
+          "url": "https://www.prnewswire.com/news-releases/first-on-scene-axon-air-drone-as-first-responder-programs-cutting-response-times-up-to-65-302969900.html"
+        }
+      ],
+      "at": "2026-12-17T20:11:33Z"
+    },
+    {
+      "fmp": "HUBN.SW",
+      "sym": "hubn-ch",
+      "name": "Huber + Suhner AG",
+      "pct": 5.5,
+      "short": "Tõus ~6%: täna avaldatud konkreetset põhjust ei leidnud",
+      "text": "Täna avaldatud ettevõttespetsiifilist uudist ei leidnud. Taustaks: 7. detsembril tõstis AlphaValue/Baader Europe soovituse Sell'ilt Reduce'ile ja sihthinna 144-lt 157 CHF-ile ning aktsia on eelnevalt kasu saanud andmekeskuste optilise kommutaatori (Polatis) ootustest. Seos tänase tõusuga on kinnitamata.",
+      "sources": [
+        {
+          "title": "MarketScreener: AlphaValue/Baader Europe tõstab Huber+Suhneri soovituse",
+          "url": "https://ch.marketscreener.com/boerse-nachrichten/huber-suhner-alphavalue-baader-europe-stuft-von-sell-auf-reduce-hoch-und-erhoeht-das-kursziel-von-14-ce7851d3db8cf72c"
+        }
+      ],
+      "at": "2026-12-17T09:06:50Z"
+    },
+    {
+      "fmp": "MKSI",
+      "sym": "mksi",
+      "name": "MKS Inc.",
+      "pct": 5.48,
+      "short": "Tõus ~5,5%: investoripäeva sihid – 2031. a käive $9,5 mld ja EPS $42, AI-nõudlus",
+      "text": "MKS tutvustas investoripäeval sihti jõuda 2031. aastaks $9,5 miljardi aastakäibe ja $42 aktsiakasumini, tuues põhjuseks tehisintellekti taristu kasvava nõudluse kiibitootmise ja pakendamise järele. Uudis ilmus täna ning sobib ajaliselt hinnatõusuga, kuid otsest seost tõusuga allikad ei kinnita – tõenäoline, mitte kindel.",
+      "sources": [
+        {
+          "title": "MarketBeat: MKS Targets $9.5 Billion in Revenue by 2031",
+          "url": "https://www.marketbeat.com/instant-alerts/event-mks-targets-95-billion-in-revenue-by-2031-as-ai-fuels-chip-equipment-demand-2026-12-17/"
+        },
+        {
+          "title": "MarketBeat: MKS Sees AI Driving Demand for Lasers, Chemistry and Advanced Chip Packaging",
+          "url": "https://www.marketbeat.com/instant-alerts/event-mks-sees-ai-driving-demand-for-lasers-chemistry-and-advanced-chip-packaging-2026-12-17/"
+        }
+      ],
+      "at": "2026-12-17T20:11:33Z"
+    },
+    {
+      "fmp": "AMRC",
+      "sym": "amrc",
+      "name": "Ameresco, Inc. Class A",
+      "pct": 5.38,
+      "short": "Tõus ~5,4%: täna avaldatud põhjust ei leidnud",
+      "text": "Ameresco tõusis täna 5,4%, kuid tänast põhjust ei leidnud. Ainus värske uudis (16. dets) oli Klickitat Valley Health päikesekarpide ja soojuspumpade projektide valmimine, mis ei seleta sellist tõusu.",
+      "sources": [
+        {
+          "title": "Business Wire: Ameresco and Klickitat Valley Health (16.12)",
+          "url": "https://www.businesswire.com/news/home/20261216887314/en/Ameresco-and-Klickitat-Valley-Health-Announce-Completion-of-Solar-Carport-and-Ground-Source-Heat-Pump-Projects/"
+        }
+      ],
+      "at": "2026-12-17T20:11:33Z"
+    },
+    {
+      "fmp": "CDNS",
+      "sym": "cdns",
+      "name": "Cadence Design Systems, Inc.",
+      "pct": 5.2,
+      "short": "Tõus ~5,2%: täna Renesase AI-agentide tulemuste uudis; seos tõusuga ebaselge",
+      "text": "Cadence avaldas täna Renesase hinnangu, mille järgi nende tehisintellekti agendid vähendasid inseneritööd 6153 tunnilt 398 tunnile (-94%, 119 kasutusjuhtu). Uudis võis tõusu toetada, kuid otsest kinnitust hinnaliikumise põhjuse kohta allikatest ei leidnud; võimalik on ka laiem tarkvara- ja kiibisektori liikumine.",
+      "sources": [
+        {
+          "title": "Business Wire: Cadence Agentic AI Delivers Major Engineering Productivity Gains for Renesas",
+          "url": "https://www.businesswire.com/news/home/20261216560266/en/Cadence-Agentic-AI-Delivers-Major-Engineering-Productivity-Gains-for-Renesas-Automotive-Designs/"
+        }
+      ],
+      "at": "2026-12-17T20:11:33Z"
+    },
+    {
+      "fmp": "DYVOX.ST",
+      "sym": "dyvox-se",
+      "name": "Dynavox Group AB",
+      "pct": 5.17,
+      "short": "Tõus ~5,2%: täna avaldatud põhjust ei leidnud",
+      "text": "Dynavox tõusis Stockholmis täna 5,2% (84,4 kr). Tänast põhjust ei leidnud; viimane teadaolev ettevõtte teade on 2026. a III kvartali vahearuanne, mis tänast liikumist ei seleta.",
+      "sources": [
+        {
+          "title": "Inderes: Dynavox Group interim report third quarter 2026",
+          "url": "https://www.inderes.dk/releases/dynavox-group-interim-report-third-quarter-2026"
+        }
+      ],
+      "at": "2026-12-17T20:11:33Z"
+    },
+    {
+      "fmp": "ANOD-B.ST",
+      "sym": "anod.b-se",
+      "name": "Addnode Group AB Class B",
+      "pct": 5.04,
+      "short": "Tõus ~5%: konkreetset põhjust ei leidnud",
+      "text": "Täna avaldatud ettevõtte pressiteadet ega muud uudist ei leidnud, mis tõusu selgitaks. Põhjus on teadmata; liikumine võib olla turupõhine.",
+      "sources": [],
+      "at": "2026-12-17T09:06:50Z"
     }
   ]
 }
