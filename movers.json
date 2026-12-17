@@ -1,276 +1,56 @@
 {
-  "date": "2026-12-16",
-  "updated": "2026-12-16T20:06:48Z",
+  "date": "2026-12-17",
+  "updated": "2026-12-17T09:06:50Z",
   "items": [
     {
-      "fmp": "RSW.L",
-      "sym": "rsw-lon",
-      "name": "Renishaw plc",
-      "pct": 12.11,
-      "short": "Tõus ~12%: tõstis käibekasvu ootust (>30%) ja marginaali prognoosi",
-      "text": "Renishaw teatas kauplemisülevaates, et eeldab selle majandusaasta käibekasvuks üle 30% (eelmisel aastal 816 mln £) ning korrigeeritud tegevusmarginaaliks keskmiselt 20ndate keskel (varem 19%); nõudlus on tugev pooljuhtide ning lennunduse ja kaitse valdkonnas. Teade ületab turu konsensuse ning on tänase tõusu tõenäoline põhjus (FTSE 250 suurim tõusja).",
+      "fmp": "GREEN.ST",
+      "sym": "green-se",
+      "name": "Green Landscaping Group AB",
+      "pct": -22.35,
+      "short": "Langus ~22%: tänast konkreetset põhjust ei leidnud; taustaks 452 mln kr aktsiaemissioon",
+      "text": "Tänase languse kohta ei leidnud ma ühtegi täna avaldatud allikat. Taustaks: ettevõte kuulutas 23. novembril välja ca 452 mln SEK suuruse aktsiaemissiooni hinnaga 8 SEK (36,8% allahindlus TERP-ist), märkimisperiood algab 22. detsembril; võlakoormus oli Q3 lõpus 3,9x EBITDA. Seos tänase liikumisega on tõenäoline (emissiooniga seotud müügisurve), kuid kinnitamata.",
       "sources": [
         {
-          "title": "MarketScreener: Renishaw lifts outlook",
-          "url": "https://www.marketscreener.com/news/winners-losers-renishaw-lifts-outlook-defence-stocks-retreat-ce7850dfd18df225"
-        },
-        {
-          "title": "Stockopedia daily report 16.12.2026",
-          "url": "https://www.stockopedia.com/content/daily-stock-market-report-2026-12-16-1062766/"
+          "title": "Placera: Green Landscaping tar in 452 Mkr efter kursraset",
+          "url": "https://placera.se/nyheter/green-landscaping-tar-in-452-mkr-efter-kursraset-2026-11-23"
         }
       ],
-      "at": "2026-12-16T17:07:30Z"
+      "at": "2026-12-17T09:06:50Z"
     },
     {
-      "fmp": "TRMB",
-      "sym": "trmb",
-      "name": "Trimble Inc.",
-      "pct": 9.48,
-      "short": "Tõus ~9%: müüb transpordi-/logistikaüksused 2,2 mld $ eest, uus 1,7 mld $ tagasiost",
-      "text": "Trimble teatas 15. detsembri õhtul lepingutest müüa kogu Transportation & Logistics segment kahes tehingus kokku 2,2 mld USD sularahas ning volitas uue 1,7 mld USD aktsiate tagasiostuprogrammi (kuni 2028). Ettevõte keskendub edaspidi ehitustehnoloogiale. Seos tänase tõusuga on väga tõenäoline; CFO sõnul vähendab tulude ajastuse nihe 2027. aasta käivet ja kasumit ca 90 mln $ võrra, kuid efektiivsus kompenseerib suurema osa.",
+      "fmp": "HUBN.SW",
+      "sym": "hubn-ch",
+      "name": "Huber + Suhner AG",
+      "pct": 5.75,
+      "short": "Tõus ~6%: täna avaldatud konkreetset põhjust ei leidnud",
+      "text": "Täna avaldatud ettevõttespetsiifilist uudist ei leidnud. Taustaks: 7. detsembril tõstis AlphaValue/Baader Europe soovituse Sell'ilt Reduce'ile ja sihthinna 144-lt 157 CHF-ile ning aktsia on eelnevalt kasu saanud andmekeskuste optilise kommutaatori (Polatis) ootustest. Seos tänase tõusuga on kinnitamata.",
       "sources": [
         {
-          "title": "Trimble pressiteade (PRNewswire)",
-          "url": "https://www.prnewswire.com/news-releases/trimble-accelerates-growth-as-a-global-construction-technology-leader-with-2-2-billion-sale-of-transportation--logistics-segment-302968375.html"
-        },
-        {
-          "title": "MarketBeat: Trimble flags $90M revenue shift",
-          "url": "https://www.marketbeat.com/instant-alerts/event-trimble-flags-90-million-revenue-shift-sees-efficiencies-cushioning-2027-profit-impact-2026-12-16/"
+          "title": "MarketScreener: AlphaValue/Baader Europe tõstab Huber+Suhneri soovituse",
+          "url": "https://ch.marketscreener.com/boerse-nachrichten/huber-suhner-alphavalue-baader-europe-stuft-von-sell-auf-reduce-hoch-und-erhoeht-das-kursziel-von-14-ce7851d3db8cf72c"
         }
       ],
-      "at": "2026-12-16T17:07:30Z"
+      "at": "2026-12-17T09:06:50Z"
     },
     {
-      "fmp": "BFF.MI",
-      "sym": "bff-mil",
-      "name": "BFF Bank SpA",
-      "pct": -9.17,
-      "short": "Langus ~9%; täna uut teadet ei leidnud, taustaks Cerberuse läbirääkimised",
-      "text": "Täna konkreetset ettevõtteteadet ega allikat languse põhjuse kohta ei leidnud. Taustaks: 9. detsembri Reutersi aruande järgi on läbirääkimised Cerberusega kapitali tugevdamiseks keerulised ja kapitaliemissioon võib kasvada 400 mln eurolt 500 mln euroni (lahjendus), aktsia oli ajaloolise madala lähedal. Seos tänase langusega on tõenäoline, kuid kinnitamata.",
-      "sources": [
-        {
-          "title": "Reuters/Investing.com Italia 9.12.2026",
-          "url": "https://it.investing.com/news/stock-market-news/borsa-milano-bff-in-calo-su-trattativa-difficile-con-cerberus-e-ipotesi-aumento-piu-ampio-3682232"
-        }
-      ],
-      "at": "2026-12-16T17:07:30Z"
-    },
-    {
-      "fmp": "MLCO",
-      "sym": "mlco",
-      "name": "Melco Resorts & Entertainment",
-      "pct": -7.7,
-      "short": "Langus ~7,7%: konkreetset põhjust tänastest allikatest ei leidnud",
-      "text": "Melco ADR langes täna USA-s ligikaudu 7,7% (3,78 USD). Tänaseid ettevõttespetsiifilisi uudiseid ega analüütikute sammu ei õnnestunud leida, seega põhjust ei saa kindlalt väita. Tõenäoliselt on tegemist Macau kasiinosektori üldise survega, kuid seda tänased allikad ei kinnita.",
+      "fmp": "9698.HK",
+      "sym": "9698-hk",
+      "name": "GDS Holdings Ltd.",
+      "pct": 5.53,
+      "short": "Tõus ~5,5%: konkreetset põhjust ei leidnud",
+      "text": "Täna avaldatud ettevõttespetsiifilist uudist ei leidnud ning allikad tõusu põhjust ei selgita. Tõenäoliselt on tegu andmekeskuste sektori üldise liikumisega või kauplemisest tuleneva kõikumisega, kuid see on kinnitamata.",
       "sources": [],
-      "at": "2026-12-16T20:06:48Z"
+      "at": "2026-12-17T09:06:50Z"
     },
     {
-      "fmp": "2145.HK",
-      "sym": "2145-hk",
-      "name": "Shanghai Chicmax Cosmetics Co., Ltd. Class H",
-      "pct": -7.49,
-      "short": "Langus ~7,5%; tänase põhjuse kohta allikaid ei leidnud",
-      "text": "Täna avaldatud ettevõttepõhist uudist ega analüütikute sammu, mis langust selgitaks, ei leidnud. Longbridge'i Hongkongi päeva suurimate kaotajate nimekirjas on aktsia -7,49% (käive HK$67,6 mln, aasta algusest ca -66%), kuid põhjust seal ei nimetata. Põhjus on teadmata.",
-      "sources": [
-        {
-          "title": "Longbridge: Top 10 HK Stock Losers (12.16)",
-          "url": "https://longbridge.com/en/news/308904822"
-        }
-      ],
-      "at": "2026-12-16T09:07:06Z"
-    },
-    {
-      "fmp": "EYE",
-      "sym": "eye",
-      "name": "National Vision Holdings, Inc.",
-      "pct": 7.48,
-      "short": "Tõus ~5%; võimalik seos 15.12 investoripäevaga",
-      "text": "National Vision pidas 15. detsembril investori- ja analüütikupäeva (Unified Commerce kasvustrateegia). Tõus võib sellega seotud olla, kuid allikas ei seo tänast liikumist otse teatega ega analüütikute reaktsiooniga.",
-      "sources": [
-        {
-          "title": "National Vision pressiteade (Business Wire)",
-          "url": "https://www.businesswire.com/news/home/20261215552930/en/National-Vision-Unveils-Unified-Commerce-Vision-to-Set-a-New-Standard-in-Optical-Retail/"
-        }
-      ],
-      "at": "2026-12-16T17:07:30Z"
-    },
-    {
-      "fmp": "ARHVF",
-      "sym": "arch-no",
-      "name": "Archer Limited",
-      "pct": -6.98,
-      "short": "Langus ~7%; põhjust ei leidnud (OTC, väga väike käive)",
-      "text": "Täna ei leidnud Archeri kohta uut ettevõtteteadet. Märkus: USA OTC noteering (ARHVF) kauplus oli ainult 100 aktsiaga, seega liikumine ei pruugi peegeldada Oslo põhikauplemist; tähendus on piiratud.",
+      "fmp": "ANOD-B.ST",
+      "sym": "anod.b-se",
+      "name": "Addnode Group AB Class B",
+      "pct": 5.04,
+      "short": "Tõus ~5%: konkreetset põhjust ei leidnud",
+      "text": "Täna avaldatud ettevõtte pressiteadet ega muud uudist ei leidnud, mis tõusu selgitaks. Põhjus on teadmata; liikumine võib olla turupõhine.",
       "sources": [],
-      "at": "2026-12-16T17:07:30Z"
-    },
-    {
-      "fmp": "GNRC",
-      "sym": "gnrc",
-      "name": "Generac Holdings Inc.",
-      "pct": 6.7,
-      "short": "Tõus ~5%; täna konkreetset põhjust ei leidnud",
-      "text": "Tänast ettevõtte- või analüütikuteadet tõusu kohta ei leidnud. Generac on varem tõusnud andmekeskuste nõudluse ootuste najal, kuid seost tänase liikumisega ei saa allikaga kinnitada.",
-      "sources": [],
-      "at": "2026-12-16T17:07:30Z"
-    },
-    {
-      "fmp": "TATT",
-      "sym": "tatt",
-      "name": "TAT Technologies Ltd.",
-      "pct": 6.39,
-      "short": "Tõus ~6%: jätkab esmaspäeval teatatud 264 mln $ TurbineAero APU-ärioste järel",
-      "text": "TAT Technologies teatas 14. detsembril, et ostab TurbineAero APU MRO äri 264 mln USD eest, mis teeb ettevõttest ühe juhtiva sõltumatu APU järelturu tegija; aktsia tõusis sel päeval umbes 8%. Tänane ~6% tõus on tõenäoliselt selle uudise jätk, kuid tänast uut päästikut ei leidnud, seega seos on kaudne.",
-      "sources": [
-        {
-          "title": "GuruFocus: TAT Technologies stock jumping on $264M APU business deal",
-          "url": "https://www.gurufocus.com/news/9254968/why-tat-technologies-tatt-stock-is-jumping-today-264m-apu-business-deal"
-        }
-      ],
-      "at": "2026-12-16T20:06:48Z"
-    },
-    {
-      "fmp": "BUR.L",
-      "sym": "bur-lon",
-      "name": "Burford Capital Limited",
-      "pct": -5.99,
-      "short": "Langus ~6%; tänast põhjust ei leidnud",
-      "text": "Täna ei leidnud Burfordi kohta uut ettevõtteteadet ega kuupäevastatud allikat languse kohta. Aktsia on aastamadalate lähedal (YPF-kohtuasja tagasilöögi taustal varem), kuid seost tänase liikumisega ei saa kinnitada.",
-      "sources": [],
-      "at": "2026-12-16T17:07:30Z"
-    },
-    {
-      "fmp": "DVYSR.ST",
-      "sym": "dvysr-se",
-      "name": "Devyser Diagnostics AB",
-      "pct": -5.46,
-      "short": "Langus ~5,5%; täna uut teadet ei leidnud",
-      "text": "Täna ei leidnud Devyseri kohta uut pressiteadet ega muud allikat languse kohta. Päeva sees oli kõikumine suur (55,6–70 SEK). Põhjust ei oska kinnitada.",
-      "sources": [],
-      "at": "2026-12-16T17:07:30Z"
-    },
-    {
-      "fmp": "CALX",
-      "sym": "calx",
-      "name": "Calix, Inc.",
-      "pct": 5.46,
-      "short": "Tõus ~5%: konkreetset põhjust tänastest allikatest ei leidnud",
-      "text": "Calix tõusis täna USA-s umbes 5,5% (31,19 USD), pärast eilset madalaimat taset (päeva madalaim 29,51 oli ühtlasi aasta madalaim). Tänaseid ettevõttespetsiifilisi uudiseid ei leidnud; tegu võib olla tehnilise põrkega ja üldise tehnoloogiasektori tõusuga (Nasdaq +1,2%), kuid see on oletus.",
-      "sources": [
-        {
-          "title": "Benzinga: tech-led market rally 16.12.2026",
-          "url": "https://www.benzinga.com/markets/tech/26/12/64207576/broadcom-stock-is-gaining-wednesday-whats-going-on-2"
-        }
-      ],
-      "at": "2026-12-16T20:06:48Z"
-    },
-    {
-      "fmp": "AVAV",
-      "sym": "avav",
-      "name": "AeroVironment, Inc.",
-      "pct": -5.44,
-      "short": "Langus ~5,4%; täna konkreetset põhjust ei leidnud",
-      "text": "Tänaseks päevaks ei leidnud AeroVironmenti kohta negatiivset ettevõtteteadet; FMP uudised on neutraalsed/positiivsed (LOBO leping Air Force'iga, P550 MOSA-test). Põhjust ei oska kinnitada; võimalik on laiem kaitse-/droonisektori nõrkus (sama päeva Euroopa kaitseaktsiad langesid), kuid otsest allikat sellele USA aktsia kohta pole.",
-      "sources": [
-        {
-          "title": "FMP/Zacks: AVAV LOBO",
-          "url": "https://www.zacks.com/stock/news/3046245/how-is-avav-advancing-its-role-in-orbital-battlespace-optimization?cid=CS-STOCKNEWSAPI-FT-analyst_blog|quick_take-3046245"
-        }
-      ],
-      "at": "2026-12-16T17:07:30Z"
-    },
-    {
-      "fmp": "ECG",
-      "sym": "ecg",
-      "name": "Everus Construction Group",
-      "pct": 5.39,
-      "short": "Tõus ~5%: uudist ei leidnud; samal päeval tõusid ka taristu-/elektriehituse kaaslased",
-      "text": "Everus tõusis täna USA-s umbes 5,4% (85,45 USD). Ettevõttespetsiifilist uudist ei leidnud; ainus värske märge on Wall Street Zeni reitingu tõstmine 13. detsembril, mis ei seleta tõusu. Samal päeval tõusid ka sarnased elektri- ja taristuehitajad (MasTec +3,7%, MYR Group +3,4%, Nextpower +4,0%), mis viitab sektoritõusule.",
-      "sources": [
-        {
-          "title": "MarketBeat: Everus raised to Strong-Buy at Wall Street Zen",
-          "url": "https://www.marketbeat.com/instant-alerts/analyst-everus-construction-group-nyse-ecg-stock-rating-raised-to-strong-buy-at-wall-street-zen-2026-12-13/"
-        }
-      ],
-      "at": "2026-12-16T20:06:48Z"
-    },
-    {
-      "fmp": "9896.HK",
-      "sym": "9896-hkg",
-      "name": "MINISO Group Holding Ltd.",
-      "pct": -5.28,
-      "short": "Langus ~5%; tänase põhjuse kohta allikaid ei leidnud",
-      "text": "Täna avaldatud ettevõttepõhist uudist, mis langust selgitaks, ei leidnud. Sektori- või turutausta tänase päeva kohta samuti allikaga ei kinnitanud. Põhjus on teadmata.",
-      "sources": [],
-      "at": "2026-12-16T09:07:06Z"
-    },
-    {
-      "fmp": "RHM.DE",
-      "sym": "rhm-etr",
-      "name": "Rheinmetall AG",
-      "pct": -5.21,
-      "short": "Langus ~5%: kasumivõtt ja Citi TKMS-i alandamine tõmbasid kaitsesektorit",
-      "text": "Aktiencheck'i turuülevaate järgi ettevõtte teadet täna polnud; langust seostati kasumi fikseerimisega pärast teisipäevast tõusu ning Citigroupi TKMS-i soovituse alandamisega (Buy → Neutral), mis survestas kogu kaitsesektorit (Renk, Hensoldt langesid samuti). Seos on tõenäoline.",
-      "sources": [
-        {
-          "title": "Aktiencheck 16.12.2026",
-          "url": "https://aktiencheck.de/artikel/warum-faellt-rheinmetall-aktie-heute-16-dezember-2026"
-        },
-        {
-          "title": "MarketScreener",
-          "url": "https://www.marketscreener.com/news/winners-losers-renishaw-lifts-outlook-defence-stocks-retreat-ce7850dfd18df225"
-        }
-      ],
-      "at": "2026-12-16T17:07:30Z"
-    },
-    {
-      "fmp": "NVMI",
-      "sym": "nvmi",
-      "name": "Nova Ltd.",
-      "pct": 5.17,
-      "short": "Tõus ~5%: pooljuhtide sektori tõus (Oracle tulemused, USA–Hiina kiibikoostöö teated)",
-      "text": "Nova tõusis täna ligi 5%, kui pooljuhtide aktsiad rallisid: Oracle'i oodatust paremad tulemused taastasid usu AI-kulutustesse ja Hiina riigimeedia teatel leppisid Trump ja Xi kokku kiibisektori koostöös (Valge Maja ei ole kinnitanud). Ettevõttespetsiifilist uudist ei leidnud, seos sektoritõusuga on tõenäoline.",
-      "sources": [
-        {
-          "title": "Benzinga: Broadcom is gaining Wednesday (16.12.2026)",
-          "url": "https://www.benzinga.com/markets/tech/26/12/64207576/broadcom-stock-is-gaining-wednesday-whats-going-on-2"
-        },
-        {
-          "title": "AOL: Semiconductor stocks rise after China says Trump vowed to cooperate in chip sector",
-          "url": "https://www.aol.com/articles/semiconductor-stocks-rise-china-says-134537000.html"
-        }
-      ],
-      "at": "2026-12-16T20:06:48Z"
-    },
-    {
-      "fmp": "MWH",
-      "sym": "mwh",
-      "name": "SOLV Energy, Inc.",
-      "pct": 5.15,
-      "short": "Tõus ~5%: uudist ei leidnud; elektri-/taristuehituse kaaslased tõusid samuti",
-      "text": "SOLV Energy tõusis täna USA-s umbes 5,2% (27,77 USD). Tänast ettevõttespetsiifilist uudist ei leidnud. Samal päeval tõusid ka sarnased ehitajad ja taastuvenergia taristu nimed (MasTec +3,7%, MYR Group +3,4%, Nextpower +4,0%), seega on tõenäoliselt tegu sektoriliikumisega.",
-      "sources": [],
-      "at": "2026-12-16T20:06:48Z"
-    },
-    {
-      "fmp": "NXPI",
-      "sym": "nxpi",
-      "name": "NXP Semiconductors NV",
-      "pct": 5.14,
-      "short": "Tõus ~5%: pooljuhtide sektori tõus (Oracle, USA–Hiina kiibikoostöö)",
-      "text": "NXP tõusis täna umbes 5,1% (254,08 USD) koos teiste kiibiaktsiatega: Oracle'i tulemused taastasid AI-kulutuste usku ja Hiina riigimeedia teatel leppisid Trump ja Xi kokku kiibikoostöös (kinnitamata). NXP-spetsiifilist uudist ei leidnud, seos sektoritõusuga on tõenäoline.",
-      "sources": [
-        {
-          "title": "Benzinga: Broadcom is gaining Wednesday (16.12.2026)",
-          "url": "https://www.benzinga.com/markets/tech/26/12/64207576/broadcom-stock-is-gaining-wednesday-whats-going-on-2"
-        },
-        {
-          "title": "AOL: Semiconductor stocks rise after China says Trump vowed to cooperate in chip sector",
-          "url": "https://www.aol.com/articles/semiconductor-stocks-rise-china-says-134537000.html"
-        }
-      ],
-      "at": "2026-12-16T20:06:48Z"
+      "at": "2026-12-17T09:06:50Z"
     }
   ]
 }
