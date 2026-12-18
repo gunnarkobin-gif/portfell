@@ -1,12 +1,42 @@
 {
   "date": "2026-12-18",
-  "updated": "2026-12-18T09:06:30Z",
+  "updated": "2026-12-18T17:06:38Z",
   "items": [
+    {
+      "fmp": "COCO",
+      "sym": "coco",
+      "name": "Vita Coco Company, Inc.",
+      "pct": 9.15,
+      "short": "Tõus ~9%: tänast konkreetset põhjust ei leidnud",
+      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudised ja pressiteated olid tühjad ning veebiotsing tõi esile vaid varasemaid lugusid (nt kvartalitulemused). Laiem turg oli täna pigem languses (Micron ja Fedi kommentaaride mõjul), nii et tõus on aktsiaspetsiifiline. Põhjus on kinnitamata.",
+      "sources": [
+        {
+          "title": "FMP general news 18.12.2026",
+          "url": "https://invezz.com/news/2026/12/18/nasdaq-slips-as-micron-forecast-disappoints-and-fed-warns-on-ai-inflation/"
+        }
+      ],
+      "at": "2026-12-18T17:06:38Z"
+    },
+    {
+      "fmp": "VU.PA",
+      "sym": "vu-par",
+      "name": "VusionGroup S.A.",
+      "pct": 8.47,
+      "short": "Tõus ~8%: tänast konkreetset põhjust ei leidnud",
+      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP-s uudiseid polnud ja otsingutulemused olid vanemad (Walmarti leping, poolaasta tulemused). Seost tänase liikumisega ei saa kinnitada. Põhjus on kinnitamata.",
+      "sources": [
+        {
+          "title": "VusionGroup to expand digital solutions across all Walmart U.S. Stores",
+          "url": "https://www.vusion.com/newsroom/vusiongroup-to-expand-digital-solutions-across-all-walmart-us-stores"
+        }
+      ],
+      "at": "2026-12-18T17:06:38Z"
+    },
     {
       "fmp": "DYVOX.ST",
       "sym": "dyvox-se",
       "name": "Dynavox Group AB",
-      "pct": -6.93,
+      "pct": -6.69,
       "short": "Langus ~7%: tänast konkreetset põhjust ei leidnud",
       "text": "Tänase languse kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudised ei andnud tulemust ja veebiotsing tõi esile vaid varasemaid lugusid. Taustaks: aktsia on langenud ka varem pärast 2026. aasta III kvartali tulemusi, kuid seos tänase liikumisega on ebaselge. Põhjus on kinnitamata.",
       "sources": [
@@ -20,6 +50,40 @@
         }
       ],
       "at": "2026-12-18T09:06:30Z"
+    },
+    {
+      "fmp": "VITL",
+      "sym": "vitl",
+      "name": "Vital Farms, Inc.",
+      "pct": 6.37,
+      "short": "Tõus ~6%: tänast konkreetset põhjust ei leidnud",
+      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid ega pressiteateid polnud ja veebiotsing tõi esile vaid varasemaid hinnaliikumisi. Põhjus on kinnitamata.",
+      "sources": [
+        {
+          "title": "FMP general news 18.12.2026",
+          "url": "https://invezz.com/news/2026/12/18/nasdaq-slips-as-micron-forecast-disappoints-and-fed-warns-on-ai-inflation/"
+        }
+      ],
+      "at": "2026-12-18T17:06:38Z"
+    },
+    {
+      "fmp": "AXON",
+      "sym": "axon",
+      "name": "Axon Enterprise Inc",
+      "pct": 5.86,
+      "short": "Tõus ~6%: tänast uudist ei leidnud, eile droonide teade",
+      "text": "Tänase tõusu kohta ei leidnud ma kinnitatud põhjust. Eile (17.12) avaldas Axon pressiteate, et sadu politseiasutusi on võtnud kasutusele Axon Air droonid esmareageerijana (Skydio), kuid seos tänase hinnaliikumisega on kinnitamata. Aktsia on kuu jooksul tõusnud juba umbes 24%.",
+      "sources": [
+        {
+          "title": "First on Scene: Axon Air Drone as First Responder Programs",
+          "url": "https://www.prnewswire.com/news-releases/first-on-scene-axon-air-drone-as-first-responder-programs-cutting-response-times-up-to-65-302969900.html"
+        },
+        {
+          "title": "Axon Just Gained 24% in a Month (TIKR)",
+          "url": "https://www.tikr.com/blog/axon-just-gained-24-in-a-month-while-the-sp-500-fell-take-profits-or-buy-more"
+        }
+      ],
+      "at": "2026-12-18T17:06:38Z"
     }
   ]
 }
