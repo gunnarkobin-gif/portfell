@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T00:21:38Z",
+  "updated": "2026-12-19T00:21:33Z",
   "items": [
     {
       "isin": "USU45709AB58",
@@ -9,7 +9,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-15: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; cbonds/TradingView/deutsche-boerse ei näita kuupäevaga hinda"
+      "note": "uut hinda ei leitud 2026-12-19: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/deutsche-boerse ei näita kuupäevaga hinda"
     },
     {
       "isin": "USU6203KAE48",
@@ -19,7 +19,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-15: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; cbonds/TradingView/deutsche-boerse ei näita kuupäevaga hinda; TradingView MPH 78,5 ilma kuupäevata (ei kasutatud)"
+      "note": "uut hinda ei leitud 2026-12-19: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/deutsche-boerse ei näita kuupäevaga hinda"
     },
     {
       "isin": "USU37027AB27",
@@ -29,15 +29,15 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-15: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; cbonds/TradingView/deutsche-boerse ei näita kuupäevaga hinda"
+      "note": "uut hinda ei leitud 2026-12-19: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/deutsche-boerse ei näita kuupäevaga hinda"
     },
     {
       "isin": "USU98401AE97",
       "name": "Xerox Holdings Corporation 8.875% 30-NOV-2029",
       "price": 10.0,
-      "priceDate": "2026-12-14",
+      "priceDate": "2026-12-15",
       "prevPrice": 10.0,
-      "source": "finanzen.net (Frankfurt FSE 10,00 14.12.2026; hõre turg)",
+      "source": "finanzen.net (Frankfurt FSE 10,00 15.12.2026; hõre turg)",
       "url": "https://www.finanzen.net/anleihen/a3lv8v-xerox-holdings-anleihe"
     },
     {
@@ -48,7 +48,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-15: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; cbonds/TradingView/deutsche-boerse ei näita kuupäevaga hinda"
+      "note": "uut hinda ei leitud 2026-12-19: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/deutsche-boerse ei näita kuupäevaga hinda"
     }
   ]
 }

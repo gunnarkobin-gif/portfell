@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-15T00:21:38Z",
+  "updated": "2026-12-19T00:21:33Z",
   "items": [
     {
       "sym": "obck-etr",
       "name": "Ottobock SE & Co. KGaA",
-      "price": 38.9,
+      "price": 37.8,
       "currency": "EUR",
-      "priceDate": "2026-12-14",
-      "source": "boerse.de (Börse Stuttgart 14.12.2026 21:55; FMP ei kata, OBCK.DE tühi)",
+      "priceDate": "2026-12-18",
+      "source": "boerse.de (Börse Stuttgart 18.12.2026 21:55; FMP ei kata, OBCK.DE tühi)",
       "url": "https://www.boerse.de/realtime-kurse/Ottobock-Aktie/DE000BCK2223"
     }
   ]
