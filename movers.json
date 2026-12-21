@@ -1,104 +1,154 @@
 {
-  "date": "2026-12-18",
-  "updated": "2026-12-18T20:05:58Z",
+  "date": "2026-12-21",
+  "updated": "2026-12-21T17:06:40Z",
   "items": [
     {
-      "fmp": "VU.PA",
-      "sym": "vu-par",
-      "name": "VusionGroup S.A.",
-      "pct": 8.47,
-      "short": "Tõus ~8%: tänast konkreetset põhjust ei leidnud",
-      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP-s uudiseid polnud ja otsingutulemused olid vanemad (Walmarti leping, poolaasta tulemused). Seost tänase liikumisega ei saa kinnitada. Põhjus on kinnitamata.",
+      "fmp": "BFF.MI",
+      "sym": "bff-mil",
+      "name": "BFF Bank SpA",
+      "pct": 56.01,
+      "short": "Tõus ~56%: kapitaliplaan 400 mln €, Cerberus toetab",
+      "text": "Pärast reedest kauplemispeatust tõusis aktsia täna ~56%, kuna juhatus kinnitas 400 mln € kapitali tugevdamise plaani: 96 mln € konverteeritav võlakiri Cerberusele, J.C. Flowersile ja Amcole ning 304 mln € õiguste emissioon 2027. aasta aprillis. Aktsia oli enne seda langenud 52 nädala madalaimale tasemele (0,77 €), seega on osa tõusust ka põrge. Plaan vajab veel aktsionäride ja regulaatorite kinnitust ning lahjendus on suur. Seos hinnaga on kindel.",
       "sources": [
         {
-          "title": "VusionGroup to expand digital solutions across all Walmart U.S. Stores",
-          "url": "https://www.vusion.com/newsroom/vusiongroup-to-expand-digital-solutions-across-all-walmart-us-stores"
-        }
-      ],
-      "at": "2026-12-18T17:06:38Z"
-    },
-    {
-      "fmp": "DYVOX.ST",
-      "sym": "dyvox-se",
-      "name": "Dynavox Group AB",
-      "pct": -6.69,
-      "short": "Langus ~7%: tänast konkreetset põhjust ei leidnud",
-      "text": "Tänase languse kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudised ei andnud tulemust ja veebiotsing tõi esile vaid varasemaid lugusid. Taustaks: aktsia on langenud ka varem pärast 2026. aasta III kvartali tulemusi, kuid seos tänase liikumisega on ebaselge. Põhjus on kinnitamata.",
-      "sources": [
-        {
-          "title": "MarketScreener: Dynavoxi aktsia languse kommentaar",
-          "url": "https://www.marketscreener.com/news/unjustified-decline-in-dynavox-shares-a-shb-reiterates-buy-and-adds-as-new-sector-favorite-ce7d50dcd980fe23"
+          "title": "Benzinga Italia: BFF Bank vola (+56%) dopo l'aumento da 400 milioni con Cerberus",
+          "url": "https://it.benzinga.com/news/italy/stocks/bff-bank-vola-borsa-56-aumento-capitale-400-milioni-cerberus"
         },
         {
-          "title": "Investing.com: Dynavox pärast Q3 2026 tulemusi",
-          "url": "https://in.investing.com/news/stock-market-news/earnings-call-transcript-dynavox-group-falls-16-after-q3-2026-results-93CH-5644415"
+          "title": "Forbes Italia: Azioni Bff Bank volano a Piazza Affari",
+          "url": "https://forbes.it/2026/12/21/azioni-bff-bank-piazza-affari-aumento-di-capitale-piano-cerberus-amco"
         }
       ],
-      "at": "2026-12-18T09:06:30Z"
+      "at": "2026-12-21T17:06:40Z"
     },
     {
       "fmp": "COCO",
       "sym": "coco",
       "name": "Vita Coco Company, Inc.",
-      "pct": 6.66,
-      "short": "Tõus ~9%: tänast konkreetset põhjust ei leidnud",
-      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudised ja pressiteated olid tühjad ning veebiotsing tõi esile vaid varasemaid lugusid (nt kvartalitulemused). Laiem turg oli täna pigem languses (Micron ja Fedi kommentaaride mõjul), nii et tõus on aktsiaspetsiifiline. Põhjus on kinnitamata.",
-      "sources": [
-        {
-          "title": "FMP general news 18.12.2026",
-          "url": "https://invezz.com/news/2026/12/18/nasdaq-slips-as-micron-forecast-disappoints-and-fed-warns-on-ai-inflation/"
-        }
-      ],
-      "at": "2026-12-18T17:06:38Z"
+      "pct": -10.75,
+      "short": "Langus ~11%: tänast konkreetset põhjust ei leidnud",
+      "text": "Tänase languse kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Taustaks: 14. detsembril langes aktsia ~7% pärast müügiprognoosi tõstmist, kuid see ei ole tänane uudis. Põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-21T17:06:40Z"
     },
     {
-      "fmp": "VITL",
-      "sym": "vitl",
-      "name": "Vital Farms, Inc.",
-      "pct": 6.65,
-      "short": "Tõus ~6%: tänast konkreetset põhjust ei leidnud",
-      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid ega pressiteateid polnud ja veebiotsing tõi esile vaid varasemaid hinnaliikumisi. Põhjus on kinnitamata.",
+      "fmp": "9866.HK",
+      "sym": "9866-hk",
+      "name": "NIO Inc. Class A",
+      "pct": 9.94,
+      "short": "Tõus ~10%: tõenäoliselt NIO Day järel, kinnitamata",
+      "text": "NIO aktsia tõusis Hongkongis ~10%. NIO Day oli planeeritud 19. detsembriks ning uue mudeli esitlus võis esmaspäeval huvi tekitada, kuid täna avaldatud allikat, mis liikumise selgelt põhjendaks, ei leidnud. Seos on kinnitamata.",
       "sources": [
         {
-          "title": "FMP general news 18.12.2026",
-          "url": "https://invezz.com/news/2026/12/18/nasdaq-slips-as-micron-forecast-disappoints-and-fed-warns-on-ai-inflation/"
+          "title": "CnEVPost: NIO Day 2026 Dec 19 (uue ET5 Touringu esitlus)",
+          "url": "https://cnevpost.com/2026/11/24/nio-day-2026-dec-19-unveil-new-et5-touring"
         }
       ],
-      "at": "2026-12-18T17:06:38Z"
+      "at": "2026-12-21T17:06:40Z"
     },
     {
-      "fmp": "SSNC",
-      "sym": "ssnc",
-      "name": "SS&C Technologies Holdings, Inc.",
-      "pct": 6.62,
+      "fmp": "BOOT",
+      "sym": "boot",
+      "name": "Boot Barn Holdings, Inc.",
+      "pct": -8.26,
+      "short": "Langus ~8%: tänast konkreetset põhjust ei leidnud",
+      "text": "Tänase languse kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-21T17:06:40Z"
+    },
+    {
+      "fmp": "ELIX.L",
+      "sym": "elix-lon",
+      "name": "Elixirr International Plc",
+      "pct": 7.04,
       "short": "Tõus ~7%: tänast konkreetset põhjust ei leidnud",
-      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudistes olid vaid analüütikute artiklid (Seeking Alpha) aktsia odavast hindamisest ja konsensussihthinnast, mitte uus ettevõttesündmus. Võimalik, et tõus on seotud tehnoloogia- ja tarkvarasektori ostuhuviga, kuid seda allikad ei kinnita. Põhjus on kinnitamata.",
-      "sources": [
-        {
-          "title": "SS&C Technologies: The Market (Incorrectly) Prices An Operations Business Like Disposable Software",
-          "url": "https://seekingalpha.com/article/4978880-ssctech-market-incorrectly-prices-operations-business-like-disposable-software"
-        }
-      ],
-      "at": "2026-12-18T20:05:58Z"
+      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-21T17:06:40Z"
     },
     {
-      "fmp": "AXON",
-      "sym": "axon",
-      "name": "Axon Enterprise Inc",
-      "pct": 5.99,
-      "short": "Tõus ~6%: tänast uudist ei leidnud, eile droonide teade",
-      "text": "Tänase tõusu kohta ei leidnud ma kinnitatud põhjust. Eile (17.12) avaldas Axon pressiteate, et sadu politseiasutusi on võtnud kasutusele Axon Air droonid esmareageerijana (Skydio), kuid seos tänase hinnaliikumisega on kinnitamata. Aktsia on kuu jooksul tõusnud juba umbes 24%.",
+      "fmp": "1357.HK",
+      "sym": "1357-hk",
+      "name": "Meitu, Inc",
+      "pct": 6.97,
+      "short": "Tõus ~7%: tänast konkreetset põhjust ei leidnud",
+      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-21T17:06:40Z"
+    },
+    {
+      "fmp": "VST",
+      "sym": "vst",
+      "name": "Vistra Corp.",
+      "pct": 6.78,
+      "short": "Tõus ~7%: Amazoni tuumaleping ja SMR-projekt Beaver Valleys",
+      "text": "Vistra, Amazon ja X-energy teatasid täna 960 MW väikeste moodulreaktorite (SMR) projektist Vistra Beaver Valley tuumajaamas Pennsylvanias. Amazon ostab jaama elektrit 20 aastat ja aitab rahastada teostatavusuuringut. Mitu allikat seostab aktsia tõusu otseselt selle uudisega, seega seos on tugev.",
       "sources": [
         {
-          "title": "First on Scene: Axon Air Drone as First Responder Programs",
-          "url": "https://www.prnewswire.com/news-releases/first-on-scene-axon-air-drone-as-first-responder-programs-cutting-response-times-up-to-65-302969900.html"
+          "title": "Vistra, Amazon ja X-energy pressiteade (PRNewswire)",
+          "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html"
         },
         {
-          "title": "Axon Just Gained 24% in a Month (TIKR)",
-          "url": "https://www.tikr.com/blog/axon-just-gained-24-in-a-month-while-the-sp-500-fell-take-profits-or-buy-more"
+          "title": "Invezz: X-Energy, Vistra stocks rise as Amazon backs proposed nuclear project",
+          "url": "https://invezz.com/news/2026/12/21/x-energy-vistra-stocks-rise-as-amazon-backs-proposed-nuclear-project/"
         }
       ],
-      "at": "2026-12-18T17:06:38Z"
+      "at": "2026-12-21T17:06:40Z"
+    },
+    {
+      "fmp": "NYXH",
+      "sym": "nyxh-be",
+      "name": "Nyxoah SA",
+      "pct": 6.58,
+      "short": "Tõus ~7%: tänast konkreetset põhjust ei leidnud",
+      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-21T17:06:40Z"
+    },
+    {
+      "fmp": "KGX.DE",
+      "sym": "kgx-etr",
+      "name": "KION GROUP AG",
+      "pct": 5.87,
+      "short": "Tõus ~6%: tänast konkreetset põhjust ei leidnud",
+      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-21T17:06:40Z"
+    },
+    {
+      "fmp": "BHG.ST",
+      "sym": "BHG-SE",
+      "name": "BHG Group AB",
+      "pct": -5.74,
+      "short": "Langus ~6%: tänast konkreetset põhjust ei leidnud",
+      "text": "Tänase languse kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-21T17:06:40Z"
+    },
+    {
+      "fmp": "NVMI",
+      "sym": "nvmi",
+      "name": "Nova Ltd.",
+      "pct": -5.45,
+      "short": "Langus ~5%: põhjust ei kinnitanud, täna juhatuse esimehe vahetus",
+      "text": "Nova teatas täna, et juhatuse esimees Eitan Oppenhaim astub 31. detsembril ametist tagasi, jäädes juhatuse liikmeks. Tegemist on tavapärase juhtimisotsusega ja see ei seleta ilmselt 5% langust. Täna avaldatud sektori- või ettevõttepõhist põhjust ei leidnud; põhjus on kinnitamata.",
+      "sources": [
+        {
+          "title": "Nova Announces Board Leadership Transition (PRNewswire)",
+          "url": "https://www.prnewswire.com/news-releases/nova-announces-board-leadership-transition-302972716.html"
+        }
+      ],
+      "at": "2026-12-21T17:06:40Z"
+    },
+    {
+      "fmp": "ADOC.PA",
+      "sym": "adoc-par",
+      "name": "Adocia SA",
+      "pct": 5.03,
+      "short": "Tõus ~5%: tänast konkreetset põhjust ei leidnud",
+      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-21T17:06:40Z"
     }
   ]
 }
