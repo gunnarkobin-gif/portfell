@@ -1,6 +1,6 @@
 {
   "date": "2026-12-21",
-  "updated": "2026-12-21T17:06:40Z",
+  "updated": "2026-12-21T20:06:29Z",
   "items": [
     {
       "fmp": "BFF.MI",
@@ -25,7 +25,7 @@
       "fmp": "COCO",
       "sym": "coco",
       "name": "Vita Coco Company, Inc.",
-      "pct": -10.75,
+      "pct": -11.8,
       "short": "Langus ~11%: tänast konkreetset põhjust ei leidnud",
       "text": "Tänase languse kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Taustaks: 14. detsembril langes aktsia ~7% pärast müügiprognoosi tõstmist, kuid see ei ole tänane uudis. Põhjus on kinnitamata.",
       "sources": [],
@@ -47,14 +47,29 @@
       "at": "2026-12-21T17:06:40Z"
     },
     {
-      "fmp": "BOOT",
-      "sym": "boot",
-      "name": "Boot Barn Holdings, Inc.",
-      "pct": -8.26,
-      "short": "Langus ~8%: tänast konkreetset põhjust ei leidnud",
-      "text": "Tänase languse kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
+      "fmp": "NYXH",
+      "sym": "nyxh-be",
+      "name": "Nyxoah SA",
+      "pct": 9.15,
+      "short": "Tõus ~7%: tänast konkreetset põhjust ei leidnud",
+      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
       "sources": [],
       "at": "2026-12-21T17:06:40Z"
+    },
+    {
+      "fmp": "CHWY",
+      "sym": "chwy",
+      "name": "Chewy, Inc. Class A",
+      "pct": 7.18,
+      "short": "Tõus ~7%: tänast konkreetset põhjust ei leidnud",
+      "text": "Chewy aktsia tõusis täna ~7% hinnani 28,2 USD. Tänaste allikate seast ei leidnud ettevõttespetsiifilist uudist; leitud selgitused (3. kvartali tulemused ja 1,25 mld USD tagasiostuprogramm) pärinevad 9. detsembrist, mitte tänasest. Põhjus on seega kinnitamata.",
+      "sources": [
+        {
+          "title": "Stocktwits: Why Is CHWY Stock Up Today? (9. dets)",
+          "url": "https://stocktwits.com/news-articles/markets/equity/why-is-chwy-stock-up-today/cN5jzaLR9wn"
+        }
+      ],
+      "at": "2026-12-21T20:06:29Z"
     },
     {
       "fmp": "ELIX.L",
@@ -80,7 +95,7 @@
       "fmp": "VST",
       "sym": "vst",
       "name": "Vistra Corp.",
-      "pct": 6.78,
+      "pct": 6.48,
       "short": "Tõus ~7%: Amazoni tuumaleping ja SMR-projekt Beaver Valleys",
       "text": "Vistra, Amazon ja X-energy teatasid täna 960 MW väikeste moodulreaktorite (SMR) projektist Vistra Beaver Valley tuumajaamas Pennsylvanias. Amazon ostab jaama elektrit 20 aastat ja aitab rahastada teostatavusuuringut. Mitu allikat seostab aktsia tõusu otseselt selle uudisega, seega seos on tugev.",
       "sources": [
@@ -93,16 +108,6 @@
           "url": "https://invezz.com/news/2026/12/21/x-energy-vistra-stocks-rise-as-amazon-backs-proposed-nuclear-project/"
         }
       ],
-      "at": "2026-12-21T17:06:40Z"
-    },
-    {
-      "fmp": "NYXH",
-      "sym": "nyxh-be",
-      "name": "Nyxoah SA",
-      "pct": 6.58,
-      "short": "Tõus ~7%: tänast konkreetset põhjust ei leidnud",
-      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
-      "sources": [],
       "at": "2026-12-21T17:06:40Z"
     },
     {
@@ -129,7 +134,7 @@
       "fmp": "NVMI",
       "sym": "nvmi",
       "name": "Nova Ltd.",
-      "pct": -5.45,
+      "pct": -5.41,
       "short": "Langus ~5%: põhjust ei kinnitanud, täna juhatuse esimehe vahetus",
       "text": "Nova teatas täna, et juhatuse esimees Eitan Oppenhaim astub 31. detsembril ametist tagasi, jäädes juhatuse liikmeks. Tegemist on tavapärase juhtimisotsusega ja see ei seleta ilmselt 5% langust. Täna avaldatud sektori- või ettevõttepõhist põhjust ei leidnud; põhjus on kinnitamata.",
       "sources": [
@@ -149,6 +154,21 @@
       "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
       "sources": [],
       "at": "2026-12-21T17:06:40Z"
+    },
+    {
+      "fmp": "BOOT",
+      "sym": "boot",
+      "name": "Boot Barn Holdings, Inc.",
+      "pct": -5.02,
+      "short": "Langus ~5%: tänast konkreetset põhjust ei leidnud",
+      "text": "Boot Barni aktsia langes täna kauplemise jooksul ~5% (varem täna oli langus ~8%). Tänaseid allikaid, mis märgiks ettevõttespetsiifilist põhjust (tulemused, prognoos, soovitused), ei leidnud. Seos ühegi konkreetse uudisega puudub, seega põhjus on kinnitamata.",
+      "sources": [
+        {
+          "title": "FMP aktsiauudised BOOT",
+          "url": "https://financialmodelingprep.com/"
+        }
+      ],
+      "at": "2026-12-21T20:06:29Z"
     }
   ]
 }
