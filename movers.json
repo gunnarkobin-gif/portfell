@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "updated": "2026-12-22T17:06:38Z",
+  "updated": "2026-12-22T20:06:12Z",
   "items": [
     {
       "fmp": "ADOC.PA",
@@ -26,7 +26,7 @@
       "fmp": "CDNS",
       "sym": "cdns",
       "name": "Cadence Design Systems, Inc.",
-      "pct": -12.02,
+      "pct": -12.83,
       "short": "Kiibisektori müügilaine: USA kiibiekspordi piirangute pakett",
       "text": "Aktsia langes täna ligi 12%. USA Kongress võttis vastu kiibiekspordi piirangute paketi (Esindajatekoda 331–0), mis läheb nüüd president Trumpile; kiibisektor langes täna kõvasti (SMH ca −5%). Cadence ja Synopsys langesid ühes kiibisektoriga (Cadence ca −10% päeva keskel), kuid allikas ei nimeta EDA-tarkvara languse täpset põhjust, seega seos on tõenäoline, mitte kinnitatud.",
       "sources": [
@@ -51,7 +51,7 @@
       "fmp": "NVMI",
       "sym": "nvmi",
       "name": "Nova Ltd.",
-      "pct": -7.51,
+      "pct": -8.46,
       "short": "Kiibiseadmete sektori müük: USA ekspordipiirangute pakett",
       "text": "Aktsia langes täna ~7,5%. USA Kongress võttis vastu kiibiekspordi piirangute paketi (Esindajatekoda 331–0), mis läheb nüüd president Trumpile; kiibisektor langes täna kõvasti (SMH ca −5%). Pakett puudutab ka kiibiseadmeid (MATCH Act), mis kahjustab seadmetootjaid; Novat allikates otse ei mainita, seos on tõenäoline, mitte kinnitatud. Eile teatas Nova ka juhatuse esimehe vahetusest, kuid see ei seleta suurt langust.",
       "sources": [
@@ -70,7 +70,7 @@
       "fmp": "MKSI",
       "sym": "mksi",
       "name": "MKS Inc.",
-      "pct": -7.19,
+      "pct": -5.72,
       "short": "Kiibiseadmete müük: USA ekspordipiirangute pakett",
       "text": "Aktsia langes täna ~7%. USA Kongress võttis vastu kiibiekspordi piirangute paketi (Esindajatekoda 331–0), mis läheb nüüd president Trumpile; kiibisektor langes täna kõvasti (SMH ca −5%). Pakett võib nõuda litsentse ka Hiina tehastes juba olemasolevate seadmete hooldamiseks ning sunnib liitlasi piiranguid kopeerima. Seos on allikatega hästi toetatud.",
       "sources": [
@@ -109,7 +109,7 @@
       "fmp": "AMBA",
       "sym": "amba",
       "name": "Ambarella, Inc.",
-      "pct": -5.73,
+      "pct": -5.68,
       "short": "Kiibisektori müük: USA ekspordipiirangute pakett",
       "text": "Aktsia langes täna ~5,7%. USA Kongress võttis vastu kiibiekspordi piirangute paketi (Esindajatekoda 331–0), mis läheb nüüd president Trumpile; kiibisektor langes täna kõvasti (SMH ca −5%). Ambarellat mainiti allikas koos teiste kiibiaktsiatega (ca −4%); ettevõttespetsiifilist uudist ei leidnud, seos on tõenäoline, mitte kinnitatud.",
       "sources": [
@@ -149,6 +149,21 @@
         }
       ],
       "at": "2026-12-22T17:06:38Z"
+    },
+    {
+      "fmp": "VITL",
+      "sym": "vitl",
+      "name": "Vital Farms, Inc.",
+      "pct": -8.07,
+      "short": "Langus ~8%: tänast konkreetset põhjust ei leidnud",
+      "text": "Aktsia langes täna ligi 8,1% (hind ca 9,08 $). Tänast ettevõttespetsiifilist uudist ma ei leidnud: leitud artiklid käsitlevad varasemaid langusi (nt kolmanda kvartali tulemused), mitte tänast päeva. Põhjust ei saa seega kindlalt väita.",
+      "sources": [
+        {
+          "title": "Why Vital Farms Stock Is Plunging Today",
+          "url": "https://www.aol.com/articles/why-vital-farms-stock-plunging-185059095.html"
+        }
+      ],
+      "at": "2026-12-22T20:06:12Z"
     }
   ]
 }
