@@ -1,174 +1,26 @@
 {
-  "date": "2026-12-21",
-  "updated": "2026-12-21T20:06:29Z",
+  "date": "2026-12-22",
+  "updated": "2026-12-22T09:06:12Z",
   "items": [
-    {
-      "fmp": "BFF.MI",
-      "sym": "bff-mil",
-      "name": "BFF Bank SpA",
-      "pct": 56.01,
-      "short": "Tõus ~56%: kapitaliplaan 400 mln €, Cerberus toetab",
-      "text": "Pärast reedest kauplemispeatust tõusis aktsia täna ~56%, kuna juhatus kinnitas 400 mln € kapitali tugevdamise plaani: 96 mln € konverteeritav võlakiri Cerberusele, J.C. Flowersile ja Amcole ning 304 mln € õiguste emissioon 2027. aasta aprillis. Aktsia oli enne seda langenud 52 nädala madalaimale tasemele (0,77 €), seega on osa tõusust ka põrge. Plaan vajab veel aktsionäride ja regulaatorite kinnitust ning lahjendus on suur. Seos hinnaga on kindel.",
-      "sources": [
-        {
-          "title": "Benzinga Italia: BFF Bank vola (+56%) dopo l'aumento da 400 milioni con Cerberus",
-          "url": "https://it.benzinga.com/news/italy/stocks/bff-bank-vola-borsa-56-aumento-capitale-400-milioni-cerberus"
-        },
-        {
-          "title": "Forbes Italia: Azioni Bff Bank volano a Piazza Affari",
-          "url": "https://forbes.it/2026/12/21/azioni-bff-bank-piazza-affari-aumento-di-capitale-piano-cerberus-amco"
-        }
-      ],
-      "at": "2026-12-21T17:06:40Z"
-    },
-    {
-      "fmp": "COCO",
-      "sym": "coco",
-      "name": "Vita Coco Company, Inc.",
-      "pct": -11.8,
-      "short": "Langus ~11%: tänast konkreetset põhjust ei leidnud",
-      "text": "Tänase languse kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Taustaks: 14. detsembril langes aktsia ~7% pärast müügiprognoosi tõstmist, kuid see ei ole tänane uudis. Põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-12-21T17:06:40Z"
-    },
-    {
-      "fmp": "9866.HK",
-      "sym": "9866-hk",
-      "name": "NIO Inc. Class A",
-      "pct": 9.94,
-      "short": "Tõus ~10%: tõenäoliselt NIO Day järel, kinnitamata",
-      "text": "NIO aktsia tõusis Hongkongis ~10%. NIO Day oli planeeritud 19. detsembriks ning uue mudeli esitlus võis esmaspäeval huvi tekitada, kuid täna avaldatud allikat, mis liikumise selgelt põhjendaks, ei leidnud. Seos on kinnitamata.",
-      "sources": [
-        {
-          "title": "CnEVPost: NIO Day 2026 Dec 19 (uue ET5 Touringu esitlus)",
-          "url": "https://cnevpost.com/2026/11/24/nio-day-2026-dec-19-unveil-new-et5-touring"
-        }
-      ],
-      "at": "2026-12-21T17:06:40Z"
-    },
-    {
-      "fmp": "NYXH",
-      "sym": "nyxh-be",
-      "name": "Nyxoah SA",
-      "pct": 9.15,
-      "short": "Tõus ~7%: tänast konkreetset põhjust ei leidnud",
-      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-12-21T17:06:40Z"
-    },
-    {
-      "fmp": "CHWY",
-      "sym": "chwy",
-      "name": "Chewy, Inc. Class A",
-      "pct": 7.18,
-      "short": "Tõus ~7%: tänast konkreetset põhjust ei leidnud",
-      "text": "Chewy aktsia tõusis täna ~7% hinnani 28,2 USD. Tänaste allikate seast ei leidnud ettevõttespetsiifilist uudist; leitud selgitused (3. kvartali tulemused ja 1,25 mld USD tagasiostuprogramm) pärinevad 9. detsembrist, mitte tänasest. Põhjus on seega kinnitamata.",
-      "sources": [
-        {
-          "title": "Stocktwits: Why Is CHWY Stock Up Today? (9. dets)",
-          "url": "https://stocktwits.com/news-articles/markets/equity/why-is-chwy-stock-up-today/cN5jzaLR9wn"
-        }
-      ],
-      "at": "2026-12-21T20:06:29Z"
-    },
-    {
-      "fmp": "ELIX.L",
-      "sym": "elix-lon",
-      "name": "Elixirr International Plc",
-      "pct": 7.04,
-      "short": "Tõus ~7%: tänast konkreetset põhjust ei leidnud",
-      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-12-21T17:06:40Z"
-    },
-    {
-      "fmp": "1357.HK",
-      "sym": "1357-hk",
-      "name": "Meitu, Inc",
-      "pct": 6.97,
-      "short": "Tõus ~7%: tänast konkreetset põhjust ei leidnud",
-      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-12-21T17:06:40Z"
-    },
-    {
-      "fmp": "VST",
-      "sym": "vst",
-      "name": "Vistra Corp.",
-      "pct": 6.48,
-      "short": "Tõus ~7%: Amazoni tuumaleping ja SMR-projekt Beaver Valleys",
-      "text": "Vistra, Amazon ja X-energy teatasid täna 960 MW väikeste moodulreaktorite (SMR) projektist Vistra Beaver Valley tuumajaamas Pennsylvanias. Amazon ostab jaama elektrit 20 aastat ja aitab rahastada teostatavusuuringut. Mitu allikat seostab aktsia tõusu otseselt selle uudisega, seega seos on tugev.",
-      "sources": [
-        {
-          "title": "Vistra, Amazon ja X-energy pressiteade (PRNewswire)",
-          "url": "https://www.prnewswire.com/news-releases/vistra-amazon-and-x-energy-partner-to-advance-development-of-1-gigawatt-advanced-nuclear-project-in-pjm-302972446.html"
-        },
-        {
-          "title": "Invezz: X-Energy, Vistra stocks rise as Amazon backs proposed nuclear project",
-          "url": "https://invezz.com/news/2026/12/21/x-energy-vistra-stocks-rise-as-amazon-backs-proposed-nuclear-project/"
-        }
-      ],
-      "at": "2026-12-21T17:06:40Z"
-    },
-    {
-      "fmp": "KGX.DE",
-      "sym": "kgx-etr",
-      "name": "KION GROUP AG",
-      "pct": 5.87,
-      "short": "Tõus ~6%: tänast konkreetset põhjust ei leidnud",
-      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-12-21T17:06:40Z"
-    },
-    {
-      "fmp": "BHG.ST",
-      "sym": "BHG-SE",
-      "name": "BHG Group AB",
-      "pct": -5.74,
-      "short": "Langus ~6%: tänast konkreetset põhjust ei leidnud",
-      "text": "Tänase languse kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-12-21T17:06:40Z"
-    },
-    {
-      "fmp": "NVMI",
-      "sym": "nvmi",
-      "name": "Nova Ltd.",
-      "pct": -5.41,
-      "short": "Langus ~5%: põhjust ei kinnitanud, täna juhatuse esimehe vahetus",
-      "text": "Nova teatas täna, et juhatuse esimees Eitan Oppenhaim astub 31. detsembril ametist tagasi, jäädes juhatuse liikmeks. Tegemist on tavapärase juhtimisotsusega ja see ei seleta ilmselt 5% langust. Täna avaldatud sektori- või ettevõttepõhist põhjust ei leidnud; põhjus on kinnitamata.",
-      "sources": [
-        {
-          "title": "Nova Announces Board Leadership Transition (PRNewswire)",
-          "url": "https://www.prnewswire.com/news-releases/nova-announces-board-leadership-transition-302972716.html"
-        }
-      ],
-      "at": "2026-12-21T17:06:40Z"
-    },
     {
       "fmp": "ADOC.PA",
       "sym": "adoc-par",
       "name": "Adocia SA",
-      "pct": 5.03,
-      "short": "Tõus ~5%: tänast konkreetset põhjust ei leidnud",
-      "text": "Tänase tõusu kohta ei leidnud ma ühtegi täna avaldatud allikat: FMP uudiseid polnud ja veebiotsing tõi esile vaid vanemaid lugusid. Põhjus on kinnitamata.",
+      "pct": 5.75,
+      "short": "Tõus ~6%: tänast konkreetset põhjust ei leidnud",
+      "text": "Aktsia tõusis täna ligi 5,8% (hind 3,09 €). Tänast ettevõttespetsiifilist uudist ma ei leidnud ning ka sektori- või turukonteksti kinnitavat allikat polnud. Tegu on väikese biotehnoloogiafirmaga, kus sellised liikumised on sagedased; põhjus on kinnitamata.",
       "sources": [],
-      "at": "2026-12-21T17:06:40Z"
+      "at": "2026-12-22T09:06:12Z"
     },
     {
-      "fmp": "BOOT",
-      "sym": "boot",
-      "name": "Boot Barn Holdings, Inc.",
-      "pct": -5.02,
+      "fmp": "GREEN.ST",
+      "sym": "green-se",
+      "name": "Green Landscaping Group AB",
+      "pct": -5.26,
       "short": "Langus ~5%: tänast konkreetset põhjust ei leidnud",
-      "text": "Boot Barni aktsia langes täna kauplemise jooksul ~5% (varem täna oli langus ~8%). Tänaseid allikaid, mis märgiks ettevõttespetsiifilist põhjust (tulemused, prognoos, soovitused), ei leidnud. Seos ühegi konkreetse uudisega puudub, seega põhjus on kinnitamata.",
-      "sources": [
-        {
-          "title": "FMP aktsiauudised BOOT",
-          "url": "https://financialmodelingprep.com/"
-        }
-      ],
-      "at": "2026-12-21T20:06:29Z"
+      "text": "Aktsia langes täna ligi 5,3% (hind 9,91 SEK). Otsingutest ega uudisvoost ei leidnud ma tänast ettevõttespetsiifilist uudist, mis langust selgitaks. Põhjus on seetõttu kinnitamata ja liikumine võib olla puhtalt turupõhine.",
+      "sources": [],
+      "at": "2026-12-22T09:06:12Z"
     }
   ]
 }
