@@ -1,169 +1,26 @@
 {
-  "date": "2026-12-22",
-  "updated": "2026-12-22T20:06:12Z",
+  "date": "2026-12-23",
+  "updated": "2026-12-23T09:06:02Z",
   "items": [
     {
-      "fmp": "ADOC.PA",
-      "sym": "adoc-par",
-      "name": "Adocia SA",
-      "pct": 5.75,
-      "short": "Tõus ~6%: tänast konkreetset põhjust ei leidnud",
-      "text": "Aktsia tõusis täna ligi 5,8% (hind 3,09 €). Tänast ettevõttespetsiifilist uudist ma ei leidnud ning ka sektori- või turukonteksti kinnitavat allikat polnud. Tegu on väikese biotehnoloogiafirmaga, kus sellised liikumised on sagedased; põhjus on kinnitamata.",
+      "fmp": "SALME.OL",
+      "sym": "salme-no",
+      "name": "Salmon Evolution ASA",
+      "pct": 6.96,
+      "short": "Tõus ~7%: tänast konkreetset põhjust ei leidnud",
+      "text": "Aktsia tõusis täna ligi 7,0% (hind 2,46). Tänast ettevõttespetsiifilist uudist, analüütiku soovitust ega sektoriuudist ma ei leidnud, mis liikumist kinnitaks. Põhjus on kinnitamata.",
       "sources": [],
-      "at": "2026-12-22T09:06:12Z"
+      "at": "2026-12-23T09:06:02Z"
     },
     {
-      "fmp": "GREEN.ST",
-      "sym": "green-se",
-      "name": "Green Landscaping Group AB",
-      "pct": -5.26,
-      "short": "Langus ~5%: tänast konkreetset põhjust ei leidnud",
-      "text": "Aktsia langes täna ligi 5,3% (hind 9,91 SEK). Otsingutest ega uudisvoost ei leidnud ma tänast ettevõttespetsiifilist uudist, mis langust selgitaks. Põhjus on seetõttu kinnitamata ja liikumine võib olla puhtalt turupõhine.",
+      "fmp": "2145.HK",
+      "sym": "2145-hk",
+      "name": "Shanghai Chicmax Cosmetics Co., Ltd. Class H",
+      "pct": 5.28,
+      "short": "Tõus ~5%: tänast konkreetset põhjust ei leidnud",
+      "text": "Aktsia tõusis täna ligi 5,3% (hind 27,14 HKD). Tänast ettevõttespetsiifilist uudist ma ei leidnud ning sektori- või turukonteksti kinnitavat allikat polnud. Põhjus on kinnitamata.",
       "sources": [],
-      "at": "2026-12-22T09:06:12Z"
-    },
-    {
-      "fmp": "CDNS",
-      "sym": "cdns",
-      "name": "Cadence Design Systems, Inc.",
-      "pct": -12.83,
-      "short": "Kiibisektori müügilaine: USA kiibiekspordi piirangute pakett",
-      "text": "Aktsia langes täna ligi 12%. USA Kongress võttis vastu kiibiekspordi piirangute paketi (Esindajatekoda 331–0), mis läheb nüüd president Trumpile; kiibisektor langes täna kõvasti (SMH ca −5%). Cadence ja Synopsys langesid ühes kiibisektoriga (Cadence ca −10% päeva keskel), kuid allikas ei nimeta EDA-tarkvara languse täpset põhjust, seega seos on tõenäoline, mitte kinnitatud.",
-      "sources": [
-        {
-          "title": "Stock Titan: Stock Market Today Live, December 22, 2026",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
-        }
-      ],
-      "at": "2026-12-22T17:06:38Z"
-    },
-    {
-      "fmp": "BFF.MI",
-      "sym": "bff-mil",
-      "name": "BFF Bank SpA",
-      "pct": -8.1,
-      "short": "Langus ~8%: tänast konkreetset põhjust ei leidnud",
-      "text": "Aktsia langes täna umbes 8% (hind 1,18 €). Tänast ettevõttespetsiifilist uudist ei leidnud; otsingutulemused viitavad vaid varasematele langustele sel aastal. Põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-12-22T17:06:38Z"
-    },
-    {
-      "fmp": "NVMI",
-      "sym": "nvmi",
-      "name": "Nova Ltd.",
-      "pct": -8.46,
-      "short": "Kiibiseadmete sektori müük: USA ekspordipiirangute pakett",
-      "text": "Aktsia langes täna ~7,5%. USA Kongress võttis vastu kiibiekspordi piirangute paketi (Esindajatekoda 331–0), mis läheb nüüd president Trumpile; kiibisektor langes täna kõvasti (SMH ca −5%). Pakett puudutab ka kiibiseadmeid (MATCH Act), mis kahjustab seadmetootjaid; Novat allikates otse ei mainita, seos on tõenäoline, mitte kinnitatud. Eile teatas Nova ka juhatuse esimehe vahetusest, kuid see ei seleta suurt langust.",
-      "sources": [
-        {
-          "title": "Stock Titan: Stock Market Today Live, December 22, 2026",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
-        },
-        {
-          "title": "Nova Announces Board Leadership Transition",
-          "url": "https://www.prnewswire.com/news-releases/nova-announces-board-leadership-transition-302972716.html"
-        }
-      ],
-      "at": "2026-12-22T17:06:38Z"
-    },
-    {
-      "fmp": "MKSI",
-      "sym": "mksi",
-      "name": "MKS Inc.",
-      "pct": -5.72,
-      "short": "Kiibiseadmete müük: USA ekspordipiirangute pakett",
-      "text": "Aktsia langes täna ~7%. USA Kongress võttis vastu kiibiekspordi piirangute paketi (Esindajatekoda 331–0), mis läheb nüüd president Trumpile; kiibisektor langes täna kõvasti (SMH ca −5%). Pakett võib nõuda litsentse ka Hiina tehastes juba olemasolevate seadmete hooldamiseks ning sunnib liitlasi piiranguid kopeerima. Seos on allikatega hästi toetatud.",
-      "sources": [
-        {
-          "title": "Kalkine: MKS stock falls 7% as chip export-control bill heads to Trump",
-          "url": "https://kalkine.com/news/technology/mks-nasdaqmksi-stock-falls-7-today-as-chip-export-control-bill-heads-to-trump"
-        },
-        {
-          "title": "Stock Titan: Stock Market Today Live, December 22, 2026",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
-        }
-      ],
-      "at": "2026-12-22T17:06:38Z"
-    },
-    {
-      "fmp": "WSU.DE",
-      "sym": "wsu-etr",
-      "name": "WashTec AG",
-      "pct": -6.77,
-      "short": "Langus ~7%: tänast konkreetset põhjust ei leidnud",
-      "text": "Aktsia langes täna ~6,8% (hind 28,90 €). Tänast ettevõttespetsiifilist uudist ega kinnitatud sektoripõhjust ei leidnud. Põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-12-22T17:06:38Z"
-    },
-    {
-      "fmp": "VER.ST",
-      "sym": "ver-se",
-      "name": "Verve Group Media SE Class A",
-      "pct": 6.23,
-      "short": "Tõus ~6%: tänast konkreetset põhjust ei leidnud",
-      "text": "Aktsia tõusis täna ~6,2% (hind 8,18 SEK). Tänast ettevõttespetsiifilist uudist ei leidnud. Põhjus on kinnitamata.",
-      "sources": [],
-      "at": "2026-12-22T17:06:38Z"
-    },
-    {
-      "fmp": "AMBA",
-      "sym": "amba",
-      "name": "Ambarella, Inc.",
-      "pct": -5.68,
-      "short": "Kiibisektori müük: USA ekspordipiirangute pakett",
-      "text": "Aktsia langes täna ~5,7%. USA Kongress võttis vastu kiibiekspordi piirangute paketi (Esindajatekoda 331–0), mis läheb nüüd president Trumpile; kiibisektor langes täna kõvasti (SMH ca −5%). Ambarellat mainiti allikas koos teiste kiibiaktsiatega (ca −4%); ettevõttespetsiifilist uudist ei leidnud, seos on tõenäoline, mitte kinnitatud.",
-      "sources": [
-        {
-          "title": "Stock Titan: Stock Market Today Live, December 22, 2026",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
-        }
-      ],
-      "at": "2026-12-22T17:06:38Z"
-    },
-    {
-      "fmp": "KEYS",
-      "sym": "keys",
-      "name": "Keysight Technologies Inc",
-      "pct": -5.44,
-      "short": "Tõenäoliselt kiibisektori müügilaine",
-      "text": "Aktsia langes täna ~5,4%. USA Kongress võttis vastu kiibiekspordi piirangute paketi (Esindajatekoda 331–0), mis läheb nüüd president Trumpile; kiibisektor langes täna kõvasti (SMH ca −5%). Keysightit allikates otse ei mainita ja ettevõttespetsiifilist uudist ei leidnud; seos sektoriga on tõenäoline, kuid kinnitamata.",
-      "sources": [
-        {
-          "title": "Stock Titan: Stock Market Today Live, December 22, 2026",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
-        }
-      ],
-      "at": "2026-12-22T17:06:38Z"
-    },
-    {
-      "fmp": "GFS",
-      "sym": "gfs",
-      "name": "GlobalFoundries Inc.",
-      "pct": -5.1,
-      "short": "Tõenäoliselt kiibisektori müügilaine",
-      "text": "Aktsia langes täna ~5,1%. USA Kongress võttis vastu kiibiekspordi piirangute paketi (Esindajatekoda 331–0), mis läheb nüüd president Trumpile; kiibisektor langes täna kõvasti (SMH ca −5%). GlobalFoundriesit allikates otse ei mainita ja ettevõttespetsiifilist uudist ei leidnud; seos sektoriga on tõenäoline, kuid kinnitamata.",
-      "sources": [
-        {
-          "title": "Stock Titan: Stock Market Today Live, December 22, 2026",
-          "url": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
-        }
-      ],
-      "at": "2026-12-22T17:06:38Z"
-    },
-    {
-      "fmp": "VITL",
-      "sym": "vitl",
-      "name": "Vital Farms, Inc.",
-      "pct": -8.07,
-      "short": "Langus ~8%: tänast konkreetset põhjust ei leidnud",
-      "text": "Aktsia langes täna ligi 8,1% (hind ca 9,08 $). Tänast ettevõttespetsiifilist uudist ma ei leidnud: leitud artiklid käsitlevad varasemaid langusi (nt kolmanda kvartali tulemused), mitte tänast päeva. Põhjust ei saa seega kindlalt väita.",
-      "sources": [
-        {
-          "title": "Why Vital Farms Stock Is Plunging Today",
-          "url": "https://www.aol.com/articles/why-vital-farms-stock-plunging-185059095.html"
-        }
-      ],
-      "at": "2026-12-22T20:06:12Z"
+      "at": "2026-12-23T09:06:02Z"
     }
   ]
 }
