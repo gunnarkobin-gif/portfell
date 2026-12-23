@@ -1,16 +1,60 @@
 {
   "date": "2026-12-23",
-  "updated": "2026-12-23T09:06:02Z",
+  "updated": "2026-12-23T17:07:02Z",
   "items": [
     {
       "fmp": "SALME.OL",
       "sym": "salme-no",
       "name": "Salmon Evolution ASA",
-      "pct": 6.96,
-      "short": "Tõus ~7%: tänast konkreetset põhjust ei leidnud",
-      "text": "Aktsia tõusis täna ligi 7,0% (hind 2,46). Tänast ettevõttespetsiifilist uudist, analüütiku soovitust ega sektoriuudist ma ei leidnud, mis liikumist kinnitaks. Põhjus on kinnitamata.",
+      "pct": 8.91,
+      "short": "Tõus ~9%: tänast konkreetset põhjust ei leidnud",
+      "text": "Aktsia tõusis täna ligi 8,9% (hind 2,51). Tänast ettevõttespetsiifilist uudist, analüütiku soovitust ega sektoriuudist ma ei leidnud, mis liikumist kinnitaks. Põhjus on kinnitamata.",
       "sources": [],
       "at": "2026-12-23T09:06:02Z"
+    },
+    {
+      "fmp": "BFF.MI",
+      "sym": "bff-mil",
+      "name": "BFF Bank SpA",
+      "pct": -8.81,
+      "short": "Langus ~9%: Equita langetas sihthinda 1,20 euroni",
+      "text": "Aktsia langes täna ligi 8,8% (hind 1,076 EUR). Itaalia finantsportaali pealkirja järgi langetas Equita täna sihthinna 1,20 euroni, mis on tõenäoline langusepõhjus; artikli sisu ma avada ei saanud. Taust on pikem kriis (üleminek FTSE Small Cap indeksisse 21. detsembril), seega kindlus seose osas on keskmine.",
+      "sources": [
+        {
+          "title": "Azioni BFF 23 Dic.: -8%, Equita taglia il target a 1,20",
+          "url": "https://finanza.economia-italia.com/azioni-bff-23-dicembre-2026"
+        },
+        {
+          "title": "BFF Bank a Piazza Affari: minimo a 0,774 euro, passaggio al FTSE Small Cap",
+          "url": "https://www.sbircialanotizia.it/articoli/2026/12/18/bff-bank-cerberus-worldline-ftse-small-cap-dicembre-2026-m7p3w/"
+        }
+      ],
+      "at": "2026-12-23T17:07:02Z"
+    },
+    {
+      "fmp": "SMCP.PA",
+      "sym": "smcp-par",
+      "name": "SMCP SA",
+      "pct": 5.9,
+      "short": "Tõus ~6%: TP ICAP Midcap kordas ostusoovitust",
+      "text": "Aktsia tõusis täna ligi 5,9% (hind 4,162 EUR). TP ICAP Midcap säilitas ostusoovituse ja leidis, et Prantsusmaa nõrk riideturg ei sega ettevõtte taastumist; hindab aktsiat ca 4x EBIT juures. Soovitus on tõenäoline tõukaja, kuid kogu tõusu see ei pruugi seletada.",
+      "sources": [
+        {
+          "title": "TP ICAP Midcap garde confiance dans le redressement de SMCP",
+          "url": "https://www.optionfinance.fr/info-financiere-en-continu/d/2026-12-23-tp-icap-midcap-garde-confiance-dans-le-redressement-de-smcp.html"
+        }
+      ],
+      "at": "2026-12-23T17:07:02Z"
+    },
+    {
+      "fmp": "AMG.AS",
+      "sym": "amg-ams",
+      "name": "AMG Critical Materials N.V.",
+      "pct": 5.38,
+      "short": "Tõus ~5%: tänast konkreetset põhjust ei leidnud",
+      "text": "Aktsia tõusis täna ligi 5,4% (hind 23,12 EUR). Tänast ettevõttespetsiifilist uudist, analüütiku soovitust ega sektoriuudist ma ei leidnud, mis liikumist kinnitaks. Põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-23T17:07:02Z"
     },
     {
       "fmp": "2145.HK",
