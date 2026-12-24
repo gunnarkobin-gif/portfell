@@ -1,6 +1,6 @@
 {
   "date": "2026-12-24",
-  "updated": "2026-12-24T17:06:16Z",
+  "updated": "2026-12-24T20:06:11Z",
   "items": [
     {
       "fmp": "2590.HK",
@@ -26,7 +26,7 @@
       "fmp": "GNRC",
       "sym": "gnrc",
       "name": "Generac Holdings Inc.",
-      "pct": 7.02,
+      "pct": 6.41,
       "short": "Tõus ~7%: tänast konkreetset põhjust ei leidnud",
       "text": "Aktsia tõusis täna ligi 7% (hind 240,93). Otsingutest ja FMP uudisvoost ei leidnud ma tänast ettevõttespetsiifilist uudist ega analüütiku sammu, mis liikumist kinnitaks. Põhjus on kinnitamata.",
       "sources": [],
@@ -36,7 +36,7 @@
       "fmp": "TPR",
       "sym": "tpr",
       "name": "Tapestry, Inc.",
-      "pct": 5.9,
+      "pct": 5.88,
       "short": "Tõus ~5,9%: tänast konkreetset põhjust ei leidnud",
       "text": "Aktsia tõusis täna ligi 5,9% (hind 130,00). Leitud allikad on kas varasemad või ei kinnita tänast sündmust (2026. a. detsembris vaid üldised ülevaated). Põhjus on kinnitamata.",
       "sources": [],
@@ -51,6 +51,16 @@
       "text": "Aktsia tõusis täna ligi 5,5% (hind 447,05). FMP uudisvoos on vaid eilsed ülevaateartiklid (Dedrone platvormi kasv, võrdlus Monday.com-iga), mis tänast liikumist ei selgita. Põhjus on kinnitamata.",
       "sources": [],
       "at": "2026-12-24T17:06:16Z"
+    },
+    {
+      "fmp": "NYXH",
+      "sym": "nyxh-be",
+      "name": "Nyxoah SA",
+      "pct": -5.9,
+      "short": "Langus ~5,9%: tänast konkreetset põhjust ei leidnud",
+      "text": "Aktsia langes täna ligi 5,9% (hind 0,77 USD). Otsingutest ega FMP uudisvoost ei leidnud ma tänast ettevõttespetsiifilist uudist, mis liikumist selgitaks. Aktsia kaubeldakse väga madalal hinnatasemel, kuid seost tänase languse ja varasemate teadete vahel ei saa kinnitada. Põhjus on kinnitamata.",
+      "sources": [],
+      "at": "2026-12-24T20:06:11Z"
     }
   ]
 }
