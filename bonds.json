@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T00:16:27Z",
+  "updated": "2026-12-26T00:21:50Z",
   "items": [
     {
       "isin": "USU45709AB58",
@@ -9,7 +9,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-22: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds ei näita hinda (tasuline/kuupäevata)"
+      "note": "uut hinda ei leitud 2026-12-26: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/bondblox ei näita hinda (tasuline/kuupäevata)"
     },
     {
       "isin": "USU6203KAE48",
@@ -19,7 +19,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-22: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds ei näita hinda (tasuline/kuupäevata)"
+      "note": "uut hinda ei leitud 2026-12-26: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView näitab 78,509 ilma kuupäevata (vahemälu 07.11.2026) – ei kasutatud; cbonds hinnata"
     },
     {
       "isin": "USU37027AB27",
@@ -29,7 +29,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-22: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds ei näita hinda (tasuline/kuupäevata)"
+      "note": "uut hinda ei leitud 2026-12-26: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/bondblox ei näita hinda (tasuline/kuupäevata)"
     },
     {
       "isin": "USU98401AE97",
@@ -39,7 +39,7 @@
       "prevPrice": 10.0,
       "source": "finanzen.net (Frankfurt FSE 10,00 15.12.2026; hõre turg)",
       "url": "https://www.finanzen.net/anleihen/a3lv8v-xerox-holdings-anleihe",
-      "note": "uut hinda ei leitud 2026-12-22: finanzen.net näitab endiselt 10,00 (FSE 15.12.2026); TradingView ei laadinud"
+      "note": "uut hinda ei leitud 2026-12-26: finanzen.net näitab endiselt 10,00 (FSE 15.12.2026); TradingView 12,50 on vanem (13.11.2026); bondblox/divvydiary kuupäevata"
     },
     {
       "isin": "USP46214AJ49",
@@ -49,7 +49,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-22: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds ei näita hinda (tasuline/kuupäevata)"
+      "note": "uut hinda ei leitud 2026-12-26: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/bondblox ei näita hinda (tasuline/kuupäevata)"
     }
   ]
 }
