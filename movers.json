@@ -1,5 +1,31 @@
 {
-  "date": "2026-12-25",
-  "updated": "2026-12-25T20:05:59Z",
-  "items": []
+  "date": "2026-12-28",
+  "updated": "2026-12-28T09:06:18Z",
+  "items": [
+    {
+      "fmp": "2590.HK",
+      "sym": "2590-hk",
+      "name": "Beijing Geekplus Technology Co., Ltd. Class H",
+      "pct": -10.0,
+      "short": "Langus 10%; täna ettevõttespetsiifilist põhjust ei leitud",
+      "text": "Geekplusi aktsia langes täna Hongkongis umbes 10% (hind 5,985 HKD). Tänaste allikate seast ei leidnud ma tulemuste, prognoosi, analüütikute ega muu ettevõttespetsiifilise uudise kohta, mis languse selgitaks. Põhjus on seetõttu teadmata; tegemist võib olla aasta lõpu vähese likviidsuse ja tehnilise müügiga, kuid seda ükski allikas ei kinnita.",
+      "sources": [],
+      "at": "2026-12-28T09:06:18Z"
+    },
+    {
+      "fmp": "2145.HK",
+      "sym": "2145-hk",
+      "name": "Shanghai Chicmax Cosmetics Co., Ltd. Class H",
+      "pct": -5.3,
+      "short": "Langus 5,3%; täna konkreetset põhjust ei leitud",
+      "text": "Chicmaxi aktsia langes täna Hongkongis ligi 5,3% (hind 27,88 HKD). Tänast ettevõttespetsiifilist uudist ma ei leidnud. Hiina meediast leitud tööstusülevaated (detsembri keskel) mainivad kosmeetikasektori nõrgemat novembri jaemüüki suurte soodusaktsioonide ettevõtmise tõttu, kuid see on vana taust, mitte tänase languse kinnitatud põhjus; seos on nõrk.",
+      "sources": [
+        {
+          "title": "Kosmeetika ja medesteetika sektor: novembri jaemüük (10jqka, 21.12.2026)",
+          "url": "https://stock.10jqka.com.cn/20261221/c683088445.shtml"
+        }
+      ],
+      "at": "2026-12-28T09:06:18Z"
+    }
+  ]
 }
