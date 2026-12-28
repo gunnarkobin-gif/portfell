@@ -1,6 +1,6 @@
 {
   "date": "2026-12-28",
-  "updated": "2026-12-28T09:06:18Z",
+  "updated": "2026-12-28T17:06:11Z",
   "items": [
     {
       "fmp": "2590.HK",
@@ -11,6 +11,26 @@
       "text": "Geekplusi aktsia langes täna Hongkongis umbes 10% (hind 5,985 HKD). Tänaste allikate seast ei leidnud ma tulemuste, prognoosi, analüütikute ega muu ettevõttespetsiifilise uudise kohta, mis languse selgitaks. Põhjus on seetõttu teadmata; tegemist võib olla aasta lõpu vähese likviidsuse ja tehnilise müügiga, kuid seda ükski allikas ei kinnita.",
       "sources": [],
       "at": "2026-12-28T09:06:18Z"
+    },
+    {
+      "fmp": "BFF.MI",
+      "sym": "bff-mil",
+      "name": "BFF Bank SpA",
+      "pct": -8.64,
+      "short": "Langus 8,6%; täna konkreetset põhjust kinnitada ei õnnestunud",
+      "text": "BFF Banki aktsia langes täna Milanos ligi 8,6% (hind 0,983 EUR). Otsingutulemused kirjeldavad panga varasemaid, tugevaid langusi ja probleeme sel aastal, kuid ükski leitud allikas ei olnud dateeritud tänaseks ega selgita tänast liikumist. FMP uudistes täna kirjeid ei olnud. Tänane põhjus on seega teadmata; seos varasema taustaga on vaid oletus.",
+      "sources": [],
+      "at": "2026-12-28T17:06:11Z"
+    },
+    {
+      "fmp": "BOOT",
+      "sym": "boot",
+      "name": "Boot Barn Holdings, Inc.",
+      "pct": 6.06,
+      "short": "Tõus 6,1%; täna kinnitatud põhjust ei leitud",
+      "text": "Boot Barni aktsia tõusis täna USA-s umbes 6,1% (hind 134,34 USD). Veebiotsing andis mitu varasemat \"miks Boot Barn tõusis\" artiklit, kuid neid ei õnnestunud tänasega siduda ja FMP uudistes täna kirjeid polnud. Põhjus on seetõttu kinnitamata; võimalik on sektori- või turuliikumine, kuid seda ükski allikas ei toeta.",
+      "sources": [],
+      "at": "2026-12-28T17:06:11Z"
     },
     {
       "fmp": "2145.HK",
