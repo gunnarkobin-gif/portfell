@@ -1,5 +1,21 @@
 {
   "date": "2026-12-29",
-  "updated": "2026-12-29T09:06:20Z",
-  "items": []
+  "updated": "2026-12-29T17:06:49Z",
+  "items": [
+    {
+      "fmp": "BUR.L",
+      "sym": "bur-lon",
+      "name": "Burford Capital Limited",
+      "pct": 5.35,
+      "short": "Põhjust ei leitud – tänast ettevõttespetsiifilist uudist pole",
+      "text": "Burford Capitali aktsia tõusis Londonis täna ligi 5,35% (hind ca 256,2 penni). Tänase kuupäevaga ettevõtte uudiseid, ettevõtte teadaandeid ega analüütikute hinnangumuutusi ei leitud, mistõttu liikumise põhjust ei saa kindlalt väita. Sektori- või turuseost ei saanud allikatega kinnitada.",
+      "sources": [
+        {
+          "title": "Burford Capital – Investegate teadaanded",
+          "url": "https://www.investegate.co.uk/announcement/rns/burford-capital-npv-di---bur/issue-of-new-shares-in-connection-with-ltip/9334099"
+        }
+      ],
+      "at": "2026-12-29T17:06:49Z"
+    }
+  ]
 }
