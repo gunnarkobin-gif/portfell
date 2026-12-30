@@ -1,21 +1,51 @@
 {
-  "date": "2026-12-29",
-  "updated": "2026-12-29T20:06:03Z",
+  "date": "2026-12-30",
+  "updated": "2026-12-30T09:06:28Z",
   "items": [
+    {
+      "fmp": "2590.HK",
+      "sym": "2590-hk",
+      "name": "Beijing Geekplus Technology Co., Ltd. Class H",
+      "pct": -7.56,
+      "short": "Põhjust ei leitud – tänast ettevõttespetsiifilist uudist pole",
+      "text": "Geekplusi Hongkongi aktsia langes täna ligi 7,56% (hind ca 5,745 HKD). Tänase kuupäevaga ettevõtte teadaandeid, tulemusi ega analüütikute hinnamuutusi ei leitud, mistõttu languse põhjust ei saa kindlalt väita. Sektori- või turuseost ei saanud allikatega kinnitada.",
+      "sources": [
+        {
+          "title": "Geekplus Gino 1 Humanoid Robot Ships in Batches (Deutsche Börse)",
+          "url": "https://live.deutsche-boerse.com/news/Geekplus-Gino-1-Humanoid-Robot-Ships-in-Batches-Less-Than-Five-Months-After-Debut-f857748f-0b55-4bef-9c37-b9c6dbea7eca"
+        }
+      ],
+      "at": "2026-12-30T09:06:28Z"
+    },
+    {
+      "fmp": "GREEN.ST",
+      "sym": "green-se",
+      "name": "Green Landscaping Group AB",
+      "pct": 7.34,
+      "short": "Põhjust ei leitud – võimalik seos hiljutise ostueesõigusemissiooniga",
+      "text": "Green Landscapingi aktsia tõusis Stockholmis täna ligi 7,34% (hind ca 11,4 SEK). Tänast ettevõttespetsiifilist uudist ega analüütikute muudatust ei leitud. Ettevõte avaldas 21. detsembril teabedokumendi ostueesõigusemissiooni kohta, kuid selle seos tänase tõusuga on ebakindel.",
+      "sources": [
+        {
+          "title": "Green Landscaping Group – informationsdokument avseende företrädesemission (MFN, 21.12)",
+          "url": "https://mfn.se/all/a/green-landscaping-group/green-landscaping-group-offentliggor-informationsdokument-avseende-foretradesemission"
+        }
+      ],
+      "at": "2026-12-30T09:06:28Z"
+    },
     {
       "fmp": "BUR.L",
       "sym": "bur-lon",
       "name": "Burford Capital Limited",
-      "pct": 5.35,
+      "pct": 6.71,
       "short": "Põhjust ei leitud – tänast ettevõttespetsiifilist uudist pole",
-      "text": "Burford Capitali aktsia tõusis Londonis täna ligi 5,35% (hind ca 256,2 penni). Tänase kuupäevaga ettevõtte uudiseid, ettevõtte teadaandeid ega analüütikute hinnangumuutusi ei leitud, mistõttu liikumise põhjust ei saa kindlalt väita. Sektori- või turuseost ei saanud allikatega kinnitada.",
+      "text": "Burford Capitali aktsia tõusis Londonis täna ligi 6,71% (hind ca 273,4 penni). Tänase kuupäevaga ettevõtte teadaandeid ega analüütikute hinnangumuutusi ei leitud, mistõttu liikumise põhjust ei saa kindlalt väita. Sektori- või turuseost ei saanud allikatega kinnitada.",
       "sources": [
         {
-          "title": "Burford Capital – Investegate teadaanded",
-          "url": "https://www.investegate.co.uk/announcement/rns/burford-capital-npv-di---bur/issue-of-new-shares-in-connection-with-ltip/9334099"
+          "title": "Burford Capital – 3Q26 Quarterly Report",
+          "url": "https://s206.q4cdn.com/737820215/files/content_files/3Q26-Quarterly-Report.pdf"
         }
       ],
-      "at": "2026-12-29T17:06:49Z"
+      "at": "2026-12-30T09:06:28Z"
     }
   ]
 }
