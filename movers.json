@@ -1,12 +1,12 @@
 {
   "date": "2026-12-30",
-  "updated": "2026-12-30T17:06:31Z",
+  "updated": "2026-12-30T20:06:32Z",
   "items": [
     {
       "fmp": "ALLT",
       "sym": "allt",
       "name": "Allot Ltd.",
-      "pct": 9.15,
+      "pct": 7.93,
       "short": "Põhjust ei leitud – tänast ettevõttespetsiifilist uudist pole",
       "text": "Allot Ltd. aktsia tõusis täna USA-s ligi 9,15% (hind ca 10,85 USD). Tänase kuupäevaga ettevõtte teadaandeid, tulemusi ega analüütikute hinnamuutusi ei leitud, mistõttu tõusu põhjust ei saa kindlalt väita. Sektori- või turuseost ei saanud allikatega kinnitada.",
       "sources": [],
@@ -56,6 +56,31 @@
         }
       ],
       "at": "2026-12-30T09:06:28Z"
+    },
+    {
+      "fmp": "VITL",
+      "sym": "vitl",
+      "name": "Vital Farms, Inc.",
+      "pct": 6.11,
+      "short": "Põhjust ei leitud – tänast ettevõttespetsiifilist uudist pole",
+      "text": "Vital Farms tõusis täna USA-s ligi 6,11% (hind ca 10,08 USD). Tänase kuupäevaga leidsin vaid teate ettevõtte osalemisest ICR konverentsil 11.–12. jaanuaril 2027, mis hinnaliikumist ei selgita. Tõusu põhjust ei saa kindlalt väita.",
+      "sources": [
+        {
+          "title": "Vital Farms to Participate in 29th Annual ICR Conference",
+          "url": "https://www.businesswire.com/news/home/20261229404157/en/Vital-Farms-to-Participate-in-29th-Annual-ICR-Conference/"
+        }
+      ],
+      "at": "2026-12-30T20:06:32Z"
+    },
+    {
+      "fmp": "OMCL",
+      "sym": "omcl",
+      "name": "Omnicell, Inc.",
+      "pct": -5.31,
+      "short": "Põhjust ei leitud – tänast ettevõttespetsiifilist uudist pole",
+      "text": "Omnicell langes täna USA-s ligi 5,31% (hind ca 30,67 USD). Tänase kuupäevaga ettevõtte teadaandeid ega analüütikute sammu ei leidnud; leitud artiklid käsitlevad varasemaid langusi. Languse põhjust ei saa seetõttu kindlalt väita.",
+      "sources": [],
+      "at": "2026-12-30T20:06:32Z"
     }
   ]
 }
