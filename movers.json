@@ -1,12 +1,12 @@
 {
   "date": "2026-12-31",
-  "updated": "2026-12-31T17:06:39Z",
+  "updated": "2026-12-31T20:06:18Z",
   "items": [
     {
       "fmp": "VITL",
       "sym": "vitl",
       "name": "Vital Farms, Inc.",
-      "pct": -7.4,
+      "pct": -7.91,
       "short": "Põhjust ei leitud – tänast ettevõttespetsiifilist uudist pole",
       "text": "Vital Farmsi aktsia langes USA-s täna ligi 7,4% (hind ca 9,13 USD). Tänase kuupäevaga ei leitud tulemusi, juhtkonna ega analüütikute teadaandeid, mis langust selgitaks; viimane ettevõtte teade (29.12) oli vaid osalemine ICR konverentsil jaanuaris. Põhjus on seetõttu teadmata, tõenäoliselt on tegemist aasta lõpu madala likviidsusega kauplemisega.",
       "sources": [
@@ -21,7 +21,7 @@
       "fmp": "ALGT",
       "sym": "algt",
       "name": "Allegiant Travel Company",
-      "pct": -5.76,
+      "pct": -5.73,
       "short": "Põhjust ei leitud – tänast ettevõttespetsiifilist uudist pole",
       "text": "Allegiant Traveli aktsia langes USA-s täna ligi 5,8% (hind ca 80,67 USD). Tänase kuupäevaga ei leitud ettevõtte teadaandeid ega analüütikute hinnamuutusi ning FMP uudisvoos puudus tänane uudis, mistõttu languse põhjus on teadmata. Võimalik, et tegu on aasta lõpu kauplemise ja lennufirmade sektori üldise liikumisega, kuid seda ükski allikas ei kinnita.",
       "sources": [],
@@ -46,6 +46,36 @@
       "text": "Burford Capitali aktsia langes Londonis täna ligi 5,2% (hind ca 236,2 pennit). Tänase kuupäevaga ettevõtte teadaandeid, kohtuotsuseid ega analüütikute hinnamuutusi ei leitud, mistõttu languse põhjust ei saa kindlalt väita. Varasemad allikad viitavad aktsia üldisele volatiilsusele kohtuasjade ajastuse tõttu, kuid seost tänase liikumisega ei saa kinnitada.",
       "sources": [],
       "at": "2026-12-31T09:06:28Z"
+    },
+    {
+      "fmp": "AIR",
+      "sym": "air",
+      "name": "AAR CORP.",
+      "pct": -5.15,
+      "short": "Põhjust ei leitud – tänast ettevõttespetsiifilist uudist pole",
+      "text": "AAR Corp. aktsia langes USA-s täna ligi 5,2% (hind ca 102,48 USD). Tänase kuupäevaga ei leidnud ma ettevõtte teadaannet ega analüütikute sammu, mis langust selgitaks, ning FMP uudisvoos tänast uudist polnud. Põhjus on seetõttu teadmata; aasta viimase kauplemispäeva liikumine võib olla ka tehniline.",
+      "sources": [
+        {
+          "title": "AAR Corp. (AIR) – Yahoo Finance",
+          "url": "https://finance.yahoo.com/quote/AIR/chart/"
+        }
+      ],
+      "at": "2026-12-31T20:06:18Z"
+    },
+    {
+      "fmp": "NYXH",
+      "sym": "nyxh-be",
+      "name": "Nyxoah SA",
+      "pct": -5.05,
+      "short": "Põhjust ei leitud; aktsia alla 1 USD, Nasdaqi noteerimishoiatus (4.12)",
+      "text": "Nyxoahi aktsia langes täna ligi 5% (hind ca 0,72 USD). Tänast uudist, mis liikumist selgitaks, ei leitud. Taust: 4. detsembril teatas ettevõte Nasdaqi hoiatusest, et aktsia on püsinud alla 1 USD miinimumhinna; vastavusse tuleb jõuda 1. juuniks 2027. See võib survet hoida, kuid seos tänase languse endaga on kinnitamata.",
+      "sources": [
+        {
+          "title": "Nyxoah receives Nasdaq notification regarding minimum bid price deficiency",
+          "url": "https://finviz.com/news/430363/nyxoah-receives-nasdaq-notification-regarding-minimum-bid-price-deficiency"
+        }
+      ],
+      "at": "2026-12-31T20:06:18Z"
     }
   ]
 }
