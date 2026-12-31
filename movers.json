@@ -1,86 +1,26 @@
 {
-  "date": "2026-12-30",
-  "updated": "2026-12-30T20:06:32Z",
+  "date": "2026-12-31",
+  "updated": "2026-12-31T09:06:28Z",
   "items": [
-    {
-      "fmp": "ALLT",
-      "sym": "allt",
-      "name": "Allot Ltd.",
-      "pct": 7.93,
-      "short": "Põhjust ei leitud – tänast ettevõttespetsiifilist uudist pole",
-      "text": "Allot Ltd. aktsia tõusis täna USA-s ligi 9,15% (hind ca 10,85 USD). Tänase kuupäevaga ettevõtte teadaandeid, tulemusi ega analüütikute hinnamuutusi ei leitud, mistõttu tõusu põhjust ei saa kindlalt väita. Sektori- või turuseost ei saanud allikatega kinnitada.",
-      "sources": [],
-      "at": "2026-12-30T17:06:31Z"
-    },
-    {
-      "fmp": "GREEN.ST",
-      "sym": "green-se",
-      "name": "Green Landscaping Group AB",
-      "pct": 8.66,
-      "short": "Põhjust ei leitud – võimalik seos hiljutise ostueesõigusemissiooniga",
-      "text": "Green Landscapingi aktsia tõusis Stockholmis täna ligi 7,34% (hind ca 11,4 SEK). Tänast ettevõttespetsiifilist uudist ega analüütikute muudatust ei leitud. Ettevõte avaldas 21. detsembril teabedokumendi ostueesõigusemissiooni kohta, kuid selle seos tänase tõusuga on ebakindel.",
-      "sources": [
-        {
-          "title": "Green Landscaping Group – informationsdokument avseende företrädesemission (MFN, 21.12)",
-          "url": "https://mfn.se/all/a/green-landscaping-group/green-landscaping-group-offentliggor-informationsdokument-avseende-foretradesemission"
-        }
-      ],
-      "at": "2026-12-30T09:06:28Z"
-    },
-    {
-      "fmp": "2590.HK",
-      "sym": "2590-hk",
-      "name": "Beijing Geekplus Technology Co., Ltd. Class H",
-      "pct": -7.56,
-      "short": "Põhjust ei leitud – tänast ettevõttespetsiifilist uudist pole",
-      "text": "Geekplusi Hongkongi aktsia langes täna ligi 7,56% (hind ca 5,745 HKD). Tänase kuupäevaga ettevõtte teadaandeid, tulemusi ega analüütikute hinnamuutusi ei leitud, mistõttu languse põhjust ei saa kindlalt väita. Sektori- või turuseost ei saanud allikatega kinnitada.",
-      "sources": [
-        {
-          "title": "Geekplus Gino 1 Humanoid Robot Ships in Batches (Deutsche Börse)",
-          "url": "https://live.deutsche-boerse.com/news/Geekplus-Gino-1-Humanoid-Robot-Ships-in-Batches-Less-Than-Five-Months-After-Debut-f857748f-0b55-4bef-9c37-b9c6dbea7eca"
-        }
-      ],
-      "at": "2026-12-30T09:06:28Z"
-    },
     {
       "fmp": "BUR.L",
       "sym": "bur-lon",
       "name": "Burford Capital Limited",
-      "pct": 6.71,
+      "pct": -5.22,
       "short": "Põhjust ei leitud – tänast ettevõttespetsiifilist uudist pole",
-      "text": "Burford Capitali aktsia tõusis Londonis täna ligi 6,71% (hind ca 273,4 penni). Tänase kuupäevaga ettevõtte teadaandeid ega analüütikute hinnangumuutusi ei leitud, mistõttu liikumise põhjust ei saa kindlalt väita. Sektori- või turuseost ei saanud allikatega kinnitada.",
-      "sources": [
-        {
-          "title": "Burford Capital – 3Q26 Quarterly Report",
-          "url": "https://s206.q4cdn.com/737820215/files/content_files/3Q26-Quarterly-Report.pdf"
-        }
-      ],
-      "at": "2026-12-30T09:06:28Z"
-    },
-    {
-      "fmp": "VITL",
-      "sym": "vitl",
-      "name": "Vital Farms, Inc.",
-      "pct": 6.11,
-      "short": "Põhjust ei leitud – tänast ettevõttespetsiifilist uudist pole",
-      "text": "Vital Farms tõusis täna USA-s ligi 6,11% (hind ca 10,08 USD). Tänase kuupäevaga leidsin vaid teate ettevõtte osalemisest ICR konverentsil 11.–12. jaanuaril 2027, mis hinnaliikumist ei selgita. Tõusu põhjust ei saa kindlalt väita.",
-      "sources": [
-        {
-          "title": "Vital Farms to Participate in 29th Annual ICR Conference",
-          "url": "https://www.businesswire.com/news/home/20261229404157/en/Vital-Farms-to-Participate-in-29th-Annual-ICR-Conference/"
-        }
-      ],
-      "at": "2026-12-30T20:06:32Z"
-    },
-    {
-      "fmp": "OMCL",
-      "sym": "omcl",
-      "name": "Omnicell, Inc.",
-      "pct": -5.31,
-      "short": "Põhjust ei leitud – tänast ettevõttespetsiifilist uudist pole",
-      "text": "Omnicell langes täna USA-s ligi 5,31% (hind ca 30,67 USD). Tänase kuupäevaga ettevõtte teadaandeid ega analüütikute sammu ei leidnud; leitud artiklid käsitlevad varasemaid langusi. Languse põhjust ei saa seetõttu kindlalt väita.",
+      "text": "Burford Capitali aktsia langes Londonis täna ligi 5,2% (hind ca 236,2 pennit). Tänase kuupäevaga ettevõtte teadaandeid, kohtuotsuseid ega analüütikute hinnamuutusi ei leitud, mistõttu languse põhjust ei saa kindlalt väita. Varasemad allikad viitavad aktsia üldisele volatiilsusele kohtuasjade ajastuse tõttu, kuid seost tänase liikumisega ei saa kinnitada.",
       "sources": [],
-      "at": "2026-12-30T20:06:32Z"
+      "at": "2026-12-31T09:06:28Z"
+    },
+    {
+      "fmp": "2145.HK",
+      "sym": "2145-hk",
+      "name": "Shanghai Chicmax Cosmetics Co., Ltd. Class H",
+      "pct": 5.6,
+      "short": "Põhjust ei leitud – tänast ettevõttespetsiifilist uudist pole",
+      "text": "Chicmaxi Hongkongi aktsia tõusis täna ligi 5,6% (hind ca 28,3 HKD). Tänase kuupäevaga ettevõtte teadaandeid ega analüütikute muudatusi ei leitud, mistõttu tõusu põhjust ei saa kindlalt väita. Sektori- või turuseost ei saanud allikatega kinnitada.",
+      "sources": [],
+      "at": "2026-12-31T09:06:28Z"
     }
   ]
 }
