@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T00:21:40Z",
+  "updated": "2027-01-02T00:21:27Z",
   "items": [
     {
       "sym": "obck-etr",
@@ -8,7 +8,8 @@
       "currency": "EUR",
       "priceDate": "2026-12-23",
       "source": "stockanalysis.com (Xetra ETR:OBCK close 23.12.2026; Börse Stuttgart 38,35; FMP ei kata)",
-      "url": "https://stockanalysis.com/quote/etr/OBCK/"
+      "url": "https://stockanalysis.com/quote/etr/OBCK/",
+      "note": "uut kinnitatud sulgemishinda ei leitud 2027-01-02: boerse.de näitab Stuttgart 38,25 (30.12.2026 intraday), Xetra sulgemist ei kinnitatud; jäetud 23.12 hind"
     }
   ]
 }

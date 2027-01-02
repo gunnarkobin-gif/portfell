@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T00:21:40Z",
+  "updated": "2027-01-02T00:21:27Z",
   "items": [
     {
       "isin": "USU45709AB58",
@@ -9,7 +9,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-29: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/bondblox ei näita hinda (tasuline/kuupäevata)"
+      "note": "uut hinda ei leitud 2027-01-02: FactSet/IBKR pole saadaval; TradingView/bondblox/divvydiary/Deutsche Börse ei näita hinda (tasuline/kuupäevata või ei laadi)"
     },
     {
       "isin": "USU6203KAE48",
@@ -19,7 +19,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-29: TradingView/cbonds/stockevents ei näita hinda või kuupäeva; FactSet/IBKR pole saadaval; Bigdata.com krediit otsas"
+      "note": "uut hinda ei leitud 2027-01-02: FactSet/IBKR pole saadaval; TradingView/bondblox/divvydiary/Deutsche Börse ei näita hinda (tasuline/kuupäevata või ei laadi)"
     },
     {
       "isin": "USU37027AB27",
@@ -29,7 +29,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-29: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/bondblox ei näita hinda (tasuline/kuupäevata)"
+      "note": "uut hinda ei leitud 2027-01-02: FactSet/IBKR pole saadaval; TradingView/bondblox/divvydiary/Deutsche Börse ei näita hinda (tasuline/kuupäevata või ei laadi)"
     },
     {
       "isin": "USU98401AE97",
@@ -39,7 +39,7 @@
       "prevPrice": 10.0,
       "source": "finanzen.net (Frankfurt FSE 10,00 15.12.2026; hõre turg)",
       "url": "https://www.finanzen.net/anleihen/a3lv8v-xerox-holdings-anleihe",
-      "note": "uut hinda ei leitud 2026-12-29: finanzen.net näitab endiselt 10,00 (FSE 15.12.2026); Börse Frankfurt hinnata; FactSet/IBKR pole saadaval"
+      "note": "uut hinda ei leitud 2027-01-02: FactSet/IBKR pole saadaval; TradingView/bondblox/divvydiary/Deutsche Börse ei näita hinda (tasuline/kuupäevata või ei laadi)"
     },
     {
       "isin": "USP46214AJ49",
@@ -49,7 +49,7 @@
       "prevPrice": null,
       "source": null,
       "url": null,
-      "note": "uut hinda ei leitud 2026-12-29: FactSet/IBKR pole saadaval; Bigdata.com krediit otsas; TradingView/cbonds/bondblox ei näita hinda (tasuline/kuupäevata)"
+      "note": "uut hinda ei leitud 2027-01-02: FactSet/IBKR pole saadaval; TradingView/bondblox/divvydiary/Deutsche Börse ei näita hinda (tasuline/kuupäevata või ei laadi)"
     }
   ]
 }
